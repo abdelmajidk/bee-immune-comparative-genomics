@@ -1,0 +1,19 @@
+pathway,reference_gene,reference_protein_records,accessions_found,gene_id_matches,sequence_checksum_matches,completely_validated_records,all_isoforms_validated
+Toll,MyD88,3,3,3,3,3,True
+Toll,tube,1,1,1,1,1,True
+Toll,pelle,2,2,2,2,2,True
+Toll,cactus,5,5,5,5,5,True
+Toll,dorsal,6,6,6,6,6,True
+Imd,imd,2,2,2,2,2,True
+Imd,Fadd,1,1,1,1,1,True
+Imd,Dredd,4,4,4,4,4,True
+Imd,Relish,4,4,4,4,4,True
+Imd,Tak1,2,2,2,2,2,True
+JAK-STAT,domeless,1,1,1,1,1,True
+JAK-STAT,hopscotch,1,1,1,1,1,True
+JAK-STAT,Stat92E,11,11,11,11,11,True
+RNA interference,Dcr-1,1,1,1,1,1,True
+RNA interference,Dcr-2,2,2,2,2,2,True
+RNA interference,Ago1,4,4,4,4,4,True
+RNA interference,Ago2,3,3,3,3,3,True
+RNA interference,r2d2,3,3,3,3,3,True

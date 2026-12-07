@@ -1,0 +1,5 @@
+service,url,http_status,content_type,final_url,error,checked_utc
+InterPro API,https://www.ebi.ac.uk/interpro/api/,200,application/json,https://www.ebi.ac.uk/interpro/api/,,2026-11-05T19:26:55.666482+00:00
+InterPro website,https://www.ebi.ac.uk/interpro/,200,text/html,https://www.ebi.ac.uk/interpro/,,2026-11-05T19:26:56.098003+00:00
+EBI InterProScan documentation,https://www.ebi.ac.uk/Tools/pfa/iprscan5/,200,text/html; charset=UTF-8,https://www.ebi.ac.uk/jdispatcher/,,2026-11-05T19:26:56.910426+00:00
+EBI Job Dispatcher,https://www.ebi.ac.uk/Tools/services/rest/iprscan5,200,text/xml;charset=UTF-8,https://www.ebi.ac.uk/Tools/services/rest/iprscan5,,2026-11-05T19:26:57.330465+00:00

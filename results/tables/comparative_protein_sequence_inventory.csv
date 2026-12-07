@@ -1,0 +1,5 @@
+species,protein_fasta_path,file_size_mb,protein_sequences,status
+Megachile_rotundata,data/genome/proteins.faa,22.65,27830,Available
+Apis_mellifera,data/comparative/Apis_mellifera/proteins.faa,20.12,23471,Available
+Bombus_terrestris,data/comparative/Bombus_terrestris/proteins.faa,20.94,25755,Available
+Bombus_impatiens,data/comparative/Bombus_impatiens/proteins.faa,18.99,24471,Available

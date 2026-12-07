@@ -1,0 +1,5 @@
+orthogroup,species,gene_id,job_id,job_status,tsv_downloaded,pfam_matches
+OG0007875,Apis_mellifera,gene-LOC725606,iprscan5-R20261105-201925-0441-87969314-p1m,FINISHED,True,2
+OG0007875,Bombus_impatiens,gene-LOC100746039,iprscan5-R20261105-201927-0772-649169-p1m,FINISHED,True,2
+OG0007875,Bombus_terrestris,gene-LOC100646207,iprscan5-R20261105-201930-0004-74938974-p1m,FINISHED,True,2
+OG0007875,Megachile_rotundata,gene-LOC100877888,iprscan5-R20261105-201932-0286-27682973-p1m,FINISHED,True,2

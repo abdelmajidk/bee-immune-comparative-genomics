@@ -1,0 +1,3 @@
+species,blast_id,original_gene_id,protein_length_aa,sequence_sha256,checksum_match,length_match
+Apis_mellifera,AMEL_000024,gene-Apd-3,117,eb13d84d708740526795f6f4e670949d9ab92756442537a74bdcb2b41deda1dc,True,True
+Apis_mellifera,AMEL_009904,gene-apd-3,275,b90a0723bcb3fefc2bc359d144810ddab2a679bb8dbaaae03fdb126824f85d9d,True,True

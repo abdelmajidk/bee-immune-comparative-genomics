@@ -1,0 +1,19 @@
+reference_gene,Megachile_rotundata,Apis_mellifera,Bombus_terrestris,Bombus_impatiens
+MyD88,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected
+tube,RBH-supported; selected,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected
+pelle,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected
+cactus,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected
+dorsal,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected
+imd,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected
+Fadd,RBH-supported; selected,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected
+Dredd,RBH-supported; selected,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected
+Relish,RBH-supported; selected,RBH-supported; not selected,RBH-supported; selected,RBH-supported; not selected
+Tak1,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected
+domeless,RBH-supported; selected,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected
+hopscotch,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected
+Stat92E,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected,RBH-supported; not selected
+Dcr-1,RBH-supported; not selected,RBH-supported; selected,RBH-supported; not selected,RBH-supported; not selected
+Dcr-2,RBH-supported; not selected,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected
+Ago1,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected
+Ago2,Unresolved; selected,RBH-supported; selected,RBH-supported; selected,RBH-supported; selected
+r2d2,Unresolved; not selected,Unresolved; not selected,Unresolved; not selected,Unresolved; not selected

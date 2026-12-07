@@ -1,0 +1,6 @@
+orthogroup,species,gene_id,sequence_id,protein_length_aa,application,job_id,submission_http_status,submitted_utc
+OG0000335,Apis_mellifera,gene-LOC552062,OG0000335|Apis_mellifera|gene-LOC552062,928,PfamA,iprscan5-R20261105-194140-0875-18607816-p1m,200,2026-11-05T19:41:42.906234+00:00
+OG0000335,Bombus_impatiens,gene-LOC100748831,OG0000335|Bombus_impatiens|gene-LOC100748831,928,PfamA,iprscan5-R20261105-194144-0122-83874638-p2m,200,2026-11-05T19:41:46.163079+00:00
+OG0000335,Bombus_terrestris,gene-LOC100650374,OG0000335|Bombus_terrestris|gene-LOC100650374,928,PfamA,iprscan5-R20261105-194147-0380-36651755-p1m,200,2026-11-05T19:41:49.415951+00:00
+OG0000335,Megachile_rotundata,gene-AGO1,OG0000335|Megachile_rotundata|gene-AGO1,946,PfamA,iprscan5-R20261105-194150-0636-13589565-p1m,200,2026-11-05T19:41:52.672118+00:00
+OG0000335,Megachile_rotundata,gene-LOC100874748,OG0000335|Megachile_rotundata|gene-LOC100874748,1137,PfamA,iprscan5-R20261105-194153-0884-47355960-p1m,200,2026-11-05T19:41:55.909833+00:00

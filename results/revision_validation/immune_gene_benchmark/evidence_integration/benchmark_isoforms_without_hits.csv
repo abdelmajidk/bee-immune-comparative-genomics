@@ -1,0 +1,5 @@
+species,pathway,reference_gene,protein_accession,protein_length_aa,selected_representative,primary_original_gene_id
+Megachile_rotundata,Imd,Tak1,NP_001285498.1,258,False,gene-LOC100880986
+Apis_mellifera,Imd,Tak1,NP_001285498.1,258,False,gene-LOC413809
+Bombus_terrestris,Imd,Tak1,NP_001285498.1,258,False,gene-LOC100631093
+Bombus_impatiens,Imd,Tak1,NP_001285498.1,258,False,gene-LOC100746656

@@ -1,0 +1,3 @@
+selection_gap,expected,observed,difference
+False,32,15,17
+True,104,104,0

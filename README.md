@@ -1,75 +1,186 @@
-# Comparative Immune Genomics and Genomic Organization of Immune-Related Genes in Four Bee Species
+# Streamlined Public Release - v1.1.0
 
-This repository accompanies a comparative genomics study of putative immune-related genes in four bee species:
+Standalone external biological sequences, genome annotations, transformed proteomes and generated sequence databases are excluded from this release.
 
-- *Megachile rotundata* — solitary alfalfa leafcutting bee
-- *Apis mellifera* — highly eusocial honey bee
-- *Bombus terrestris* — primitively eusocial bumblebee
-- *Bombus impatiens* — primitively eusocial bumblebee
+Obtain external inputs directly from NCBI, UniProt and the applicable source databases using the documented accession numbers.
 
-## Study overview
+Historical checksums and identifier mappings are retained to support input reconstruction.
 
-The study integrates protein annotation, conserved-domain evidence, immune-associated protein-family classification, and orthogroup analysis to investigate similarities and differences in computationally identified immune-related gene repertoires.
+Historical manifests and documentation may refer to files retained only in the local research backup. This notice supersedes earlier statements about the inclusion of sequence inputs.
 
-A separate analysis of *M. rotundata* examines the genomic distribution of immune-related annotations, including sequence-level enrichment, local gene proximity, genomic gene spans, and GC fractions.
+Independent workflow execution and external input reacquisition have not been tested.
 
-An unusual FANCM–serpin-associated protein annotation is also evaluated using comparative orthology, conserved domains, and genomic gene-structure evidence.
+Analytical tables and notebooks may retain source-derived annotations or sequence excerpts.
 
-## Analytical datasets
+See docs/release_closeout/ for accession numbers and the excluded-file register.
 
-The study distinguishes three related but nonidentical datasets:
+---
 
-| Dataset | Records | Description |
-|---|---:|---|
-| Original comparative inventory | 230 | Annotation-screened immune-related protein candidates across four species |
-| Consolidated comparative inventory | 231 | Original candidates plus one supplementary evidence-supported protein record |
-| *M. rotundata* genomic organization dataset | 105 | Independently selected immune-related gene annotations among 10,500 protein-coding genes |
+# Annotation-Aware Comparative Genomics of Immune-Related Genes Across Four Bee Species
 
-The consolidated comparative inventory includes 36 refined protein families and 83 immune-associated orthogroups.
+## Release v1.1.0
 
-These are computational candidate inventories, not exhaustive collections of experimentally validated immune genes.
+Supporting research data, analytical evidence, computational
+workflows, and publication materials for comparative immune
+genomics across four bee species.
 
-## Research objectives
+## Study organisms
 
-1. Compare immune-related protein-family representation across four bee species.
-2. Examine orthogroup membership and distinguish candidate-selection gaps from gene absence.
-3. Characterize the genomic distribution and local proximity of immune-related annotations in *M. rotundata*.
-4. Compare genomic gene spans and GC fractions between immune-related and background genes.
-5. Evaluate unusual predicted protein architectures using complementary genomic evidence.
+- Megachile rotundata
+- Apis mellifera
+- Bombus terrestris
+- Bombus impatiens
 
-## Reproducibility and archive scope
+Drosophila melanogaster was used as an independent reference
+for the immune gene benchmark.
 
-This version 1.0.0 archive preserves the original repository and adds the six consolidated supplementary workbooks. The notebooks contain original local paths and require adaptation to a new computing environment. The archive includes derived data and execution logs, not the complete raw genome, representative proteome, OrthoFinder or InterProScan outputs. No end-to-end execution is asserted.
+## Release contents
 
-## Genome resources
+This release integrates the original v1.0.0 research archive
+with additional analyses and documentation prepared during
+manuscript revision.
 
-NCBI RefSeq assemblies (author-reported download date: 2026-11-04):
+The principal additions include:
 
-| Species | Assembly | RefSeq | GenBank |
-|---|---|---|---|
-| Megachile rotundata | iyMegRotu1 | GCF_050947335.1 | GCA_050947335.1 |
-| Apis mellifera | Amel_HAv3.1 | GCF_003254395.2 | GCA_003254395.2 |
-| Bombus terrestris | iyBomTerr1.2 | GCF_910591885.1 | GCA_910591885.2 |
-| Bombus impatiens | BIMP_2.2 | GCF_000188095.3 | GCA_000188095.4 |
+- Independent sequence-based immune gene benchmarking.
+- Genomic organization sensitivity analyses.
+- Revised manuscript figures and supplementary materials.
+- Historical identifier and protein sequence validation.
+- Additional analytical evidence and sequence inputs.
+- Portable workflow copies and figure refinement scripts.
+- External input acquisition and BLAST regeneration guidance.
+- Software environment and release integrity documentation.
 
-Exact annotation releases and analytical input filenames remain incompletely documented; full reproducibility is not claimed.
+## Repository organization
 
-## Supplementary tables
+- `data/`: Included analytical sequence inputs.
+- `results/`: Analytical results and supporting evidence.
+- `publication/`: Organized publication materials.
+- `supplementary/`: Supplementary research materials.
+- `notebooks/`: Original comparative analysis and manuscript
+  figure notebooks.
+- `portable_workflows/`: Additional workflow copies and
+  figure refinement scripts.
+- `docs/`: Provenance, validation, and release documentation.
 
-Use `supplementary/consolidated_tables/` for the six manuscript workbooks. The original twelve CSV tables and historical manifests remain unchanged for provenance. Original S1–S2 map to consolidated S1; S3–S4 to S2; S5 to S3; S6–S7 to S4; S8–S9 to S5; S10–S12 to S6.
+## Principal notebooks
 
-## Citation and licensing
+1. `notebooks/01_Comparative_Immune_Genomics_Analysis_clean.ipynb`
+2. `notebooks/02_Manuscript_Figures_Tables_clean.ipynb`
+3. `02_Revision_Validation_and_Benchmark.ipynb`
 
-GitHub: https://github.com/abdelmajidk/bee-immune-comparative-genomics
+Additional historical and portable notebook copies are retained
+for transparency. Some historical notebooks contain original
+machine-specific paths.
 
-Version-specific DOI: https://doi.org/10.5281/zenodo.24540935.
+## External resources
 
-All-versions DOI: https://doi.org/10.5281/zenodo.24540934.
+The study-reported RefSeq assembly accessions are:
 
-Cite: Kassem, M. A. (2026). *Supporting Data and Computational Workflows for Comparative Genomics of Immune-Related Genes in Four Bee Species* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24540935.
+| Species | RefSeq accession |
+|---|---|
+| Megachile rotundata | GCF_050947335.1 |
+| Apis mellifera | GCF_003254395.2 |
+| Bombus terrestris | GCF_910591885.1 |
+| Bombus impatiens | GCF_000188095.3 |
+| Drosophila melanogaster | GCF_000001215.4 |
 
-License selected for original research data and documentation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), subject to the depositor confirming rights before publication. Third-party materials retain their original terms. No separate software license is asserted.
+The Drosophila accession is supported by the archived
+acquisition command. The original bee acquisition metadata
+were not recovered during final release preparation.
 
-## Archival version 1.0.0
+The bee accessions are retained as study-reported identifiers.
+Independent confirmation of historical acquisition metadata
+and remote byte-level file equivalence was not completed.
 
-See `docs/archive_preparation/DEPOSIT_GUIDE.md` for deposit metadata and remaining release checks, `DATA_DICTIONARY.md` for core datasets, and `SHA256SUMS.txt` for archive integrity. Historical manifests describe earlier workflow outputs and are not the checksum manifest for this release.
+See `docs/external_input_reproduction/README.md`
+for external resource acquisition and BLAST database
+regeneration instructions.
+
+## Computational reproducibility
+
+The release preserves original analytical evidence,
+selected sequence inputs, computational workflows,
+and publication outputs.
+
+Historical validation confirmed:
+
+- 41,551 bee protein identifier mappings.
+- 56 Drosophila reference isoforms.
+- Five principal BLAST database input FASTAs.
+- 72,353 protein records across those five FASTAs.
+
+File integrity, identifier mapping, and sequence consistency
+were verified during release preparation.
+
+Independent end-to-end execution, external input
+reacquisition, and BLAST database regeneration were not
+tested in a separate computational environment.
+
+Some external genome inputs, generated databases, and
+complete upstream software outputs are not included.
+
+The release should therefore be understood as a documented
+research archive, rather than a fully self-contained,
+independently execution-tested computational environment.
+
+## Software environment
+
+See `docs/release_closeout/software_environment.csv`.
+
+Manuscript-reported software versions and versions observed
+during final release preparation are distinguished.
+
+## Citation
+
+See `CITATION.cff`.
+
+Previous version-specific DOI:
+
+https://doi.org/10.5281/zenodo.24540935
+
+Zenodo concept DOI:
+
+https://doi.org/10.5281/zenodo.24540934
+
+The v1.1.0 version-specific DOI will be assigned through
+the Zenodo publication process.
+
+GitHub repository:
+
+https://github.com/abdelmajidk/bee-immune-comparative-genomics
+
+## Licensing and third-party resources
+
+CC BY 4.0 is the intended license for original research
+data and documentation, subject to depositor confirmation
+of the applicable rights.
+
+Third-party sequences, annotations, and database-derived
+materials retain their applicable source terms.
+
+No separate software license is asserted.
+
+Redistribution authorization must be confirmed before
+public deposition of this release candidate.
+
+See `docs/release_closeout/RESOURCE_PROVENANCE.md`.
+
+## Integrity verification
+
+`SHA256SUMS.txt` contains SHA-256 fingerprints for the
+release payload, excluding the checksum manifest itself.
+
+From the extracted release directory, verify using:
+
+macOS:
+
+    shasum -a 256 -c SHA256SUMS.txt
+
+Linux:
+
+    sha256sum -c SHA256SUMS.txt
+
+Historical checksum manifests are retained as provenance
+records and may describe earlier release states.
+The root manifest applies to this release candidate.

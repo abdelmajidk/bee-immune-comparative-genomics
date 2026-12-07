@@ -1,0 +1,11 @@
+column,records_compared,matching_records,discrepancies,maximum_absolute_difference,validation_passed
+seqid,16,16,0,,True
+n_genes,16,16,0,0.0,True
+n_immune,16,16,0,0.0,True
+length_bp,16,16,0,0.0,True
+immune_fraction,16,16,0,9.367506770274758e-17,True
+genes_per_Mb,16,16,0,3.552713678800501e-15,True
+immune_per_Mb,16,16,0,6.938893903907228e-17,True
+odds_ratio,16,16,0,2.220446049250313e-16,True
+p,16,16,0,8.326672684688674e-17,True
+q_BH,16,16,0,2.7755575615628914e-17,True

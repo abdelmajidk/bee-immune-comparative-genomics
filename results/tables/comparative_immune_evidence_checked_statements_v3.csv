@@ -1,0 +1,6 @@
+statement_id,topic,finding,evidence_scope,qualification
+R01,Analysis inventory,The consolidated analysis inventory contains 231 records from 4 bee species.,Annotation-selected candidates plus one supplementary homolog,Not a comprehensive experimentally validated immune-gene catalog
+R02,Orthogroup assignment,230 inventory records map to 83 orthogroups; 1 record remains unassigned.,OrthoFinder representative-protein mapping,Orthogroup membership does not establish immune function
+R03,Domain-supported curation,30 inventory records received targeted domain-supported family curation.,Selected Pfam domain-validation analyses,"Domain evidence supports family-level classification, not experimental activity"
+R04,OG0000186 serpin conservation,PF00079 serpin-domain evidence was detected in OG0000186 proteins from all four bee species.,All seven annotated OG0000186 proteins,Domain presence does not demonstrate immune activity or independent genes
+R05,OG0000186 annotation review,The Megachile rotundata FANCM annotation contains helicase and tandem-serpin domains and is flagged as a suspected composite gene model.,"Genomic sequence, splice-site analysis, protein reconstruction, and comparative alignment",Independent transcripts and corrected gene boundaries have not been validated

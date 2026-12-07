@@ -1,0 +1,17 @@
+species,pathway,reference_genes,genes_with_hits,genes_without_hits
+Apis_mellifera,Imd,5,5,0
+Apis_mellifera,JAK-STAT,3,3,0
+Apis_mellifera,RNA interference,5,5,0
+Apis_mellifera,Toll,5,5,0
+Bombus_impatiens,Imd,5,5,0
+Bombus_impatiens,JAK-STAT,3,3,0
+Bombus_impatiens,RNA interference,5,5,0
+Bombus_impatiens,Toll,5,5,0
+Bombus_terrestris,Imd,5,5,0
+Bombus_terrestris,JAK-STAT,3,3,0
+Bombus_terrestris,RNA interference,5,5,0
+Bombus_terrestris,Toll,5,5,0
+Megachile_rotundata,Imd,5,5,0
+Megachile_rotundata,JAK-STAT,3,3,0
+Megachile_rotundata,RNA interference,5,5,0
+Megachile_rotundata,Toll,5,5,0

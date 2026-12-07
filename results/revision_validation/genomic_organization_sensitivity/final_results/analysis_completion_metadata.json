@@ -1,0 +1,32 @@
+{
+  "analysis": "Genomic organization sensitivity",
+  "status": "Completed",
+  "common_protein_coding_background": 10500,
+  "assembled_molecules": 16,
+  "candidate_inventories": {
+    "Original_105": 105,
+    "Word_boundary_78": 78,
+    "Comparative_64": 64,
+    "Shared_51": 51,
+    "Union_118": 118
+  },
+  "sequence_enrichment_tests": 80,
+  "spatial_permutations_per_inventory": 2000,
+  "spatial_permutation_records": 10000,
+  "spatial_gap_bp": 20000,
+  "random_seed": 20261104,
+  "genomic_feature_tests": 10,
+  "original_validation_entries": 2182,
+  "original_validation_discrepancies": 0,
+  "final_data_tables": 23,
+  "final_figures": 5,
+  "final_figure_files": 10,
+  "figure_formats": [
+    "PDF",
+    "PNG"
+  ],
+  "png_resolution_dpi": 300,
+  "original_source_integrity_verified": true,
+  "additional_inferential_tests_performed": false,
+  "original_notebook_sha256": "b1ca831f85c1eeb8326c093a7022d39dd380a6d033e9056a9318bcbdedcc4535"
+}

@@ -1,0 +1,9 @@
+metric,archived_value,reproduced_value,absolute_difference,validation_passed
+observed_pairs,7.0,7.0,0.0,True
+null_mean,3.4695,3.4695,0.0,True
+null_ci_low,0.0,0.0,0.0,True
+null_ci_high,7.0,7.0,0.0,True
+p_clustering,0.0579710144927536,0.057971014492753624,2.0816681711721685e-17,True
+p_dispersion,0.9795102448775612,0.9795102448775612,0.0,True
+permutations,2000.0,2000.0,0.0,True
+gap_bp,20000.0,20000.0,0.0,True

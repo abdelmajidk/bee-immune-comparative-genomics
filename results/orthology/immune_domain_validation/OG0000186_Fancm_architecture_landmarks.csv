@@ -1,0 +1,5 @@
+landmark,amino_acid_position,genomic_coordinate,cds_segment_start,cds_segment_end
+FANCM_alignment_end,1309,16469015,16468991,16469279
+First_serpin_domain_start,1365,16466851,16466825,16466994
+First_serpin_domain_end,1730,16465288,16465210,16465404
+Second_serpin_domain_start,1771,16464841,16464818,16464885

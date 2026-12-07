@@ -1,0 +1,7 @@
+feature_type,start,end,strand,phase,feature_id,parent,product
+gene,16467672,16468985,-,.,gene-LOC143265186,,
+mRNA,16467672,16468985,-,.,rna-XM_076535802.1,gene-LOC143265186,uncharacterized LOC143265186
+exon,16468062,16468985,-,.,exon-XM_076535802.1-1,rna-XM_076535802.1,uncharacterized LOC143265186
+exon,16467672,16467976,-,.,exon-XM_076535802.1-2,rna-XM_076535802.1,uncharacterized LOC143265186
+CDS,16468062,16468559,-,0,cds-XP_076391917.1,rna-XM_076535802.1,uncharacterized protein LOC143265186
+CDS,16467800,16467976,-,0,cds-XP_076391917.1,rna-XM_076535802.1,uncharacterized protein LOC143265186

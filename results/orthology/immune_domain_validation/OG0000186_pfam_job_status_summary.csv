@@ -1,0 +1,8 @@
+protein_id,protein_length_aa,job_id,job_status,result_retrieved,pfam_hit_count,retrieval_error
+OG0000186|Apis_mellifera|gene-LOC409579,1327,iprscan5-R20261105-204526-0138-9522721-p1m,FINISHED,True,2,
+OG0000186|Apis_mellifera|gene-LOC726320,442,iprscan5-R20261105-204530-0371-82948424-p1m,FINISHED,True,1,
+OG0000186|Bombus_impatiens|gene-LOC100741510,849,iprscan5-R20261105-204534-0857-3724593-p1m,FINISHED,True,2,
+OG0000186|Bombus_impatiens|gene-LOC100743989,1330,iprscan5-R20261105-204539-0111-77206226-p1m,FINISHED,True,2,
+OG0000186|Bombus_terrestris|gene-LOC100643999,1333,iprscan5-R20261105-204543-0401-89069019-p1m,FINISHED,True,2,
+OG0000186|Bombus_terrestris|gene-LOC100644115,848,iprscan5-R20261105-204547-0620-26548892-p1m,FINISHED,True,2,
+OG0000186|Megachile_rotundata|gene-Fancm,2134,iprscan5-R20261105-204551-0847-45679005-p2m,FINISHED,True,4,

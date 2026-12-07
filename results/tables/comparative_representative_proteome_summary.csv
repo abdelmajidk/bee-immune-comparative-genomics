@@ -1,0 +1,5 @@
+species,protein_coding_genes,representative_sequences,output_fasta,selection_method
+Megachile_rotundata,10674,10674,data/orthology/representative_proteomes/Megachile_rotundata.faa,Longest annotated protein isoform
+Apis_mellifera,9935,9935,data/orthology/representative_proteomes/Apis_mellifera.faa,Longest annotated protein isoform
+Bombus_terrestris,10310,10310,data/orthology/representative_proteomes/Bombus_terrestris.faa,Longest annotated protein isoform
+Bombus_impatiens,10632,10632,data/orthology/representative_proteomes/Bombus_impatiens.faa,Longest annotated protein isoform

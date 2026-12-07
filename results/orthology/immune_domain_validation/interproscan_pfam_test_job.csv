@@ -1,0 +1,2 @@
+orthogroup,species,gene_id,sequence_id,protein_length_aa,application,job_id,submission_http_status,submitted_utc
+OG0003853,Megachile_rotundata,gene-LOC100876526,OG0003853|Megachile_rotundata|gene-LOC100876526,509,PfamA,iprscan5-R20261105-193203-0365-79223137-p2m,200,2026-11-05T19:32:05.383063+00:00

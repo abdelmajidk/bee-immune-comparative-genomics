@@ -1,0 +1,5 @@
+species,assembly_accession,protein_sequences,status
+Megachile_rotundata,,0,Skipped - accession not verified
+Apis_mellifera,GCF_003254395.2,23471,Available
+Bombus_terrestris,GCF_910591885.1,25755,Available
+Bombus_impatiens,GCF_000188095.3,24471,Available

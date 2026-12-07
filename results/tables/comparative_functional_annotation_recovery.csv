@@ -1,0 +1,5 @@
+species,total_protein_coding_genes,genes_with_recovered_function,recovered_function_pct,genes_with_protein_ids
+Megachile_rotundata,10674,7700,72.14,10674
+Apis_mellifera,9935,8161,82.14,9935
+Bombus_terrestris,10310,8406,81.53,10310
+Bombus_impatiens,10632,8470,79.67,10632

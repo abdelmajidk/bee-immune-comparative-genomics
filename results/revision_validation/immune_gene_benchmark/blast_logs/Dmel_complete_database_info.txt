@@ -1,0 +1,9 @@
+Database: Dmel_FlyBase_Release_6.54_complete
+	30,802 sequences; 20,379,498 total residues
+
+Date: Dec 1, 2026  2:23 PM	Longest sequence: 22,949 residues
+
+BLASTDB Version: 5
+
+Volumes:
+	/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/dmel_complete_reference/blast_database/Dmel_GCF_000001215.4_complete

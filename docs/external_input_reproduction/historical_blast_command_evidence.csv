@@ -1,0 +1,28 @@
+cell_index_0based,start_line_1based,end_line_1based,command_source
+41,187,195,"    build_command = [
+        makeblastdb_executable,
+        ""-in"", str(proteome_path),
+        ""-dbtype"", ""prot"",
+        ""-parse_seqids"",
+        ""-blastdb_version"", ""5"",
+        ""-title"", f""{sp}_representative_proteome"",
+        ""-out"", str(database_prefix)
+    ]"
+45,171,179,"    build_command = [
+        makeblastdb_executable,
+        ""-in"", str(safe_path),
+        ""-dbtype"", ""prot"",
+        ""-parse_seqids"",
+        ""-blastdb_version"", ""5"",
+        ""-title"", f""{sp}_BLAST_safe_proteome"",
+        ""-out"", str(database_prefix)
+    ]"
+55,225,233,"build_command = [
+    makeblastdb_executable,
+    ""-in"", str(dmel_protein_fasta),
+    ""-dbtype"", ""prot"",
+    ""-parse_seqids"",
+    ""-blastdb_version"", ""5"",
+    ""-title"", ""Dmel_FlyBase_Release_6.54_complete"",
+    ""-out"", str(dmel_database_prefix)
+]"

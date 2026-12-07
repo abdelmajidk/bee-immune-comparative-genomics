@@ -1,0 +1,194 @@
+[
+  {
+    "species": "Megachile_rotundata",
+    "operation": "makeblastdb",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/makeblastdb",
+      "-in",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_proteomes/Megachile_rotundata_blast_safe.faa",
+      "-dbtype",
+      "prot",
+      "-parse_seqids",
+      "-blastdb_version",
+      "5",
+      "-title",
+      "Megachile_rotundata_BLAST_safe_proteome",
+      "-out",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Megachile_rotundata/Megachile_rotundata_blast_safe"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Megachile_rotundata",
+    "operation": "blastdbcmd_info",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Megachile_rotundata/Megachile_rotundata_blast_safe",
+      "-dbtype",
+      "prot",
+      "-info"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Megachile_rotundata",
+    "operation": "blastdbcmd_extract",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Megachile_rotundata/Megachile_rotundata_blast_safe",
+      "-dbtype",
+      "prot",
+      "-entry",
+      "all",
+      "-outfmt",
+      "%f"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Apis_mellifera",
+    "operation": "makeblastdb",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/makeblastdb",
+      "-in",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_proteomes/Apis_mellifera_blast_safe.faa",
+      "-dbtype",
+      "prot",
+      "-parse_seqids",
+      "-blastdb_version",
+      "5",
+      "-title",
+      "Apis_mellifera_BLAST_safe_proteome",
+      "-out",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Apis_mellifera/Apis_mellifera_blast_safe"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Apis_mellifera",
+    "operation": "blastdbcmd_info",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Apis_mellifera/Apis_mellifera_blast_safe",
+      "-dbtype",
+      "prot",
+      "-info"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Apis_mellifera",
+    "operation": "blastdbcmd_extract",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Apis_mellifera/Apis_mellifera_blast_safe",
+      "-dbtype",
+      "prot",
+      "-entry",
+      "all",
+      "-outfmt",
+      "%f"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Bombus_terrestris",
+    "operation": "makeblastdb",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/makeblastdb",
+      "-in",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_proteomes/Bombus_terrestris_blast_safe.faa",
+      "-dbtype",
+      "prot",
+      "-parse_seqids",
+      "-blastdb_version",
+      "5",
+      "-title",
+      "Bombus_terrestris_BLAST_safe_proteome",
+      "-out",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Bombus_terrestris/Bombus_terrestris_blast_safe"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Bombus_terrestris",
+    "operation": "blastdbcmd_info",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Bombus_terrestris/Bombus_terrestris_blast_safe",
+      "-dbtype",
+      "prot",
+      "-info"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Bombus_terrestris",
+    "operation": "blastdbcmd_extract",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Bombus_terrestris/Bombus_terrestris_blast_safe",
+      "-dbtype",
+      "prot",
+      "-entry",
+      "all",
+      "-outfmt",
+      "%f"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Bombus_impatiens",
+    "operation": "makeblastdb",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/makeblastdb",
+      "-in",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_proteomes/Bombus_impatiens_blast_safe.faa",
+      "-dbtype",
+      "prot",
+      "-parse_seqids",
+      "-blastdb_version",
+      "5",
+      "-title",
+      "Bombus_impatiens_BLAST_safe_proteome",
+      "-out",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Bombus_impatiens/Bombus_impatiens_blast_safe"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Bombus_impatiens",
+    "operation": "blastdbcmd_info",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Bombus_impatiens/Bombus_impatiens_blast_safe",
+      "-dbtype",
+      "prot",
+      "-info"
+    ],
+    "returncode": 0
+  },
+  {
+    "species": "Bombus_impatiens",
+    "operation": "blastdbcmd_extract",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/blast_safe_databases/Bombus_impatiens/Bombus_impatiens_blast_safe",
+      "-dbtype",
+      "prot",
+      "-entry",
+      "all",
+      "-outfmt",
+      "%f"
+    ],
+    "returncode": 0
+  }
+]

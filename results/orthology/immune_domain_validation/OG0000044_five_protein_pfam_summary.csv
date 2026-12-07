@@ -1,0 +1,6 @@
+orthogroup,species,gene_id,protein_length_aa,total_pfam_matches,PF00089_detected,best_PF00089_evalue,PF00089_start,PF00089_end,PF00089_protein_coverage_percent
+OG0000044,Apis_mellifera,gene-LOC550671,353,2,True,3.0999999999999996e-55,109,348,67.98866855524079
+OG0000044,Bombus_impatiens,gene-LOC100741694,366,2,True,5e-52,121,358,65.02732240437159
+OG0000044,Bombus_impatiens,gene-LOC100743633,359,2,True,1.4e-54,114,354,67.13091922005572
+OG0000044,Bombus_terrestris,gene-LOC100642484,298,1,True,6.2e-51,52,288,79.53020134228188
+OG0000044,Bombus_terrestris,gene-VSP,358,2,True,2.1e-52,112,350,66.75977653631286

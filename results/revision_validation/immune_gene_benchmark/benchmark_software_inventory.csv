@@ -1,0 +1,8 @@
+program,available,executable,version
+blastp,True,/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastp,"blastp: 2.16.0+ |  Package: blast 2.16.0, build Mar 28 2025 16:33:14"
+makeblastdb,True,/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/makeblastdb,"makeblastdb: 2.16.0+ |  Package: blast 2.16.0, build Mar 28 2025 16:33:14"
+diamond,True,/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/diamond,diamond version 2.2.4
+mmseqs,True,/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/mmseqs,18.8cc5c
+hmmscan,False,,
+datasets,True,/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/datasets,datasets version: 18.34.0 | 
+conda,True,/Users/abdelmajidkassem/anaconda3/condabin/conda,conda 23.9.0 | 

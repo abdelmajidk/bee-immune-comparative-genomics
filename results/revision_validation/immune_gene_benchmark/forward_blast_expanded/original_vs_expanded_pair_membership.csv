@@ -1,0 +1,2670 @@
+species,query_id,blast_id,_merge,membership_status
+Apis_mellifera,Ago1__NP_001246314.1,AMEL_004746,both,Retained
+Apis_mellifera,Ago1__NP_001246314.1,AMEL_006968,both,Retained
+Apis_mellifera,Ago1__NP_001246314.1,AMEL_008270,both,Retained
+Apis_mellifera,Ago1__NP_001246314.1,AMEL_009906,both,Retained
+Apis_mellifera,Ago2__NP_730054.1,AMEL_004746,both,Retained
+Apis_mellifera,Ago2__NP_730054.1,AMEL_006968,both,Retained
+Apis_mellifera,Ago2__NP_730054.1,AMEL_008270,both,Retained
+Apis_mellifera,Ago2__NP_730054.1,AMEL_009906,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_000089,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_002598,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_003719,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_004418,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_004982,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_005094,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_005991,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_009242,both,Retained
+Apis_mellifera,Dcr-1__NP_524453.1,AMEL_009356,both,Retained
+Apis_mellifera,Dcr-2__NP_523778.2,AMEL_000089,both,Retained
+Apis_mellifera,Dcr-2__NP_523778.2,AMEL_003520,both,Retained
+Apis_mellifera,Dcr-2__NP_523778.2,AMEL_004418,both,Retained
+Apis_mellifera,Dcr-2__NP_523778.2,AMEL_009356,both,Retained
+Apis_mellifera,Dredd__NP_477249.3,AMEL_000496,both,Retained
+Apis_mellifera,Dredd__NP_477249.3,AMEL_004649,both,Retained
+Apis_mellifera,Dredd__NP_477249.3,AMEL_005122,both,Retained
+Apis_mellifera,Dredd__NP_477249.3,AMEL_008150,both,Retained
+Apis_mellifera,Fadd__NP_651006.1,AMEL_000858,both,Retained
+Apis_mellifera,MyD88__NP_001260821.1,AMEL_005638,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_000092,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_000541,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_001335,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_001971,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_002013,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_002354,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_002585,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_002667,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_002674,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_002934,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_003016,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_003126,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_003223,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_003322,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_003506,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_003802,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_004178,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_004444,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_004516,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_004729,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_004740,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_004823,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_004941,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_005195,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_005548,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_005674,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_005687,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_005717,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_005741,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_005896,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_006111,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_006559,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_006882,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_007116,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_007294,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_007567,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_007569,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_007892,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_007969,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_008692,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_008706,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_009049,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_009166,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_009207,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_009328,both,Retained
+Apis_mellifera,Relish__NP_477094.1,AMEL_009909,both,Retained
+Apis_mellifera,Stat92E__NP_001262760.1,AMEL_005928,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_000066,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_000070,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_000110,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_000124,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_000163,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_000531,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_000736,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_001275,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_001423,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_001554,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002061,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002561,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002600,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002624,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002686,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002714,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002746,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002758,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002769,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002814,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002861,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002900,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_002973,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003040,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003043,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003078,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003134,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003173,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003182,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003184,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003236,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003273,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003309,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003310,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003403,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003409,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003436,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003461,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003479,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003518,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003526,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003648,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003668,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003688,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003749,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003763,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003773,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003781,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003787,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003791,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003893,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003935,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003947,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_003958,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004052,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004088,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004123,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004181,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004216,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004226,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004237,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004246,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004258,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004269,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004332,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004383,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004395,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004409,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004481,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004489,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004550,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004557,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004591,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004607,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004629,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004690,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004706,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004716,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004738,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004749,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004774,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004865,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004885,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004917,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004942,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_004976,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005012,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005025,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005065,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005133,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005140,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005182,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005229,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005261,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005262,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005307,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005317,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005329,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005361,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005488,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005546,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005557,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005599,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005615,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005616,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005636,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005641,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005642,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005671,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005685,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005693,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005707,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005717,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005739,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005742,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005763,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005772,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005777,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005778,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005780,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005795,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005804,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005806,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005844,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005854,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005861,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005869,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005924,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005960,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_005975,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006003,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006041,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006122,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006171,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006180,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006306,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006415,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006455,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006606,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006642,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006655,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006688,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006714,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006838,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_006878,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007283,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007286,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007347,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007367,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007371,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007402,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007502,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007504,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007526,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007824,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007909,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007925,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_007927,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008149,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008175,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008256,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008294,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008444,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008465,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008528,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008641,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008671,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008676,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008806,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008815,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008861,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008892,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_008905,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009123,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009204,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009352,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009371,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009596,both,Retained
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009650,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009824,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009832,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009837,right_only,Expanded search only
+Apis_mellifera,Tak1__NP_524080.1,AMEL_009908,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_000433,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_000541,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_001335,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_001775,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_001971,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_001973,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_002013,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_002354,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_002423,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_002561,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_002585,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_002674,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_002885,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_002934,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_003016,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_003126,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_003223,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_003312,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_003322,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_003506,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_003587,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_003802,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_004178,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_004444,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_004516,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_004589,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_004729,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_004740,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_004941,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005177,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005195,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005247,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005548,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005568,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005674,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005687,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005717,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005741,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_005903,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_006111,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_006341,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_006405,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_006559,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_006882,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_007116,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_007294,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_007567,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_007569,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_007969,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_008136,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_008692,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_008706,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_009049,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_009166,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_009207,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_009214,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_009328,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_009645,both,Retained
+Apis_mellifera,cactus__NP_001260496.1,AMEL_009909,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_000011,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_000099,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_000234,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_002865,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_002878,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_003086,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_004607,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_005458,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_005839,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_006150,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_006286,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_006714,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_008387,both,Retained
+Apis_mellifera,domeless__NP_523412.1,AMEL_009327,both,Retained
+Apis_mellifera,dorsal__NP_001286014.1,AMEL_000092,both,Retained
+Apis_mellifera,dorsal__NP_001286014.1,AMEL_004823,both,Retained
+Apis_mellifera,dorsal__NP_001286014.1,AMEL_007116,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_000066,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_000070,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_000110,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_000163,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_000631,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_000736,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_001275,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_001423,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_001554,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002061,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002561,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002600,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002624,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002686,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002714,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002746,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002758,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002769,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002814,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002861,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_002900,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003040,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003043,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003078,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003134,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003173,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003182,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003184,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003236,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003273,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003309,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003403,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003409,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003436,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003461,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003479,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003481,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003518,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003526,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003648,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003668,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003688,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003749,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003763,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003773,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003781,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003787,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003791,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003893,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003935,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003947,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_003958,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004052,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004088,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004123,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004181,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004216,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004226,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004237,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004246,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004258,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004383,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004395,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004409,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004481,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004489,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004550,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004557,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004591,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004607,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004629,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004690,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004706,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004716,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004738,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004749,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004774,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004865,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004885,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004917,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_004942,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005012,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005049,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005065,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005133,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005140,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005182,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005229,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005307,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005317,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005329,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005361,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005488,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005546,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005557,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005599,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005615,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005616,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005636,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005641,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005642,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005671,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005685,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005693,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005707,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005717,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005739,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005742,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005763,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005772,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005778,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005780,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005795,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005804,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005806,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005844,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005854,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005861,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005869,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005924,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005960,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_005975,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006003,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006041,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006122,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006170,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006171,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006180,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006306,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006455,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006606,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006642,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006655,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006657,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006688,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006714,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006878,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_006967,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007283,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007347,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007367,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007371,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007402,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007504,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007526,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007824,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007909,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007925,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_007927,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008175,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008256,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008294,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008528,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008641,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008671,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008676,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008806,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008815,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008861,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008892,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_008905,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009123,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009204,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009352,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009596,both,Retained
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009650,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009824,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009832,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009837,right_only,Expanded search only
+Apis_mellifera,hopscotch__NP_511119.2,AMEL_009908,right_only,Expanded search only
+Apis_mellifera,imd__NP_001286572.1,AMEL_000162,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_000066,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_000070,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_000110,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_000124,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_000163,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_000631,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_000736,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_001275,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_001423,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_001554,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002061,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002561,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002600,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002624,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002686,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002714,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002746,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002758,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002769,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002861,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_002900,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003040,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003134,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003173,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003182,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003184,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003236,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003309,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003409,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003436,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003461,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003479,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003518,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003526,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003668,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003688,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003749,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003763,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003781,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003787,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003791,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003893,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003935,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003947,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_003958,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004052,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004088,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004123,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004181,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004216,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004226,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004237,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004246,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004258,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004383,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004395,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004409,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004489,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004591,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004607,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004690,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004706,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004716,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004738,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004749,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004774,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004865,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004917,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004942,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_004976,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005025,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005133,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005140,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005182,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005229,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005262,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005307,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005317,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005329,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005361,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005488,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005546,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005557,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005599,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005615,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005616,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005636,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005641,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005642,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005671,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005685,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005693,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005707,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005717,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005739,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005742,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005763,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005772,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005777,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005778,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005780,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005804,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005806,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005844,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005854,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005861,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005869,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005924,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005960,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_005975,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006003,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006041,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006122,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006171,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006180,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006306,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006415,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006455,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006606,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006642,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006655,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006688,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006838,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006878,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_006967,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007283,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007286,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007347,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007367,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007371,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007402,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007504,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007526,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007824,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007909,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007925,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_007927,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008175,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008256,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008444,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008528,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008641,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008671,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008676,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008806,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008815,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008861,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008892,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_008905,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009123,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009204,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009352,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009371,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009596,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009650,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009824,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009832,right_only,Expanded search only
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009837,both,Retained
+Apis_mellifera,pelle__NP_001263008.1,AMEL_009908,both,Retained
+Apis_mellifera,r2d2__NP_001162903.1,AMEL_006649,both,Retained
+Apis_mellifera,r2d2__NP_001162903.1,AMEL_008534,both,Retained
+Apis_mellifera,tube__NP_001189164.1,AMEL_008441,both,Retained
+Bombus_impatiens,Ago1__NP_001246314.1,BIMP_002993,both,Retained
+Bombus_impatiens,Ago1__NP_001246314.1,BIMP_004217,both,Retained
+Bombus_impatiens,Ago1__NP_001246314.1,BIMP_006970,both,Retained
+Bombus_impatiens,Ago1__NP_001246314.1,BIMP_007850,both,Retained
+Bombus_impatiens,Ago2__NP_730054.1,BIMP_002993,both,Retained
+Bombus_impatiens,Ago2__NP_730054.1,BIMP_004217,both,Retained
+Bombus_impatiens,Ago2__NP_730054.1,BIMP_006970,both,Retained
+Bombus_impatiens,Ago2__NP_730054.1,BIMP_007850,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_001336,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_001709,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_002824,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_003347,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_003778,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_004564,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_004623,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_005438,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_005715,both,Retained
+Bombus_impatiens,Dcr-1__NP_524453.1,BIMP_008381,both,Retained
+Bombus_impatiens,Dcr-2__NP_523778.2,BIMP_003606,both,Retained
+Bombus_impatiens,Dcr-2__NP_523778.2,BIMP_004564,both,Retained
+Bombus_impatiens,Dcr-2__NP_523778.2,BIMP_004623,both,Retained
+Bombus_impatiens,Dcr-2__NP_523778.2,BIMP_005438,both,Retained
+Bombus_impatiens,Dredd__NP_477249.3,BIMP_000135,both,Retained
+Bombus_impatiens,Dredd__NP_477249.3,BIMP_000177,both,Retained
+Bombus_impatiens,Dredd__NP_477249.3,BIMP_001053,both,Retained
+Bombus_impatiens,Dredd__NP_477249.3,BIMP_002788,both,Retained
+Bombus_impatiens,Dredd__NP_477249.3,BIMP_005431,both,Retained
+Bombus_impatiens,Fadd__NP_651006.1,BIMP_005344,both,Retained
+Bombus_impatiens,MyD88__NP_001260821.1,BIMP_007759,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_000061,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_000117,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_000178,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_000256,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_000331,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_000550,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_001462,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_001682,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_001726,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_001854,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_002078,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_002224,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_002710,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_002899,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_002923,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_002944,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_003091,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_003868,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_003870,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_004549,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_004600,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_004762,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_005159,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_005723,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_005727,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_005979,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_006186,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_006205,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_006207,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_006290,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_006459,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_006620,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_006921,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_008049,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_008461,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_008513,both,Retained
+Bombus_impatiens,Relish__NP_477094.1,BIMP_009735,both,Retained
+Bombus_impatiens,Stat92E__NP_001262760.1,BIMP_003197,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000117,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000121,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000196,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000246,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000265,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000306,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000321,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000356,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000393,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000441,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000452,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000521,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000539,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000611,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000710,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000718,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000734,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000751,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_000851,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001099,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001103,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001120,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001123,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001185,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001209,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001218,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001271,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001272,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001372,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001387,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001390,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001421,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001429,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001527,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001588,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001633,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001710,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001750,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001772,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001773,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001877,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001888,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001901,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001918,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_001984,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002002,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002016,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002048,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002163,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002201,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002284,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002318,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002372,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002377,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002400,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002572,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002621,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002631,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002720,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002753,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_002967,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003007,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003015,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003016,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003017,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003066,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003113,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003154,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003193,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003229,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003352,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003388,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003418,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003557,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003562,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003564,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003603,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003607,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003674,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003707,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003762,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003769,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003878,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003969,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_003991,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004001,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004033,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004036,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004038,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004059,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004122,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004137,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004270,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004318,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004421,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004471,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004518,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004542,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004599,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004722,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004773,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004817,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004822,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004837,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004922,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004935,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_004971,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005000,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005005,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005021,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005026,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005039,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005105,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005196,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005295,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005310,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005386,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005529,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005688,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005763,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005835,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005907,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005943,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_005951,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006004,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006047,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006084,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006111,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006223,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006242,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006264,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006386,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006480,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006584,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006628,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006737,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006741,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006783,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006793,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006832,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006843,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_006899,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007032,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007033,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007043,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007059,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007067,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007151,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007163,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007291,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007295,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007311,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007313,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007319,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007336,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007454,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007551,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007568,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007672,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007673,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007786,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007871,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_007895,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008078,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008237,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008249,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008346,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008456,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008458,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008528,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008550,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008752,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008761,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008780,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008881,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008920,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_008987,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_009069,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_009393,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_009423,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_009774,both,Retained
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_009896,right_only,Expanded search only
+Bombus_impatiens,Tak1__NP_524080.1,BIMP_009958,right_only,Expanded search only
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_000061,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_000117,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_000178,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_000256,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_000331,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_000374,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_000549,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_000550,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001115,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001192,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001269,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001408,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001462,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001611,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001675,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001682,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_001854,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_002078,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_002224,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_002419,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_002531,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_002710,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_002899,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_002923,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_002944,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_003091,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_003358,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_003375,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_003423,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_003643,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_003868,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_003870,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_004038,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_004358,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_004522,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_004549,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_004600,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_004762,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_005030,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_005159,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_005723,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_005727,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_005979,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_006186,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_006205,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_006207,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_006290,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_006459,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_006620,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_006765,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_006921,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_007630,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_007669,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_008049,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_008297,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_008307,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_008513,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_008559,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_008725,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_009735,both,Retained
+Bombus_impatiens,cactus__NP_001260496.1,BIMP_009746,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_001212,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_001930,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_002152,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_003287,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_003370,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_003537,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_003762,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_004434,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_004653,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_004991,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_005062,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_006047,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_006713,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_007520,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_008687,both,Retained
+Bombus_impatiens,domeless__NP_523412.1,BIMP_008754,both,Retained
+Bombus_impatiens,dorsal__NP_001286014.1,BIMP_001726,both,Retained
+Bombus_impatiens,dorsal__NP_001286014.1,BIMP_004600,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000117,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000121,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000196,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000246,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000265,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000306,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000321,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000356,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000441,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000452,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000521,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000539,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000611,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000710,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000718,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000734,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_000851,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001099,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001103,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001120,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001123,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001185,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001209,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001218,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001272,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001372,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001387,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001390,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001421,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001429,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001527,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001588,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001633,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001750,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001772,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001773,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001877,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001888,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001901,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001918,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_001984,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002002,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002048,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002163,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002201,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002284,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002318,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002372,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002377,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002400,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002572,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002621,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002631,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002720,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002753,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_002967,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003015,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003017,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003066,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003113,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003154,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003229,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003388,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003418,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003557,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003562,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003564,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003603,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003607,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003674,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003700,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003707,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003762,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003769,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003878,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003969,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_003991,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004001,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004036,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004038,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004059,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004122,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004270,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004421,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004471,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004518,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004542,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004599,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004722,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004753,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004773,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004817,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004822,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004837,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004913,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004922,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004935,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_004971,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005000,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005005,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005026,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005039,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005105,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005310,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005386,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005529,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005688,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005759,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005763,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005835,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005907,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005943,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_005951,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006004,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006047,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006084,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006111,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006209,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006223,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006242,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006264,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006386,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006480,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006584,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006628,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006737,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006741,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006745,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006783,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006793,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006832,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006843,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_006899,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007032,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007033,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007043,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007059,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007067,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007151,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007163,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007291,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007295,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007311,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007313,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007319,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007336,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007454,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007568,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007672,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007673,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007786,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007871,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_007895,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008078,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008237,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008249,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008346,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008456,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008458,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008528,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008550,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008752,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008780,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008881,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008920,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_008987,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_009423,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_009774,both,Retained
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_009896,right_only,Expanded search only
+Bombus_impatiens,hopscotch__NP_511119.2,BIMP_009958,right_only,Expanded search only
+Bombus_impatiens,imd__NP_001286572.1,BIMP_002069,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000117,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000121,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000196,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000246,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000265,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000306,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000321,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000393,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000441,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000452,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000521,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000539,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000564,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000611,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000710,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000718,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000734,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000751,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_000851,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001099,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001103,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001120,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001123,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001185,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001209,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001218,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001272,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001372,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001387,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001390,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001421,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001429,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001527,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001588,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001633,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001710,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001750,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001772,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001773,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001877,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001888,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001901,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_001984,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002002,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002016,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002048,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002163,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002201,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002318,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002372,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002377,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002621,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002631,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002720,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002753,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_002967,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003017,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003066,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003113,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003154,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003193,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003229,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003352,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003388,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003418,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003557,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003562,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003564,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003603,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003674,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003707,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003769,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003878,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003969,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_003991,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004001,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004036,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004059,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004122,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004137,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004270,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004318,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004421,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004471,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004518,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004542,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004599,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004722,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004773,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004817,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004837,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004922,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_004935,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005000,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005005,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005021,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005026,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005039,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005196,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005295,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005310,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005386,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005529,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005688,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005763,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005907,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005943,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_005951,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006004,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006084,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006111,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006223,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006242,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006264,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006386,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006480,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006584,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006628,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006737,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006741,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006793,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006832,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006843,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_006899,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007032,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007033,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007043,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007059,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007067,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007151,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007163,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007291,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007295,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007311,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007313,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007319,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007336,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007454,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007568,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007786,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007871,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_007895,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008078,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008237,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008249,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008346,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008456,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008458,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008528,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008550,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008752,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008780,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008881,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008920,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_008987,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_009069,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_009423,right_only,Expanded search only
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_009774,both,Retained
+Bombus_impatiens,pelle__NP_001263008.1,BIMP_009896,right_only,Expanded search only
+Bombus_impatiens,r2d2__NP_001162903.1,BIMP_001707,both,Retained
+Bombus_impatiens,r2d2__NP_001162903.1,BIMP_004686,both,Retained
+Bombus_impatiens,tube__NP_001189164.1,BIMP_004477,both,Retained
+Bombus_terrestris,Ago1__NP_001246314.1,BTER_002203,both,Retained
+Bombus_terrestris,Ago1__NP_001246314.1,BTER_003392,both,Retained
+Bombus_terrestris,Ago1__NP_001246314.1,BTER_004289,both,Retained
+Bombus_terrestris,Ago1__NP_001246314.1,BTER_007181,both,Retained
+Bombus_terrestris,Ago2__NP_730054.1,BTER_002203,both,Retained
+Bombus_terrestris,Ago2__NP_730054.1,BTER_003392,both,Retained
+Bombus_terrestris,Ago2__NP_730054.1,BTER_004289,both,Retained
+Bombus_terrestris,Ago2__NP_730054.1,BTER_007181,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_000556,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_000631,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_001455,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_002614,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_005978,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_007129,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_007211,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_007370,both,Retained
+Bombus_terrestris,Dcr-1__NP_524453.1,BTER_007593,both,Retained
+Bombus_terrestris,Dcr-2__NP_523778.2,BTER_000631,both,Retained
+Bombus_terrestris,Dcr-2__NP_523778.2,BTER_001629,both,Retained
+Bombus_terrestris,Dcr-2__NP_523778.2,BTER_007129,both,Retained
+Bombus_terrestris,Dcr-2__NP_523778.2,BTER_007593,both,Retained
+Bombus_terrestris,Dredd__NP_477249.3,BTER_001504,both,Retained
+Bombus_terrestris,Dredd__NP_477249.3,BTER_002508,both,Retained
+Bombus_terrestris,Dredd__NP_477249.3,BTER_004146,both,Retained
+Bombus_terrestris,Dredd__NP_477249.3,BTER_008724,both,Retained
+Bombus_terrestris,Dredd__NP_477249.3,BTER_008742,both,Retained
+Bombus_terrestris,Fadd__NP_651006.1,BTER_005722,both,Retained
+Bombus_terrestris,MyD88__NP_001260821.1,BTER_000031,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_000007,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_000009,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_000016,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_000270,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_000473,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_000771,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_000922,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_001117,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_001385,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_001414,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_001555,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_002064,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_003219,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_003314,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_003324,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_003362,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_003434,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_003603,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_003816,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_003848,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_004077,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_004237,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_004327,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_004601,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_005016,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_005033,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_005391,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_005664,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_005748,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_005820,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_005933,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_006148,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_006382,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_007564,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_007758,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_008302,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_008469,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_009056,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_009188,both,Retained
+Bombus_terrestris,Relish__NP_477094.1,BTER_009313,both,Retained
+Bombus_terrestris,Stat92E__NP_001262760.1,BTER_004951,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000006,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000028,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000029,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000030,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000141,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000229,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000405,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000422,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000554,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000632,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000636,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000647,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000679,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000725,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000761,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000796,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000882,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000908,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_000984,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001057,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001108,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001132,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001152,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001169,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001180,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001197,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001262,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001346,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001381,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001479,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001532,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001673,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001728,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001783,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001851,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_001944,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002189,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002265,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002292,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002316,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002334,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002397,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002457,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002548,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002576,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002582,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002606,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002704,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002710,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002732,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002739,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002755,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002865,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002885,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002962,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002964,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_002999,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003109,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003161,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003202,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003214,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003240,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003249,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003277,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003380,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003458,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003574,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003708,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003785,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003807,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003843,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003881,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_003971,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004023,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004036,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004190,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004235,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004237,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004281,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004375,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004376,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004386,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004433,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004468,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004481,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004501,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004515,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004548,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004585,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004726,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004785,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004819,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_004987,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005003,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005022,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005070,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005105,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005139,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005175,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005208,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005250,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005297,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005311,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005331,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005362,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005473,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005608,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005628,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005641,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005676,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005784,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005852,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_005963,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006007,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006023,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006096,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006147,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006281,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006297,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006377,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006394,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006409,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006424,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006440,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006538,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006660,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006710,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006790,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006836,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006917,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_006980,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007074,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007088,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007261,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007342,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007420,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007462,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007498,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007517,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007532,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007697,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007703,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007715,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007721,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007729,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007782,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007822,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007863,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007898,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007933,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007949,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_007951,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008030,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008047,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008048,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008069,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008076,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008178,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008209,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008275,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008336,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008384,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008449,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008529,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008546,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008551,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008629,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008644,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008659,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008668,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008675,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008699,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008717,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008766,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008841,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_008916,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_009333,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_009484,both,Retained
+Bombus_terrestris,Tak1__NP_524080.1,BTER_009574,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_009587,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_009590,right_only,Expanded search only
+Bombus_terrestris,Tak1__NP_524080.1,BTER_009770,right_only,Expanded search only
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000009,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000016,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000270,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000473,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000562,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000715,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000771,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000898,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_000922,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_001117,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_001385,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_001414,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_001555,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_001589,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_002064,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_002117,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003219,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003314,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003324,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003362,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003434,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003486,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003505,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003587,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003603,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003704,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003816,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003848,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_003851,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_004016,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_004057,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_004077,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_004237,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_004327,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_004606,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_004662,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_004886,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005010,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005016,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005020,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005033,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005209,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005250,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005301,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005391,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005664,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005748,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005820,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_005933,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_006026,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_006136,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_006148,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_006370,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_006382,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_006793,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_007564,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_007758,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_008302,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_008449,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_008469,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_009056,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_009188,both,Retained
+Bombus_terrestris,cactus__NP_001260496.1,BTER_009313,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_000238,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_000834,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_001027,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_001205,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_001632,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_001728,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_001880,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_002393,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_003545,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_003662,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_003681,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_004023,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_004484,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_006495,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_006663,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_008235,both,Retained
+Bombus_terrestris,domeless__NP_523412.1,BTER_009045,both,Retained
+Bombus_terrestris,dorsal__NP_001286014.1,BTER_000007,both,Retained
+Bombus_terrestris,dorsal__NP_001286014.1,BTER_000016,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000028,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000029,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000030,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000141,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000163,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000229,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000405,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000554,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000632,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000636,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000647,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000679,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000725,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000761,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000796,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000882,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000908,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_000984,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001057,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001108,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001132,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001152,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001169,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001180,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001197,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001262,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001346,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001381,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001479,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001532,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001728,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001783,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001851,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_001944,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002189,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002265,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002292,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002334,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002397,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002457,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002548,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002576,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002582,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002606,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002704,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002710,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002732,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002739,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002755,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002865,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002885,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002962,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002964,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_002999,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003161,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003202,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003240,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003249,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003277,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003380,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003458,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003574,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003618,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003708,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003785,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003843,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003881,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_003971,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004023,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004036,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004190,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004235,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004237,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004281,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004375,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004376,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004386,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004433,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004468,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004481,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004501,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004515,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004548,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004585,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004726,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004785,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004819,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_004987,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005003,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005022,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005070,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005105,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005139,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005208,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005250,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005297,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005311,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005331,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005355,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005362,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005473,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005608,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005628,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005641,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005676,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005784,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005852,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_005963,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006023,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006027,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006096,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006147,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006297,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006377,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006394,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006424,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006440,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006538,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006660,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006710,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006790,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006836,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_006917,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007088,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007261,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007342,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007420,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007462,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007498,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007517,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007532,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007697,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007703,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007715,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007721,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007729,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007782,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007822,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007863,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007898,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007933,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007949,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_007951,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008030,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008048,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008069,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008076,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008130,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008209,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008275,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008336,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008384,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008529,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008546,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008551,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008629,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008659,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008668,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008675,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008699,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008717,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008766,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008841,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_008916,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_009333,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_009484,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_009574,right_only,Expanded search only
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_009590,both,Retained
+Bombus_terrestris,hopscotch__NP_511119.2,BTER_009770,right_only,Expanded search only
+Bombus_terrestris,imd__NP_001286572.1,BTER_005969,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000006,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000028,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000029,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000030,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000141,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000405,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000422,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000554,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000632,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000636,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000647,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000679,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000725,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000761,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000796,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000882,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000908,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_000984,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001057,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001108,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001132,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001152,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001169,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001180,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001197,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001262,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001346,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001381,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001479,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001532,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001673,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001783,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001851,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_001944,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002189,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002265,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002397,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002457,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002548,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002582,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002704,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002710,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002732,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002739,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002865,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002885,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002962,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_002964,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003056,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003109,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003161,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003202,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003214,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003240,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003249,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003380,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003458,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003574,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003708,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003785,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003807,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003843,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003881,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_003971,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004036,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004190,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004235,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004237,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004281,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004375,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004376,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004386,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004433,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004468,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004481,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004501,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004515,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004548,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004785,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004819,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_004987,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005003,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005022,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005070,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005139,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005208,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005311,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005331,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005362,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005473,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005608,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005628,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005641,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005676,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005784,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005852,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_005963,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006023,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006096,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006147,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006297,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006377,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006394,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006409,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006424,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006440,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006538,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006660,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006710,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006790,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006836,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006917,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_006980,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007074,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007088,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007261,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007420,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007462,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007517,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007532,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007697,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007703,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007715,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007721,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007729,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007782,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007822,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007863,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007898,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007933,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007949,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_007951,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008030,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008047,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008048,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008069,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008076,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008209,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008275,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008336,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008384,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008449,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008529,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008551,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008629,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008659,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008668,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008675,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008699,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008717,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008766,right_only,Expanded search only
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008841,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_008916,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_009333,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_009484,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_009590,both,Retained
+Bombus_terrestris,pelle__NP_001263008.1,BTER_009770,right_only,Expanded search only
+Bombus_terrestris,r2d2__NP_001162903.1,BTER_002228,both,Retained
+Bombus_terrestris,r2d2__NP_001162903.1,BTER_003059,both,Retained
+Bombus_terrestris,r2d2__NP_001162903.1,BTER_008736,both,Retained
+Bombus_terrestris,tube__NP_001189164.1,BTER_001147,both,Retained
+Megachile_rotundata,Ago1__NP_001246314.1,MROT_000019,both,Retained
+Megachile_rotundata,Ago1__NP_001246314.1,MROT_000020,both,Retained
+Megachile_rotundata,Ago1__NP_001246314.1,MROT_000021,both,Retained
+Megachile_rotundata,Ago1__NP_001246314.1,MROT_001256,both,Retained
+Megachile_rotundata,Ago1__NP_001246314.1,MROT_009443,both,Retained
+Megachile_rotundata,Ago2__NP_730054.1,MROT_000019,both,Retained
+Megachile_rotundata,Ago2__NP_730054.1,MROT_000020,both,Retained
+Megachile_rotundata,Ago2__NP_730054.1,MROT_000021,both,Retained
+Megachile_rotundata,Ago2__NP_730054.1,MROT_001256,both,Retained
+Megachile_rotundata,Ago2__NP_730054.1,MROT_009443,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_000592,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_000595,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_000596,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_002516,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_003818,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_004972,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_009465,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_009637,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_009686,both,Retained
+Megachile_rotundata,Dcr-1__NP_524453.1,MROT_010284,both,Retained
+Megachile_rotundata,Dcr-2__NP_523778.2,MROT_000595,both,Retained
+Megachile_rotundata,Dcr-2__NP_523778.2,MROT_000596,both,Retained
+Megachile_rotundata,Dcr-2__NP_523778.2,MROT_000792,both,Retained
+Megachile_rotundata,Dcr-2__NP_523778.2,MROT_009637,both,Retained
+Megachile_rotundata,Dredd__NP_477249.3,MROT_000670,both,Retained
+Megachile_rotundata,Dredd__NP_477249.3,MROT_000675,both,Retained
+Megachile_rotundata,Dredd__NP_477249.3,MROT_002233,both,Retained
+Megachile_rotundata,Dredd__NP_477249.3,MROT_004216,both,Retained
+Megachile_rotundata,Fadd__NP_651006.1,MROT_000786,both,Retained
+Megachile_rotundata,MyD88__NP_001260821.1,MROT_007921,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_000161,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_000182,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_000194,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_000636,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_000846,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_001021,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_001251,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_001296,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_001314,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_001350,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_001755,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_001988,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_002524,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_002723,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_003680,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_004319,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_004487,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_004692,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_004723,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_004905,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_005132,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_005487,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_005490,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_005900,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_006151,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_006612,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_006707,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_006718,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_007417,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_007804,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_007927,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_008382,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_008512,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_009116,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_009523,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_009607,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_009843,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_010082,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_010182,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_010226,both,Retained
+Megachile_rotundata,Relish__NP_477094.1,MROT_010344,both,Retained
+Megachile_rotundata,Stat92E__NP_001262760.1,MROT_008941,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000053,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000064,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000065,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000085,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000098,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000117,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000185,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000200,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000274,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000290,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000361,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000362,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000367,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000401,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000409,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000410,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000411,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000413,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000414,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000415,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000441,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000599,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000681,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000726,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000730,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000753,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000778,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000788,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000888,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000891,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000947,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_000948,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001022,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001081,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001082,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001107,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001137,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001190,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001263,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001296,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001365,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001379,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001467,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001638,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001666,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001741,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001806,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001829,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001867,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_001998,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002029,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002093,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002237,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002240,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002293,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002425,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002504,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002624,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002692,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002708,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002891,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_002998,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003020,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003188,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003226,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003262,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003276,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003290,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003347,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003363,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003393,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003396,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003485,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003558,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003570,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003645,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003688,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003734,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003738,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003767,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003773,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003786,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_003843,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004022,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004208,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004284,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004322,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004326,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004327,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004464,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004505,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004531,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004625,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004663,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004838,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004857,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004870,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_004877,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005020,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005025,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005033,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005036,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005188,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005643,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005697,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005732,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_005900,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_006489,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_006558,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_006591,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_007739,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_007750,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_007807,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_007836,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_007886,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_007894,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_007984,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008065,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008085,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008122,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008203,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008221,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008222,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008246,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008291,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008314,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008315,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008316,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008319,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008320,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008321,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008425,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008441,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008476,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008516,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008552,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008565,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008703,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008705,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008851,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008875,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008915,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_008916,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009044,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009103,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009183,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009345,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009390,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009444,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009445,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009451,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009466,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009506,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009535,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009621,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009625,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009754,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009766,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009787,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009793,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009801,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009807,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009828,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009830,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009831,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009895,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_009950,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010065,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010094,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010111,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010171,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010175,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010263,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010270,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010290,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010336,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010365,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010382,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010383,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010543,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010557,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010558,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010559,right_only,Expanded search only
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010640,both,Retained
+Megachile_rotundata,Tak1__NP_524080.1,MROT_010644,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_000161,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_000182,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_000194,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_000846,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001021,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001159,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001251,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001296,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001314,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001350,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001471,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001755,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_001988,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_002406,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_002411,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_002524,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_002643,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_002663,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_002723,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_002852,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_003064,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_003087,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_003203,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_003282,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_003376,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_003680,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_004319,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_004487,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_004571,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_004692,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_004723,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_004776,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_004905,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_005132,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_005374,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_005487,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_005490,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_005900,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_005929,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_006278,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_006612,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_006687,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_006707,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_006718,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_007417,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_007418,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_007539,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_007750,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_007804,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_007819,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_007927,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_008382,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_008512,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_008741,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_009116,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_009523,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_009607,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_009843,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_010059,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_010082,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_010182,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_010226,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_010312,both,Retained
+Megachile_rotundata,cactus__NP_001260496.1,MROT_010649,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_000677,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_000678,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_000679,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_002175,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_002209,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_002756,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_003808,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_005107,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_007718,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_009624,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_009757,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_010376,both,Retained
+Megachile_rotundata,domeless__NP_523412.1,MROT_010382,both,Retained
+Megachile_rotundata,dorsal__NP_001286014.1,MROT_000636,both,Retained
+Megachile_rotundata,dorsal__NP_001286014.1,MROT_008512,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000053,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000064,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000065,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000085,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000098,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000117,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000185,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000200,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000274,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000361,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000362,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000367,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000401,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000409,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000410,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000411,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000413,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000414,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000415,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000441,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000599,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000681,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000726,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000730,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000753,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000778,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000788,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000888,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000891,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000947,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_000948,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001022,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001081,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001082,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001107,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001137,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001190,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001263,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001296,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001365,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001379,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001467,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001638,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001666,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001741,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001806,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001829,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001867,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_001998,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002029,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002093,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002237,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002240,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002293,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002425,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002504,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002570,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002624,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002692,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002708,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002891,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_002998,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003020,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003188,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003226,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003262,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003276,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003290,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003347,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003393,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003485,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003558,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003570,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003645,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003734,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003767,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003773,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003786,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_003843,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004022,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004141,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004208,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004284,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004322,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004327,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004370,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004464,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004505,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004625,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004838,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004857,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004870,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_004877,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005020,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005025,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005033,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005036,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005188,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005643,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005697,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005732,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_005900,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_006558,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_006591,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_007739,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_007750,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_007807,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_007836,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_007886,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_007894,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008065,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008085,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008122,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008203,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008221,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008222,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008246,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008291,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008309,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008314,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008315,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008316,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008319,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008320,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008321,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008425,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008441,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008476,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008516,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008552,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008565,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008703,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008705,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008851,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008875,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008915,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_008916,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009044,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009103,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009183,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009345,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009390,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009444,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009451,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009466,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009506,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009535,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009621,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009625,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009766,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009787,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009801,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009807,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009828,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009830,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009831,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_009895,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010065,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010073,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010094,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010111,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010171,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010175,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010263,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010270,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010336,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010365,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010382,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010383,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010543,both,Retained
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010559,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010640,right_only,Expanded search only
+Megachile_rotundata,hopscotch__NP_511119.2,MROT_010644,both,Retained
+Megachile_rotundata,imd__NP_001286572.1,MROT_009852,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000053,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000064,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000065,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000085,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000098,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000117,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000185,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000200,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000274,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000361,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000362,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000367,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000401,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000409,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000410,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000411,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000413,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000414,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000415,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000681,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000726,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000730,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000753,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000778,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000788,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000888,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000891,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000947,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_000948,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001022,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001081,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001107,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001137,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001190,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001263,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001296,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001379,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001467,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001638,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001666,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001741,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001806,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001829,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001867,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_001998,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002029,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002093,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002237,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002240,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002293,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002504,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002624,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002692,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002708,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002891,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_002998,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003020,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003188,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003226,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003262,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003276,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003290,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003347,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003396,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003485,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003558,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003570,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003645,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003688,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003734,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003738,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003767,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003773,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003786,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_003843,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004022,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004208,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004326,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004327,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004464,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004505,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004531,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004625,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004663,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_004838,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_005020,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_005033,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_005036,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_005188,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_005643,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_005697,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_005732,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_005900,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_006591,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_007739,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_007750,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_007807,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_007836,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_007886,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_007894,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008065,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008085,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008122,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008203,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008221,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008222,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008246,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008291,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008314,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008315,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008316,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008319,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008320,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008321,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008425,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008441,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008476,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008516,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008552,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008565,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008703,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008705,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008851,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008875,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008915,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_008916,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009044,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009103,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009183,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009345,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009390,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009444,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009445,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009451,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009466,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009506,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009535,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009621,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009625,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009754,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009766,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009787,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009801,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009828,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009830,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009831,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009895,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_009950,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010065,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010094,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010111,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010175,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010263,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010270,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010290,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010336,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010365,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010382,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010383,right_only,Expanded search only
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010543,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010640,both,Retained
+Megachile_rotundata,pelle__NP_001263008.1,MROT_010644,both,Retained
+Megachile_rotundata,r2d2__NP_001162903.1,MROT_001509,both,Retained
+Megachile_rotundata,r2d2__NP_001162903.1,MROT_001653,both,Retained
+Megachile_rotundata,r2d2__NP_001162903.1,MROT_005696,both,Retained
+Megachile_rotundata,r2d2__NP_001162903.1,MROT_010485,both,Retained
+Megachile_rotundata,tube__NP_001189164.1,MROT_010571,both,Retained

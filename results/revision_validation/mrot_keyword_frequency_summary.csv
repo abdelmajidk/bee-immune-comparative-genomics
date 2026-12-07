@@ -1,0 +1,34 @@
+keyword,substring_gene_count,word_boundary_gene_count,difference
+stat,19,0,19
+lectin,12,8,4
+toll,12,9,3
+serpin,2,1,1
+serine protease,23,23,0
+peptidoglycan,8,8,0
+peroxidase,5,5,0
+scavenger receptor,4,4,0
+argonaute,4,4,0
+dorsal,3,3,0
+defensin,2,2,0
+lysozyme,2,2,0
+phenoloxidase,2,2,0
+dual oxidase,2,2,0
+immune,1,1,0
+spatzle,1,1,0
+myd88,1,1,0
+imd,1,1,0
+relish,1,1,0
+pgrp,1,1,0
+thioester-containing,1,1,0
+cactus,1,1,0
+hymenoptaecin,1,1,0
+antimicrobial,0,0,0
+prophenoloxidase,0,0,0
+clip-domain,0,0,0
+jak,0,0,0
+rna interference,0,0,0
+dicer,0,0,0
+abaecin,0,0,0
+cecropin,0,0,0
+attacin,0,0,0
+diptericin,0,0,0

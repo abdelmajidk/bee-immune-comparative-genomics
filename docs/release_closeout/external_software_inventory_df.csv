@@ -1,0 +1,19 @@
+software,available_on_path,version_query,return_code,availability,observed_version_output
+blastp,True,-version,0.0,VERSION_COMMAND_COMPLETED,"blastp: 2.17.1+
+ Package: blast 2.17.0, build Jul 22 2026 12:30:15"
+makeblastdb,True,-version,0.0,VERSION_COMMAND_COMPLETED,"makeblastdb: 2.17.1+
+ Package: blast 2.17.0, build Jul 22 2026 12:30:15"
+diamond,True,version,0.0,VERSION_COMMAND_COMPLETED,diamond version 2.2.4
+orthofinder,False,--version,,NOT_FOUND_ON_PATH,
+mmseqs,False,version,,NOT_FOUND_ON_PATH,
+datasets,True,version,0.0,VERSION_COMMAND_COMPLETED,datasets version: 18.38.0
+interproscan.sh,False,-version,,NOT_FOUND_ON_PATH,
+hmmscan,True,-h,0.0,VERSION_COMMAND_COMPLETED,"# hmmscan :: search sequence(s) against a profile database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Usage: hmmscan [-options] <hmmdb> <seqfile>
+
+Basic options:"
+conda,True,--version,0.0,VERSION_COMMAND_COMPLETED,conda 23.9.0

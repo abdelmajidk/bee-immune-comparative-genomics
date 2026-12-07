@@ -1,0 +1,65 @@
+publication_identifier,filename,worksheet,reported_max_rows,reported_max_columns,validation
+Table S1,Table_S1_Genome_Resources_and_Proteome_Inputs_Updated.xlsx,Genome resources,,,READABLE
+Table S1,Table_S1_Genome_Resources_and_Proteome_Inputs_Updated.xlsx,Proteome inputs,,,READABLE
+Table S1,Table_S1_Genome_Resources_and_Proteome_Inputs_Updated.xlsx,Source assembly S1,,,READABLE
+Table S1,Table_S1_Genome_Resources_and_Proteome_Inputs_Updated.xlsx,Source proteomes S2,,,READABLE
+Table S1,Table_S1_Genome_Resources_and_Proteome_Inputs_Updated.xlsx,Genome provenance,,,READABLE
+Table S2,Table_S2_Immune_Candidate_Inventory_and_Evidence_Updated.xlsx,Candidate inventory,,,READABLE
+Table S2,Table_S2_Immune_Candidate_Inventory_and_Evidence_Updated.xlsx,Original evidence,,,READABLE
+Table S2,Table_S2_Immune_Candidate_Inventory_and_Evidence_Updated.xlsx,Full inventory S3,,,READABLE
+Table S2,Table_S2_Immune_Candidate_Inventory_and_Evidence_Updated.xlsx,Full original S4,,,READABLE
+Table S3,Table_S3_Comparative_Immune_Family_Matrix.xlsx,Family matrix,,,READABLE
+Table S3,Table_S3_Comparative_Immune_Family_Matrix.xlsx,Full family data S5,,,READABLE
+Table S4,Table_S4_Orthogroup_Conservation_and_Selection_Gaps.xlsx,Orthogroup audit,,,READABLE
+Table S4,Table_S4_Orthogroup_Conservation_and_Selection_Gaps.xlsx,Unselected genes,,,READABLE
+Table S4,Table_S4_Orthogroup_Conservation_and_Selection_Gaps.xlsx,Full OG audit S6,,,READABLE
+Table S5,Table_S5_Sequence_Enrichment_and_Permutation.xlsx,Sequence enrichment,,,READABLE
+Table S5,Table_S5_Sequence_Enrichment_and_Permutation.xlsx,Permutation summary,,,READABLE
+Table S5,Table_S5_Sequence_Enrichment_and_Permutation.xlsx,Full sequence S8,,,READABLE
+Table S6,Table_S6_Domain_Curation_and_OG0000186_Review.xlsx,Domain curation,,,READABLE
+Table S6,Table_S6_Domain_Curation_and_OG0000186_Review.xlsx,OG0000186 proteins,,,READABLE
+Table S6,Table_S6_Domain_Curation_and_OG0000186_Review.xlsx,Genomic review,,,READABLE
+Table S6,Table_S6_Domain_Curation_and_OG0000186_Review.xlsx,Full domain S10,,,READABLE
+Table S6,Table_S6_Domain_Curation_and_OG0000186_Review.xlsx,Full OG model S11,,,READABLE
+Table S6,Table_S6_Domain_Curation_and_OG0000186_Review.xlsx,Full genomic S12,,,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,README,39.0,4.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Source_Index,15.0,6.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Summary,31.0,2.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,All_72_Comparisons,73.0,115.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Recovery_Matrix_Codes,19.0,5.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Recovery_Matrix_Labels,19.0,5.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Species_Recovery,5.0,7.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Pathway_Recovery,5.0,6.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Selection_Gaps,31.0,106.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Gap_Classification,3.0,2.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Gaps_by_Species,5.0,3.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Threshold_Sensitivity,21.0,7.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Caution_Records,36.0,113.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Unresolved_Comparisons,6.0,92.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Mrot_Inventory_Recovery,6.0,5.0,READABLE
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,Orthogroup_Consistency,19.0,11.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,README,55.0,4.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Source_Index,24.0,6.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Inventory_Summary,6.0,9.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Gene_Membership,10501.0,20.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Sequence_Enrichment,81.0,20.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Enrichment_Summary,6.0,12.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Molecule_Counts,17.0,6.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Relative_Representation,17.0,6.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Spatial_Sensitivity,6.0,28.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Permutation_Null,10001.0,3.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Close_Pair_Membership,10.0,10.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Genomic_Feature_Tests,11.0,25.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Gene_Span_Sensitivity,6.0,25.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,GC_Sensitivity,6.0,28.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Feature_Distributions,21.0,12.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Feature_Consistency,3.0,14.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Integrated_Full,6.0,61.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Integrated_Compact,6.0,20.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Significance_Classes,26.0,4.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Significance_Matrix,6.0,6.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Robustness_Summary,6.0,6.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Baseline_Reproducibility,5.0,5.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Source_Integrity,5.0,4.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Statistical_Methods,5.0,5.0,READABLE
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,Numerical_Summary,24.0,2.0,READABLE

@@ -1,0 +1,6 @@
+analysis,inventories_evaluated,nominally_significant_inventories,intermediate_or_pooled_BH_inventories,pooled_BH_significant_inventories,inventories_without_nominal_significance
+Sequence_enrichment,5,5,1,0,0
+Spatial_clustering,5,1,0,0,4
+Spatial_dispersion,5,0,0,0,5
+Gene_span,5,3,2,2,2
+GC_content,5,0,0,0,5

@@ -1,0 +1,5 @@
+validation,records_compared,records_matched,discrepancies,validation_passed
+Sequence enrichment table entries,160,160,0,True
+Spatial permutation values,2000,2000,0,True
+Spatial summary statistics,8,8,0,True
+Genomic feature numeric entries,14,14,0,True

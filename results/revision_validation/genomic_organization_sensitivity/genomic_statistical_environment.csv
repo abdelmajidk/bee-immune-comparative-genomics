@@ -1,0 +1,6 @@
+software,version
+Python,3.10.20
+NumPy,1.26.4
+pandas,2.3.3
+SciPy,1.15.2
+statsmodels,0.14.6

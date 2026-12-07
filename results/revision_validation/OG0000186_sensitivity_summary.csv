@@ -1,0 +1,18 @@
+metric,original_83_OGs,excluding_OG0000186,difference
+Total orthogroups,83.0,82.0,-1.0
+Selected candidate records,230.0,229.0,-1.0
+Full orthogroup gene records,366.0,359.0,-7.0
+Selected in all four species,32.0,32.0,0.0
+Selected in all four species (%),38.55421686746988,39.02439024390244,0.4701733764325553
+Full OG in all four species,67.0,66.0,-1.0
+Full OG in all four species (%),80.72289156626506,80.48780487804878,-0.23508668821628476
+Orthogroups with selection gaps,41.0,40.0,-1.0
+Orthogroups with selection gaps (%),49.397590361445786,48.78048780487805,-0.6171025565677368
+Species-orthogroup selection gaps,91.0,88.0,-3.0
+Unselected genes in gap species,104.0,99.0,-5.0
+All unselected genes in full OGs,136.0,130.0,-6.0
+Additional unselected genes in represented species,32.0,31.0,-1.0
+Unequal selected member counts,58.0,57.0,-1.0
+Unequal selected member counts (%),69.87951807228916,69.51219512195122,-0.36732295033793605
+Unequal full member counts,28.0,27.0,-1.0
+Unequal full member counts (%),33.734939759036145,32.926829268292686,-0.8081104907434593

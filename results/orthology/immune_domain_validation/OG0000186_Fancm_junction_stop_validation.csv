@@ -1,0 +1,2 @@
+gene_id,junction_stop_codon,junction_stop_is_valid,fancm_candidate_length_aa,fancm_internal_stops,stop_genomic_start,stop_genomic_end,composite_junction_codon,serpin_independent_frame_offset
+gene-Fancm,TAA,True,1316,0,16468989,16468991,TGC,2

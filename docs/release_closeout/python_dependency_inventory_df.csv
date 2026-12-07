@@ -1,0 +1,15 @@
+package,manuscript_reported_version,current_observed_version,availability,version_comparison
+numpy,1.26.4,1.26.4,INSTALLED,MATCH
+pandas,2.3.3,2.3.3,INSTALLED,MATCH
+biopython,1.87,1.87,INSTALLED,MATCH
+scipy,1.15.2,1.15.2,INSTALLED,MATCH
+statsmodels,0.14.6,0.14.6,INSTALLED,MATCH
+matplotlib,3.10.9,3.10.9,INSTALLED,MATCH
+seaborn,0.13.2,0.13.2,INSTALLED,MATCH
+notebook,7.6.1,7.6.1,INSTALLED,MATCH
+jupyterlab,4.6.2,4.6.2,INSTALLED,MATCH
+openpyxl,,3.1.5,INSTALLED,NO_REPORTED_VERSION
+nbformat,,5.10.4,INSTALLED,NO_REPORTED_VERSION
+Pillow,,12.3.0,INSTALLED,NO_REPORTED_VERSION
+ipykernel,,7.3.0,INSTALLED,NO_REPORTED_VERSION
+packaging,,26.2,INSTALLED,NO_REPORTED_VERSION

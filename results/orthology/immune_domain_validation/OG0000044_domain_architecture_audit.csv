@@ -1,0 +1,6 @@
+species,gene_id,protein_length_aa,domain_architecture,PF12032_CLIP_detected,PF00089_trypsin_detected
+Apis_mellifera,gene-LOC550671,353,PF12032:25-75 | PF00089:109-348,True,True
+Bombus_impatiens,gene-LOC100741694,366,PF12032:33-83 | PF00089:121-358,True,True
+Bombus_impatiens,gene-LOC100743633,359,PF12032:29-79 | PF00089:114-354,True,True
+Bombus_terrestris,gene-LOC100642484,298,PF00089:52-288,False,True
+Bombus_terrestris,gene-VSP,358,PF12032:29-79 | PF00089:112-350,True,True

@@ -1,0 +1,8 @@
+species,gene_id,orthofinder_gene_id,orthogroup,assignment_status,selected_immune_candidate,annotation_review_flag,annotation_review_note
+Apis_mellifera,gene-LOC409579,gene-LOC409579,OG0000186,assigned,False,False,
+Apis_mellifera,gene-LOC726320,gene-LOC726320,OG0000186,assigned,True,False,
+Bombus_impatiens,gene-LOC100741510,gene-LOC100741510,OG0000186,assigned,False,False,
+Bombus_impatiens,gene-LOC100743989,gene-LOC100743989,OG0000186,assigned,False,False,
+Bombus_terrestris,gene-LOC100643999,gene-LOC100643999,OG0000186,assigned,False,False,
+Bombus_terrestris,gene-LOC100644115,gene-LOC100644115,OG0000186,assigned,False,False,
+Megachile_rotundata,gene-Fancm,gene-Fancm,OG0000186,assigned,False,True,High-priority suspected FANCM-tandem-serpin fusion annotation; provisional independent proteins 1316 aa and 851 aa; transcript validation required

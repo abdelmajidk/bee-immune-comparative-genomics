@@ -1,0 +1,75 @@
+species,seqid,sequence_category,gene_id,gene_symbol,description,start,end,strand,gene_length_bp,gene_biotype,immune_categories,matched_keywords,number_of_categories
+Megachile_rotundata,NC_134983.1,NC,gene-LOC100884061,LOC100884061,thioester-containing protein 1 allele R1,1678721,1688743,+,10023,protein_coding,Other immune-related annotations,\bthioester-containing\b,1
+Megachile_rotundata,NC_134983.1,NC,gene-pll,pll,serine/threonine-protein kinase pelle,9763635,9765694,+,2060,protein_coding,Toll signaling,\bpelle\b,1
+Megachile_rotundata,NC_134983.1,NC,gene-Rel,Rel,nuclear factor NF-kappa-B family member relish,17050803,17055492,-,4690,protein_coding,Imd signaling,\brelish\b,1
+Megachile_rotundata,NC_134983.1,NC,gene-Def2,Def2,defensin 2,18206825,18208813,+,1989,protein_coding,Antimicrobial peptides,\bdefensin\b,1
+Megachile_rotundata,NC_134983.1,NC,gene-spz5,spz5,spatzle 5 Toll-1 receptor,19662913,19678953,+,16041,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Megachile_rotundata,NC_134983.1,NC,gene-Apid1,Apid1,apidaecin 1,22818779,22821357,-,2579,protein_coding,Antimicrobial peptides,\bapidaecin\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-LOC100877888,LOC100877888,serine protease gd,8947771,8964946,+,17176,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-LOC100874748,LOC100874748,protein argonaute-2,10626870,10636960,+,10091,protein_coding,Antiviral and RNA interference,\bargonaute\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-LOC100879978,LOC100879978,serine protease inhibitor 88Ea,13080348,13091232,+,10885,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-AGO1,AGO1,protein argonaute-1,14813912,14835394,+,21483,protein_coding,Antiviral and RNA interference,\bargonaute\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-Fadd,Fadd,fas-associated death domain protein,19708218,19709951,-,1734,protein_coding,Imd signaling,\bfadd\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-LOC100880543,LOC100880543,toll-like receptor Tollo,19914756,19923621,-,8866,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-Toll-6,Toll-6,Toll-like receptor 6,21362850,21417717,+,54868,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-Tollo,Tollo,Toll-like receptor Tollo,21582519,21589237,+,6719,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Megachile_rotundata,NC_134984.1,NC,gene-AGO2,AGO2,Argonaute 2,23740628,23745962,+,5335,protein_coding,Antiviral and RNA interference,\bargonaute\b,1
+Megachile_rotundata,NC_134985.1,NC,gene-LOC100880659,LOC100880659,putative serine protease K12H4.7,21398836,21401350,-,2515,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134986.1,NC,gene-Toll-7,Toll-7,Toll-like receptor 7,7081048,7087820,+,6773,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Megachile_rotundata,NC_134986.1,NC,gene-rho-6,rho-6,serine protease rhomboid 6,13266634,13434557,-,167924,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134986.1,NC,gene-Myd88,Myd88,myeloid differentiation primary response protein MyD88,14468386,14470697,-,2312,protein_coding,Toll signaling,\bmyd88\b,1
+Megachile_rotundata,NC_134986.1,NC,gene-LOC100881587,LOC100881587,lysozyme,21789835,21795838,+,6004,protein_coding,Other immune-related annotations,\blysozyme\b,1
+Megachile_rotundata,NC_134987.1,NC,gene-rho-7,rho-7,rhomboid family intramembrane serine protease rho-7,4184100,4187499,+,3400,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134987.1,NC,gene-scaf,scaf,inactive serine protease scarface,5252037,5320843,+,68807,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134987.1,NC,gene-LOC100884120,LOC100884120,modular serine protease-like,9817726,9825769,+,8044,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134987.1,NC,gene-LOC100878443,LOC100878443,hymenoptaecin,12830187,12832003,+,1817,protein_coding,Antimicrobial peptides,\bhymenoptaecin\b,1
+Megachile_rotundata,NC_134987.1,NC,gene-Dredd,Dredd,Caspase-8 Dredd,13617610,13622471,-,4862,protein_coding,Imd signaling,\bdredd\b,1
+Megachile_rotundata,NC_134987.1,NC,gene-Def1,Def1,defensin 1,15447067,15448768,+,1702,protein_coding,Antimicrobial peptides,\bdefensin\b,1
+Megachile_rotundata,NC_134988.1,NC,gene-LOC100880426,LOC100880426,putative serine protease K12H4.7,7466043,7496958,-,30916,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134988.1,NC,gene-LOC100882333,LOC100882333,peptidoglycan recognition protein 3,12185785,12192575,+,6791,protein_coding,Pattern recognition,\bpeptidoglycan recognition\b,1
+Megachile_rotundata,NC_134988.1,NC,gene-AGO3,AGO3,Argonaute 3,14524896,14529569,+,4674,protein_coding,Antiviral and RNA interference,\bargonaute\b,1
+Megachile_rotundata,NC_134988.1,NC,gene-flz,flz,transmembrane serine protease filzig,15747321,15766861,-,19541,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134988.1,NC,gene-Np,Np,serine protease notopleural,15776623,15794141,-,17519,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134988.1,NC,gene-LOC100881681,LOC100881681,lysozyme c-1-like,17473244,17474557,+,1314,protein_coding,Other immune-related annotations,\blysozyme\b,1
+Megachile_rotundata,NC_134989.1,NC,gene-Tl,Tl,toll like receptor,5496124,5530034,-,33911,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Megachile_rotundata,NC_134989.1,NC,gene-LOC100881376,LOC100881376,venom serine protease 34-like,14080669,14096902,+,16234,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134989.1,NC,gene-LOC100883130,LOC100883130,venom serine protease 34-like,14099976,14106437,+,6462,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134989.1,NC,gene-cact,cact,NF-kappa-B inhibitor cactus,17646098,17658081,+,11984,protein_coding,Toll signaling,\bcactus\b,1
+Megachile_rotundata,NC_134989.1,NC,gene-LOC100876526,LOC100876526,serine protease inhibitor dipetalogastin,17803871,17823177,+,19307,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134990.1,NC,gene-PGRP-S3,PGRP-S3,peptidoglycan recognition protein S3,5787340,5790735,+,3396,protein_coding,Pattern recognition,\bpeptidoglycan recognition\b; \bPGRP\b,1
+Megachile_rotundata,NC_134990.1,NC,gene-PPO,PPO,phenoloxidase subunit A3,10825356,10830495,-,5140,protein_coding,Melanization and proteolysis,\bphenoloxidase\b,1
+Megachile_rotundata,NC_134991.1,NC,gene-dome,dome,cytokine receptor domeless,16804112,16817898,+,13787,protein_coding,JAK-STAT signaling,\bdomeless\b,1
+Megachile_rotundata,NC_134992.1,NC,gene-imd,imd,death domain-containing immune deficiency protein,16156202,16158983,-,2782,protein_coding,Imd signaling; Other immune-related annotations,\bimmune deficiency\b; \bimd\b; \bimmune\b,2
+Megachile_rotundata,NC_134993.1,NC,gene-LOC100874876,LOC100874876,mannan-binding lectin serine protease 2,12338290,12378934,-,40645,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134993.1,NC,gene-ECSIT,ECSIT,"evolutionarily conserved signaling intermediate in Toll pathway, mitochondrial",15044384,15045971,+,1588,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Megachile_rotundata,NC_134995.1,NC,gene-mas,mas,trypsin-like serine protease domain-containing protein masquerade,2269023,2337952,+,68930,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134995.1,NC,gene-LOC143265670,LOC143265670,serine protease snk-like,5149780,5152366,+,2587,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134995.1,NC,gene-LOC105661942,LOC105661942,serine protease persephone-like,5174954,5179323,+,4370,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134995.1,NC,gene-LOC100881654,LOC100881654,inactive CLIP domain-containing serine protease A3,11568708,11570395,+,1688,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134995.1,NC,gene-HtrA2,HtrA2,HTRA2-related serine protease,13599296,13601128,+,1833,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134995.1,NC,gene-LOC100877777,LOC100877777,serine protease 1,14660989,14663305,-,2317,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134995.1,NC,gene-LOC100876852,LOC100876852,serine protease inhibitor swm-1-like,16014995,16017491,+,2497,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134996.1,NC,gene-B-gluc1,B-gluc1,"beta-1,3-glucan recognition protein 1",10984203,10987413,+,3211,protein_coding,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b",1
+Megachile_rotundata,NC_134997.1,NC,gene-LOC105663911,LOC105663911,protein toll-like,3153874,3155989,+,2116,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Megachile_rotundata,NC_134997.1,NC,gene-LOC100882076,LOC100882076,phenoloxidase-activating factor 2,13944575,13947375,-,2801,protein_coding,Melanization and proteolysis,\bphenoloxidase\b,1
+Megachile_rotundata,NC_134997.1,NC,gene-ndl,ndl,serine protease nudel,14077503,14088998,+,11496,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134997.1,NC,gene-tub,tub,interleukin 1 receptor associated kinase 4 tube,14959803,14961971,-,2169,protein_coding,Toll signaling,\btube\b,1
+Megachile_rotundata,NC_134998.1,NC,gene-LOC100874716,LOC100874716,serpin B6-like,4365868,4369623,+,3756,protein_coding,Melanization and proteolysis,\bserpin\b,1
+Megachile_rotundata,NC_134998.1,NC,gene-hop,hop,tyrosine-protein kinase hopscotch,8494545,8500218,-,5674,protein_coding,JAK-STAT signaling,\bhopscotch\b,1
+Megachile_rotundata,NC_134998.1,NC,gene-LOC100880524,LOC100880524,serine protease inhibitor dipetalogastin-like,9590947,9595330,+,4384,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Megachile_rotundata,NC_134998.1,NC,gene-LOC100876719,LOC100876719,toll-interacting protein B,13702088,13703785,+,1698,protein_coding,Toll signaling,\btoll(?:-like)?\b,1
+Apis_mellifera,NC_037641.1,NC,gene-cact1,cact1,NF-kappa-B inhibitor cactus 1,11569669,11576607,+,6939,protein_coding,Toll signaling,\bcactus\b,1
+Apis_mellifera,NC_037642.1,NC,gene-Dcr-1,Dcr-1,endoribonuclease Dicer-1,10966578,10975700,-,9123,protein_coding,Antiviral and RNA interference,\bdicer\b,1
+Apis_mellifera,NC_037642.1,NC,gene-Imd,Imd,immune deficiency,13679797,13682785,-,2989,protein_coding,Imd signaling; Other immune-related annotations,\bimmune deficiency\b; \bimd\b; \bimmune\b,2
+Apis_mellifera,NC_037643.1,NC,gene-LOC406142,LOC406142,hymenoptaecin,2367078,2368717,+,1640,protein_coding,Antimicrobial peptides,\bhymenoptaecin\b,1
+Apis_mellifera,NC_037643.1,NC,gene-Def1,Def1,defensin 1,8673495,8675023,+,1529,protein_coding,Antimicrobial peptides,\bdefensin\b,1
+Apis_mellifera,NC_037645.1,NC,gene-PGRP-S3,PGRP-S3,peptidoglycan recognition protein S3,12354564,12356480,+,1917,protein_coding,Pattern recognition,\bpeptidoglycan recognition\b; \bPGRP\b,1
+Apis_mellifera,NC_037646.1,NC,gene-B-gluc1,B-gluc1,"beta-1,3-glucan recognition protein 1",7483034,7488078,-,5045,protein_coding,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b",1
+Apis_mellifera,NC_037647.1,NC,gene-LOC406144,LOC406144,abaecin,12267100,12267965,-,866,protein_coding,Antimicrobial peptides,\babaecin\b,1
+Apis_mellifera,NC_037650.1,NC,gene-SP34,SP34,serine protease 34,1214735,1218357,-,3623,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Apis_mellifera,NC_037650.1,NC,gene-Pgrp-s2,Pgrp-s2,peptidoglycan recognition protein S2,8698178,8700676,+,2499,protein_coding,Pattern recognition,\bpeptidoglycan recognition\b; \bPGRP\b,1
+Apis_mellifera,NC_037651.1,NC,gene-PPO,PPO,phenoloxidase subunit A3,6001332,6004996,+,3665,protein_coding,Melanization and proteolysis,\bphenoloxidase\b,1
+Apis_mellifera,NC_037653.1,NC,gene-Apid1,Apid1,apidaecin 1,4518604,4520315,+,1712,protein_coding,Antimicrobial peptides,\bapidaecin\b,1
+Apis_mellifera,NC_037653.1,NC,gene-Def2,Def2,defensin 2,5139659,5140578,-,920,protein_coding,Antimicrobial peptides,\bdefensin\b,1
+Bombus_terrestris,NC_063272.1,NC,gene-VSP,VSP,venom serine protease,9641251,9646756,-,5506,protein_coding,Melanization and proteolysis,\bserine protease\b,1
+Bombus_terrestris,NC_063274.1,NC,gene-Def,Def,defensin,5164229,5166145,-,1917,protein_coding,Antimicrobial peptides,\bdefensin\b,1

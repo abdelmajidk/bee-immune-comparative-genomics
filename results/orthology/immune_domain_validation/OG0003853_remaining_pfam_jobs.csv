@@ -1,0 +1,4 @@
+orthogroup,species,gene_id,sequence_id,protein_length_aa,application,job_id,submission_http_status,submitted_utc
+OG0003853,Apis_mellifera,gene-LOC409949,OG0003853|Apis_mellifera|gene-LOC409949,497,PfamA,iprscan5-R20261105-193556-0193-34564091-p1m,200,2026-11-05T19:35:58.225741+00:00
+OG0003853,Bombus_impatiens,gene-LOC100742292,OG0003853|Bombus_impatiens|gene-LOC100742292,497,PfamA,iprscan5-R20261105-193558-0622-88618722-p1m,200,2026-11-05T19:36:00.646548+00:00
+OG0003853,Bombus_terrestris,gene-LOC100651059,OG0003853|Bombus_terrestris|gene-LOC100651059,497,PfamA,iprscan5-R20261105-193600-0886-79808883-p2m,200,2026-11-05T19:36:02.926509+00:00

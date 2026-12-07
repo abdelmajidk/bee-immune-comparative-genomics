@@ -1,0 +1,5 @@
+species,total_protein_coding_genes,keyword_matched_genes,candidate_fraction_pct
+Megachile_rotundata,10674,59,0.553
+Apis_mellifera,9935,13,0.131
+Bombus_terrestris,10310,2,0.019
+Bombus_impatiens,10632,0,0.0

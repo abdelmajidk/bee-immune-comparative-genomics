@@ -1,0 +1,8 @@
+protein_id,protein_length_aa,job_status,result_retrieved,pfam_hit_count,pfam_signatures,pfam_descriptions,retrieval_error
+OG0000186|Apis_mellifera|gene-LOC409579,1327,FINISHED,True,2,PF00270; PF00271,DEAD/DEAH box helicase; Helicase conserved C-terminal domain,
+OG0000186|Apis_mellifera|gene-LOC726320,442,FINISHED,True,1,PF00079,Serpin (serine protease inhibitor),
+OG0000186|Bombus_impatiens|gene-LOC100741510,849,FINISHED,True,2,PF00079,Serpin (serine protease inhibitor),
+OG0000186|Bombus_impatiens|gene-LOC100743989,1330,FINISHED,True,2,PF00270; PF00271,DEAD/DEAH box helicase; Helicase conserved C-terminal domain,
+OG0000186|Bombus_terrestris|gene-LOC100643999,1333,FINISHED,True,2,PF00270; PF00271,DEAD/DEAH box helicase; Helicase conserved C-terminal domain,
+OG0000186|Bombus_terrestris|gene-LOC100644115,848,FINISHED,True,2,PF00079,Serpin (serine protease inhibitor),
+OG0000186|Megachile_rotundata|gene-Fancm,2134,FINISHED,True,4,PF00079; PF00270; PF00271,DEAD/DEAH box helicase; Helicase conserved C-terminal domain; Serpin (serine protease inhibitor),

@@ -1,0 +1,10 @@
+species,accession_type,accession,matching_evidence_files,review_status
+Megachile_rotundata,refseq_accession,GCF_050947335.1,0,MANUAL_REVIEW_REQUIRED
+Megachile_rotundata,genbank_accession,GCA_050947335.1,0,MANUAL_REVIEW_REQUIRED
+Apis_mellifera,refseq_accession,GCF_003254395.2,0,MANUAL_REVIEW_REQUIRED
+Apis_mellifera,genbank_accession,GCA_003254395.2,0,MANUAL_REVIEW_REQUIRED
+Bombus_terrestris,refseq_accession,GCF_910591885.1,0,MANUAL_REVIEW_REQUIRED
+Bombus_terrestris,genbank_accession,GCA_910591885.2,0,MANUAL_REVIEW_REQUIRED
+Bombus_impatiens,refseq_accession,GCF_000188095.3,0,MANUAL_REVIEW_REQUIRED
+Bombus_impatiens,genbank_accession,GCA_000188095.4,0,MANUAL_REVIEW_REQUIRED
+Drosophila_melanogaster,refseq_accession,GCF_000001215.4,1,ARCHIVED_MATCH_FOUND

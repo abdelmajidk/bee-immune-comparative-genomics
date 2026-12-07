@@ -1,0 +1,106 @@
+gene_id,seqid,start,end,name,description,product,approved
+gene-LOC100884061,NC_134983.1,1678721,1688743,LOC100884061,thioester-containing protein 1 allele R1,thioester-containing protein 1 allele R1 isoform X1 | thioester-containing protein 1 allele R1 isoform X2 | thioester-containing protein 1 allele R1 isoform X3 | thioester-containing protein 1 allele R1 isoform X4,unreviewed
+gene-LOC100876876,NC_134983.1,3812485,3851215,LOC100876876,Dorsal switch protein 1,high mobility group protein DSP1,unreviewed
+gene-dsb,NC_134983.1,7183837,7248754,dsb,scavenger receptor class B member debris buster,scavenger receptor class B member debris buster,unreviewed
+gene-Cth,NC_134983.1,9460447,9463262,Cth,Cystathionine gamma-lyase,cystathionine gamma-lyase isoform X1 | cystathionine gamma-lyase isoform X2,unreviewed
+gene-LOC100879666,NC_134983.1,9764630,9786715,LOC100879666,scavenger receptor class B member 1,scavenger receptor class B member 1,unreviewed
+gene-LOC100882988,NC_134983.1,10547921,10599722,LOC100882988,scavenger receptor class B member 1,scavenger receptor class B member 1 isoform X1 | scavenger receptor class B member 1 isoform X2 | scavenger receptor class B member 1 isoform X3 | scavenger receptor class B member 1 isoform X4 | scavenger receptor class B member 1 isoform X5 | scavenger receptor class B member 1 isoform X6,unreviewed
+gene-tok,NC_134983.1,13204442,13277117,tok,tolloid-like protein 1 tolkin,tolloid-like protein 1 tolkin isoform X1 | tolloid-like protein 1 tolkin isoform X2,unreviewed
+gene-Rel,NC_134983.1,17050803,17055492,Rel,nuclear factor NF-kappa-B family member relish,nuclear factor NF-kappa-B family member relish isoform X1 | nuclear factor NF-kappa-B family member relish isoform X2 | nuclear factor NF-kappa-B family member relish isoform X3,unreviewed
+gene-LOC100879969,NC_134983.1,17453418,17455485,LOC100879969,putative peptidoglycan muropeptide transporter SLC46,putative peptidoglycan muropeptide transporter SLC46 isoform X1 | putative peptidoglycan muropeptide transporter SLC46 isoform X2,unreviewed
+gene-Fstl5,NC_134983.1,17529736,17838897,Fstl5,follistatin-like 5,follistatin-like 5 isoform X1 | follistatin-like 5 isoform X2 | follistatin-like 5 isoform X3 | follistatin-like 5 isoform X4,unreviewed
+gene-Def2,NC_134983.1,18206825,18208813,Def2,defensin 2,defensin 2,unreviewed
+gene-spz5,NC_134983.1,19662913,19678953,spz5,spatzle 5 Toll-1 receptor,spatzle 5 Toll-1 receptor isoform X1 | spatzle 5 Toll-1 receptor isoform X2 | spatzle 5 Toll-1 receptor isoform X3,unreviewed
+gene-LOC100881079,NC_134983.1,24966141,24968500,LOC100881079,scavenger receptor class B member 1,scavenger receptor class B member 1,unreviewed
+gene-LOC100877888,NC_134984.1,8947771,8964946,LOC100877888,serine protease gd,serine protease gd isoform X1 | serine protease gd isoform X2 | serine protease gd isoform X3,unreviewed
+gene-LOC100874748,NC_134984.1,10626870,10636960,LOC100874748,protein argonaute-2,protein argonaute-2,unreviewed
+gene-LOC100879978,NC_134984.1,13080348,13091232,LOC100879978,serine protease inhibitor 88Ea,serine protease inhibitor 88Ea isoform X1 | serine protease inhibitor 88Ea isoform X2 | serine protease inhibitor 88Ea isoform X3 | serine protease inhibitor 88Ea isoform X4,unreviewed
+gene-AGO1,NC_134984.1,14813912,14835394,AGO1,protein argonaute-1,protein argonaute-1 isoform X1 | protein argonaute-1 isoform X2 | protein argonaute-1 isoform X3,unreviewed
+gene-LOC100880543,NC_134984.1,19914756,19923621,LOC100880543,toll-like receptor Tollo,toll-like receptor Tollo,unreviewed
+gene-red,NC_134984.1,20064260,20067448,red,LysM peptidoglycan-binding domain-containing protein red,lysM peptidoglycan-binding domain-containing protein red,unreviewed
+gene-Toll-6,NC_134984.1,21362850,21417717,Toll-6,Toll-like receptor 6,toll-like receptor 6,unreviewed
+gene-Tollo,NC_134984.1,21582519,21589237,Tollo,Toll-like receptor Tollo,toll-like receptor Tollo,unreviewed
+gene-AGO2,NC_134984.1,23740628,23745962,AGO2,Argonaute 2,argonaute 2,unreviewed
+gene-LOC105662133,NC_134985.1,12694955,12707281,LOC105662133,ovostatin-like,ovostatin-like,unreviewed
+gene-LOC100875823,NC_134985.1,16152431,16158677,LOC100875823,peptidoglycan-recognition protein LC,peptidoglycan-recognition protein LC isoform X1 | peptidoglycan-recognition protein LC isoform X2 | peptidoglycan-recognition protein LC isoform X3 | peptidoglycan-recognition protein LC isoform X4,unreviewed
+gene-LOC100880659,NC_134985.1,21398836,21401350,LOC100880659,putative serine protease K12H4.7,putative serine protease K12H4.7,unreviewed
+gene-Toll-7,NC_134986.1,7081048,7087820,Toll-7,Toll-like receptor 7,toll-like receptor 7,unreviewed
+gene-rho-6,NC_134986.1,13266634,13434557,rho-6,serine protease rhomboid 6,serine protease rhomboid 6,unreviewed
+gene-Myd88,NC_134986.1,14468386,14470697,Myd88,myeloid differentiation primary response protein MyD88,myeloid differentiation primary response protein MyD88 isoform X1 | myeloid differentiation primary response protein MyD88 isoform X2,unreviewed
+gene-mol,NC_134986.1,14743484,14747054,mol,dual oxidase maturation factor 1 mol,dual oxidase maturation factor 1 mol isoform X1 | dual oxidase maturation factor 1 mol isoform X2,unreviewed
+gene-Duox,NC_134986.1,14747259,14764766,Duox,dual oxidase,dual oxidase isoform X1 | dual oxidase isoform X2 | dual oxidase isoform X3 | dual oxidase isoform X4 | dual oxidase isoform X5,unreviewed
+gene-LOC100876999,NC_134986.1,20792353,20858599,LOC100876999,somatostatin receptor type 2,somatostatin receptor type 2,unreviewed
+gene-LOC100881587,NC_134986.1,21789835,21795838,LOC100881587,lysozyme,lysozyme,unreviewed
+gene-rho-7,NC_134987.1,4184100,4187499,rho-7,rhomboid family intramembrane serine protease rho-7,rhomboid family intramembrane serine protease rho-7,unreviewed
+gene-scaf,NC_134987.1,5252037,5320843,scaf,inactive serine protease scarface,inactive serine protease scarface isoform X1 | inactive serine protease scarface isoform X2 | inactive serine protease scarface isoform X3,unreviewed
+gene-LOC100884120,NC_134987.1,9817726,9825769,LOC100884120,modular serine protease-like,modular serine protease-like isoform X1 | modular serine protease-like isoform X2 | modular serine protease-like isoform X3,unreviewed
+gene-LOC100878443,NC_134987.1,12830187,12832003,LOC100878443,hymenoptaecin,hymenoptaecin,unreviewed
+gene-Def1,NC_134987.1,15447067,15448768,Def1,defensin 1,defensin 1,unreviewed
+gene-slf,NC_134988.1,5012556,5026467,slf,C-type lectin domain-containing protein slf,C-type lectin domain-containing protein slf isoform X1 | C-type lectin domain-containing protein slf isoform X2 | C-type lectin domain-containing protein slf isoform X3 | C-type lectin domain-containing protein slf isoform X4,unreviewed
+gene-LOC100875969,NC_134988.1,7159706,7162008,LOC100875969,L-selectin,L-selectin,unreviewed
+gene-LOC100880426,NC_134988.1,7466043,7496958,LOC100880426,putative serine protease K12H4.7,putative serine protease K12H4.7 isoform X1 | putative serine protease K12H4.7 isoform X2 | putative serine protease K12H4.7 isoform X3 | putative serine protease K12H4.7 isoform X4,unreviewed
+gene-LOC143264689,NC_134988.1,12182036,12186096,LOC143264689,peptidoglycan-recognition protein SC2,peptidoglycan-recognition protein SC2,unreviewed
+gene-LOC100882333,NC_134988.1,12185785,12192575,LOC100882333,peptidoglycan recognition protein 3,peptidoglycan recognition protein 3,unreviewed
+gene-ergic53,NC_134988.1,14311891,14315639,ergic53,"lectin, mannose binding protein ergic53","lectin, mannose binding protein ergic53",unreviewed
+gene-Drgx,NC_134988.1,14377072,14434878,Drgx,Dorsal root ganglia homeobox,dorsal root ganglia homeobox,unreviewed
+gene-AGO3,NC_134988.1,14524896,14529569,AGO3,Argonaute 3,argonaute 3,unreviewed
+gene-flz,NC_134988.1,15747321,15766861,flz,transmembrane serine protease filzig,transmembrane serine protease filzig,unreviewed
+gene-Np,NC_134988.1,15776623,15794141,Np,serine protease notopleural,serine protease notopleural,unreviewed
+gene-LOC100881681,NC_134988.1,17473244,17474557,LOC100881681,lysozyme c-1-like,lysozyme c-1-like,unreviewed
+gene-Tl,NC_134989.1,5496124,5530034,Tl,toll like receptor,toll like receptor,unreviewed
+gene-LOC100876956,NC_134989.1,10644404,10689788,LOC100876956,Curly Su,salivary peroxidase/catechol oxidase isoform X2 | salivary peroxidase/catechol oxidase isoform X3 | salivary peroxidase/catechol oxidase isoform X4 | uncharacterized protein LOC100876956 isoform X1,unreviewed
+gene-LOC100878669,NC_134989.1,11852489,11868023,LOC100878669,putative peptidoglycan muropeptide transporter SLC46,putative peptidoglycan muropeptide transporter SLC46,unreviewed
+gene-bark,NC_134989.1,13062402,13077637,bark,C-type lectin domain-containing protein bark beetle,C-type lectin domain-containing protein bark beetle,unreviewed
+gene-LOC100881376,NC_134989.1,14080669,14096902,LOC100881376,venom serine protease 34-like,venom serine protease 34-like,unreviewed
+gene-LOC100883130,NC_134989.1,14099976,14106437,LOC100883130,venom serine protease 34-like,venom serine protease 34-like isoform X1 | venom serine protease 34-like isoform X2,unreviewed
+gene-Gr10,NC_134989.1,14218922,14228749,Gr10,gustatory receptor 10,gustatory receptor 10 isoform X1 | gustatory receptor 10 isoform X2,unreviewed
+gene-Neto,NC_134989.1,15185172,15288001,Neto,Neuropilin and tolloid-like,neuropilin and tolloid-like,unreviewed
+gene-LOC100877867,NC_134989.1,16408713,16415206,LOC100877867,tolloid-like protein 1,tolloid-like protein 1 isoform X1 | tolloid-like protein 1 isoform X2 | tolloid-like protein 1 isoform X3 | tolloid-like protein 1 isoform X4,unreviewed
+gene-cact,NC_134989.1,17646098,17658081,cact,NF-kappa-B inhibitor cactus,NF-kappa-B inhibitor cactus isoform X1 | NF-kappa-B inhibitor cactus isoform X2,unreviewed
+gene-Dl,NC_134989.1,17756430,17774801,Dl,dorsal,dorsal isoform X1 | dorsal isoform X2 | dorsal isoform X3,unreviewed
+gene-LOC100876526,NC_134989.1,17803871,17823177,LOC100876526,serine protease inhibitor dipetalogastin,serine protease inhibitor dipetalogastin isoform X1 | serine protease inhibitor dipetalogastin isoform X2,unreviewed
+gene-LOC100880999,NC_134989.1,17869985,17873899,LOC100880999,endoplasmic reticulum lectin 1,endoplasmic reticulum lectin 1 isoform X1 | endoplasmic reticulum lectin 1 isoform X2,unreviewed
+gene-PGRP-S3,NC_134990.1,5787340,5790735,PGRP-S3,peptidoglycan recognition protein S3,peptidoglycan recognition protein S3 isoform X1 | peptidoglycan recognition protein S3 isoform X2,unreviewed
+gene-PPO,NC_134990.1,10825356,10830495,PPO,phenoloxidase subunit A3,phenoloxidase subunit A3,unreviewed
+gene-Cbs,NC_134990.1,11128365,11131846,Cbs,cystathionine beta-synthase,cystathionine beta-synthase,unreviewed
+gene-AstA-R1,NC_134990.1,12034107,12085657,AstA-R1,allatostatin A receptor 1,allatostatin A receptor 1 isoform X1 | allatostatin A receptor 1 isoform X2,unreviewed
+gene-LOC100882555,NC_134990.1,14790746,14795430,LOC100882555,testicular acid phosphatase homolog,prostatic acid phosphatase isoform X1 | testicular acid phosphatase homolog isoform X2,unreviewed
+gene-ema,NC_134990.1,17630974,17635777,ema,C-type lectin domain containing ema,C-type lectin domain containing ema isoform X1 | C-type lectin domain containing ema isoform X2 | C-type lectin domain containing ema isoform X3 | C-type lectin domain containing ema isoform X4,unreviewed
+gene-LOC100882129,NC_134990.1,18179078,18182674,LOC100882129,prostatic acid phosphatase,prostatic acid phosphatase isoform X1 | prostatic acid phosphatase isoform X2,unreviewed
+gene-LOC105663943,NC_134991.1,17279139,17280842,LOC105663943,putative gustatory receptor 28b,putative gustatory receptor 28b,unreviewed
+gene-Gtpx1,NC_134991.1,17971846,17974398,Gtpx1,glutathione peroxidase-like 1,glutathione peroxidase-like 1 isoform X1 | glutathione peroxidase-like 1 isoform X2,unreviewed
+gene-LOC100881577,NC_134992.1,1053367,1185854,LOC100881577,uncharacterized LOC100881577,gustatory receptor 5a for trehalose isoform X4 | gustatory receptor 5a for trehalose isoform X5 | gustatory receptor 5a for trehalose isoform X6 | gustatory receptor 5a for trehalose isoform X7 | gustatory receptor for sugar taste 64e isoform X9 | gustatory receptor for sugar taste 64f isoform X8 | uncharacterized protein LOC100881577 isoform X1 | uncharacterized protein LOC100881577 isoform X2 | uncharacterized protein LOC100881577 isoform X3,unreviewed
+gene-LOC100881792,NC_134992.1,1192860,1247238,LOC100881792,gustatory receptor for sugar taste 64f,gustatory receptor for sugar taste 64f isoform X1 | gustatory receptor for sugar taste 64f isoform X2,unreviewed
+gene-LOC105662995,NC_134992.1,7447923,7537296,LOC105662995,follistatin-A,follistatin-A,unreviewed
+gene-LOC100876969,NC_134992.1,11790414,11792290,LOC100876969,lysM and putative peptidoglycan-binding domain-containing protein 3,lysM and putative peptidoglycan-binding domain-containing protein 3,unreviewed
+gene-imd,NC_134992.1,16156202,16158983,imd,death domain-containing immune deficiency protein,death domain-containing immune deficiency protein,unreviewed
+gene-LOC100874876,NC_134993.1,12338290,12378934,LOC100874876,mannan-binding lectin serine protease 2,mannan-binding lectin serine protease 2 isoform X1 | mannan-binding lectin serine protease 2 isoform X2,unreviewed
+gene-LOC100875099,NC_134993.1,12778967,12813147,LOC100875099,Allatostatin double C,uncharacterized protein LOC100875099 isoform X1 | uncharacterized protein LOC100875099 isoform X2,unreviewed
+gene-ECSIT,NC_134993.1,15044384,15045971,ECSIT,"evolutionarily conserved signaling intermediate in Toll pathway, mitochondrial","evolutionarily conserved signaling intermediate in Toll pathway, mitochondrial isoform X1 | evolutionarily conserved signaling intermediate in Toll pathway, mitochondrial isoform X2",unreviewed
+gene-stai,NC_134993.1,16846642,16857866,stai,stathmin,stathmin isoform X1 | stathmin isoform X2 | stathmin isoform X3,unreviewed
+gene-mas,NC_134995.1,2269023,2337952,mas,trypsin-like serine protease domain-containing protein masquerade,trypsin-like serine protease domain-containing protein masquerade isoform X1 | trypsin-like serine protease domain-containing protein masquerade isoform X2 | trypsin-like serine protease domain-containing protein masquerade isoform X3,unreviewed
+gene-LOC143265670,NC_134995.1,5149780,5152366,LOC143265670,serine protease snk-like,serine protease snk-like,unreviewed
+gene-LOC105661942,NC_134995.1,5174954,5179323,LOC105661942,serine protease persephone-like,serine protease persephone-like isoform X1 | serine protease persephone-like isoform X2,unreviewed
+gene-Stat92E,NC_134995.1,10969569,10975455,Stat92E,Signal transducer and transcription activator Stat92E,signal transducer and transcription activator Stat92E isoform X1 | signal transducer and transcription activator Stat92E isoform X2 | signal transducer and transcription activator Stat92E isoform X3 | signal transducer and transcription activator Stat92E isoform X4 | signal transducer and transcription activator Stat92E isoform X5 | signal transducer and transcription activator Stat92E isoform X6,unreviewed
+gene-LOC100881654,NC_134995.1,11568708,11570395,LOC100881654,inactive CLIP domain-containing serine protease A3,inactive CLIP domain-containing serine protease A3,unreviewed
+gene-Tpx-3,NC_134995.1,12072377,12073658,Tpx-3,thioredoxin peroxidase 3,thioredoxin peroxidase 3,unreviewed
+gene-HtrA2,NC_134995.1,13599296,13601128,HtrA2,HTRA2-related serine protease,HTRA2-related serine protease,unreviewed
+gene-LOC100877777,NC_134995.1,14660989,14663305,LOC100877777,serine protease 1,serine protease 1,unreviewed
+gene-LOC100876852,NC_134995.1,16014995,16017491,LOC100876852,serine protease inhibitor swm-1-like,serine protease inhibitor swm-1-like,unreviewed
+gene-LOC100884047,NC_134996.1,14927067,14929405,LOC100884047,galectin-8,galectin-8,unreviewed
+gene-LOC105663911,NC_134997.1,3153874,3155989,LOC105663911,protein toll-like,protein toll-like,unreviewed
+gene-LOC100882038,NC_134997.1,9106391,9144726,LOC100882038,salivary peroxidase/catechol oxidase,salivary peroxidase/catechol oxidase isoform X1 | salivary peroxidase/catechol oxidase isoform X2 | salivary peroxidase/catechol oxidase isoform X3 | salivary peroxidase/catechol oxidase isoform X4 | salivary peroxidase/catechol oxidase isoform X5 | salivary peroxidase/catechol oxidase isoform X6 | salivary peroxidase/catechol oxidase isoform X7 | salivary peroxidase/catechol oxidase isoform X8,unreviewed
+gene-LOC100882514,NC_134997.1,9152069,9183884,LOC100882514,peroxidase,peroxidase,unreviewed
+gene-Apime-ASTA,NC_134997.1,9813924,9832134,Apime-ASTA,allatostatin A,allatostatin A,unreviewed
+gene-LOC100882076,NC_134997.1,13944575,13947375,LOC100882076,phenoloxidase-activating factor 2,phenoloxidase-activating factor 2 isoform X1 | phenoloxidase-activating factor 2 isoform X2 | phenoloxidase-activating factor 2 isoform X3 | phenoloxidase-activating factor 2 isoform X4,unreviewed
+gene-ndl,NC_134997.1,14077503,14088998,ndl,serine protease nudel,serine protease nudel isoform X1 | serine protease nudel isoform X2 | serine protease nudel isoform X3 | serine protease nudel isoform X4 | serine protease nudel isoform X5,unreviewed
+gene-LOC100884122,NC_134998.1,4331037,4365662,LOC100884122,antichymotrypsin-2,alaserpin isoform X1 | alaserpin isoform X2 | alaserpin isoform X28 | alaserpin isoform X3 | alaserpin isoform X30 | antichymotrypsin-2 isoform X10 | antichymotrypsin-2 isoform X13 | antichymotrypsin-2 isoform X15 | antichymotrypsin-2 isoform X16 | antichymotrypsin-2 isoform X18 | antichymotrypsin-2 isoform X19 | antichymotrypsin-2 isoform X22 | antichymotrypsin-2 isoform X23 | antichymotrypsin-2 isoform X25 | antichymotrypsin-2 isoform X26 | antichymotrypsin-2 isoform X27 | antichymotrypsin-2 isoform X4 | antichymotrypsin-2 isoform X5 | antichymotrypsin-2 isoform X6 | antichymotrypsin-2 isoform X7 | antichymotrypsin-2 isoform X8 | antitrypsin isoform X11 | antitrypsin isoform X12 | antitrypsin isoform X14 | antitrypsin isoform X17 | antitrypsin isoform X20 | antitrypsin isoform X21 | antitrypsin isoform X24 | antitrypsin isoform X29 | antitrypsin isoform X31 | antitrypsin isoform X32 | antitrypsin isoform X33 | antitrypsin isoform X9,unreviewed
+gene-LOC100874716,NC_134998.1,4365868,4369623,LOC100874716,serpin B6-like,serpin B6-like isoform X1 | serpin B6-like isoform X2,unreviewed
+gene-LOC100878828,NC_134998.1,8351627,8354005,LOC100878828,malectin-A,malectin-A,unreviewed
+gene-LOC100874697,NC_134998.1,8706210,8708117,LOC100874697,C-type lectin domain family 6 member A,C-type lectin domain family 6 member A isoform X1 | C-type lectin domain family 6 member A isoform X2 | uncharacterized protein LOC100874697 isoform X3,unreviewed
+gene-LOC100880524,NC_134998.1,9590947,9595330,LOC100880524,serine protease inhibitor dipetalogastin-like,serine protease inhibitor dipetalogastin-like,unreviewed
+gene-CTL5,NC_134998.1,9854315,9859499,CTL5,C-type lectin 5,C-type lectin 5,unreviewed
+gene-Hml,NC_134998.1,12149200,12163594,Hml,hemolectin,hemolectin,unreviewed
+gene-LOC100881741,NC_134998.1,13033085,13041355,LOC100881741,gustatory receptor for sugar taste 43a,gustatory receptor for sugar taste 43a isoform X1 | gustatory receptor for sugar taste 43a isoform X2 | gustatory receptor for sugar taste 43a isoform X3 | gustatory receptor for sugar taste 43a isoform X4,unreviewed
+gene-LOC105661900,NC_134998.1,13089419,13092151,LOC105661900,Gustatory receptor-like Holozoa,uncharacterized protein LOC105661900 isoform X1 | uncharacterized protein LOC105661900 isoform X2 | uncharacterized protein LOC105661900 isoform X3,unreviewed
+gene-LOC100876719,NC_134998.1,13702088,13703785,LOC100876719,toll-interacting protein B,toll-interacting protein B,unreviewed

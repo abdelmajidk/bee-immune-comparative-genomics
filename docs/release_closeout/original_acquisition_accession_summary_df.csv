@@ -1,0 +1,9 @@
+species,assembly_name,accession_type,accession,matching_records,matching_metadata_sources,review_status
+Megachile_rotundata,iyMegRotu1,refseq_accession,GCF_050947335.1,0,0,MANUAL_REVIEW_REQUIRED
+Megachile_rotundata,iyMegRotu1,genbank_accession,GCA_050947335.1,0,0,MANUAL_REVIEW_REQUIRED
+Apis_mellifera,Amel_HAv3.1,refseq_accession,GCF_003254395.2,0,0,MANUAL_REVIEW_REQUIRED
+Apis_mellifera,Amel_HAv3.1,genbank_accession,GCA_003254395.2,0,0,MANUAL_REVIEW_REQUIRED
+Bombus_terrestris,iyBomTerr1.2,refseq_accession,GCF_910591885.1,0,0,MANUAL_REVIEW_REQUIRED
+Bombus_terrestris,iyBomTerr1.2,genbank_accession,GCA_910591885.2,0,0,MANUAL_REVIEW_REQUIRED
+Bombus_impatiens,BIMP_2.2,refseq_accession,GCF_000188095.3,0,0,MANUAL_REVIEW_REQUIRED
+Bombus_impatiens,BIMP_2.2,genbank_accession,GCA_000188095.4,0,0,MANUAL_REVIEW_REQUIRED

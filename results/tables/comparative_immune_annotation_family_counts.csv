@@ -1,0 +1,119 @@
+normalized_product,Megachile_rotundata,Apis_mellifera,Bombus_terrestris,Bombus_impatiens,total_genes,species_present
+toll-like receptor tollo,2,3,3,2,10,4
+putative serine protease k12h4.7,2,2,2,2,8,4
+protein argonaute-2,1,2,2,2,7,4
+phenoloxidase-activating factor 2,1,2,2,1,6,4
+lysozyme,1,2,1,1,5,4
+nf-kappa-b inhibitor cactus,1,2,1,1,5,4
+toll-like receptor 6,1,2,1,1,5,4
+"evolutionarily conserved signaling intermediate in toll pathway, mitochondrial",1,1,1,1,4,4
+serine protease nudel,1,1,1,1,4,4
+serine/threonine-protein kinase pelle,1,1,1,1,4,4
+tyrosine-protein kinase hopscotch,1,1,1,1,4,4
+serine protease snake,0,4,3,3,10,3
+modular serine protease,0,1,2,1,4,3
+protein spaetzle-like,1,0,2,1,4,3
+venom serine protease 34,0,2,1,1,4,3
+endoribonuclease dicer,0,1,1,1,3,3
+myeloid differentiation primary response protein myd88,1,0,1,1,3,3
+protein spaetzle 3,0,1,1,1,3,3
+protein spaetzle 4,0,1,1,1,3,3
+protein spaetzle 5,0,1,1,1,3,3
+protein toll,0,1,1,1,3,3
+serine protease gd,1,1,0,1,3,3
+"serine protease htra2, mitochondrial",0,1,1,1,3,3
+serine protease inhibitor 88ea,1,1,1,0,3,3
+toll-interacting protein,0,1,1,1,3,3
+toll-like receptor 7,1,0,1,1,3,3
+protein spaetzle,0,0,2,3,5,2
+abaecin,0,0,1,1,2,2
+agrin,0,0,1,1,2,2
+hymenoptaecin,1,0,1,0,2,2
+hymenoptaecin-like,0,0,1,1,2,2
+inactive serine protease scarface,1,1,0,0,2,2
+low quality protein: peptidoglycan recognition protein 3,0,0,1,1,2,2
+modular serine protease-like,1,0,0,1,2,2
+phenoloxidase 1,0,0,1,1,2,2
+phenoloxidase subunit a3,1,1,0,0,2,2
+protein immune deficiency,0,0,1,1,2,2
+serine protease 7,0,1,1,0,2,2
+serine protease filzig,0,0,1,1,2,2
+serine protease inhibitor dipetalogastin,1,0,1,0,2,2
+serine protease inhibitor dipetalogastin-like,1,0,0,1,2,2
+toll-like receptor 3,0,0,1,1,2,2
+venom serine protease bi-vsp,0,1,0,1,2,2
+venom serine protease 34-like,2,0,0,0,2,1
+abaecin precursor,0,1,0,0,1,1
+antichymotrypsin-2,0,0,1,0,1,1
+antichymotrypsin-2-like,0,0,1,0,1,1
+apidaecin 1,1,0,0,0,1,1
+apidaecins type 14 precursor,0,1,0,0,1,1
+argonaute 2,1,0,0,0,1,1
+argonaute 3,1,0,0,0,1,1
+"beta-1,3-glucan recognition protein 1",1,0,0,0,1,1
+caspase-8 dredd,1,0,0,0,1,1
+cytokine receptor domeless,1,0,0,0,1,1
+death domain-containing immune deficiency protein,1,0,0,0,1,1
+defensin 1,1,0,0,0,1,1
+defensin 2,1,0,0,0,1,1
+defensin precursor,0,0,1,0,1,1
+defensin-1,0,0,0,1,1,1
+defensin-1 preproprotein,0,1,0,0,1,1
+defensin-2 precursor,0,1,0,0,1,1
+endoribonuclease dicer-1,0,1,0,0,1,1
+fas-associated death domain protein,1,0,0,0,1,1
+gram-negative bacteria-binding protein 1-2,0,1,0,0,1,1
+htra2-related serine protease,1,0,0,0,1,1
+hymenoptaecin preproprotein,0,1,0,0,1,1
+immune deficiency,0,1,0,0,1,1
+inactive clip domain-containing serine protease a3,1,0,0,0,1,1
+interleukin 1 receptor associated kinase 4 tube,1,0,0,0,1,1
+invertebrate-type lysozyme 3,0,0,1,0,1,1
+kunitz-type serine protease inhibitor bt-kti-like,0,0,0,1,1,1
+leucine-rich repeat neuronal protein 3,0,1,0,0,1,1
+low quality protein: toll-like receptor 7,0,0,0,1,1,1
+lysozyme 2-like,0,0,0,1,1,1
+lysozyme c-1-like,1,0,0,0,1,1
+lysozyme-like,0,1,0,0,1,1
+mannan-binding lectin serine protease 2,1,0,0,0,1,1
+myeloid differentiation primary response protein myd88-a,0,1,0,0,1,1
+nf-kappa-b inhibitor cactus 1,0,1,0,0,1,1
+nuclear factor nf-kappa-b family member relish,1,0,0,0,1,1
+nuclear factor nf-kappa-b p100 subunit,0,0,1,0,1,1
+peptidoglycan recognition protein 3,1,0,0,0,1,1
+peptidoglycan recognition protein s3,1,0,0,0,1,1
+peptidoglycan-recognition protein s2,0,1,0,0,1,1
+peptidoglycan-recognition protein sa precursor,0,1,0,0,1,1
+phenoloxidase-activating factor 1,0,0,1,0,1,1
+phenoloxidase-activating factor 2-like,0,0,0,1,1,1
+proclotting enzyme,0,0,1,0,1,1
+protein argonaute-1,1,0,0,0,1,1
+protein toll-like,1,0,0,0,1,1
+rhomboid family intramembrane serine protease rho-7,1,0,0,0,1,1
+serine protease 1,1,0,0,0,1,1
+serine protease 42,0,1,0,0,1,1
+serine protease 53,0,1,0,0,1,1
+serine protease inhibitor 27a,0,1,0,0,1,1
+serine protease inhibitor 3,0,1,0,0,1,1
+serine protease inhibitor 3-like,0,0,0,1,1,1
+serine protease inhibitor 3/4-like,0,0,1,0,1,1
+serine protease inhibitor swm-1-like,1,0,0,0,1,1
+serine protease notopleural,1,0,0,0,1,1
+serine protease persephone-like,1,0,0,0,1,1
+serine protease rhomboid 6,1,0,0,0,1,1
+serine protease snk-like,1,0,0,0,1,1
+serpin b6-like,1,0,0,0,1,1
+spaetzle domain-containing protein,1,0,0,0,1,1
+spaetzle domain-containing protein 3,1,0,0,0,1,1
+spaetzle domain-containing protein 4,1,0,0,0,1,1
+spaetzle domain-containing protein 6,1,0,0,0,1,1
+spatzle 5 toll-1 receptor,1,0,0,0,1,1
+thioester-containing protein 1 allele r1,1,0,0,0,1,1
+toll like receptor,1,0,0,0,1,1
+toll-interacting protein b,1,0,0,0,1,1
+toll-like receptor 9,0,0,0,1,1,1
+transmembrane serine protease filzig,1,0,0,0,1,1
+trypsin-like serine protease domain-containing protein masquerade,1,0,0,0,1,1
+venom protease,0,0,1,0,1,1
+venom serine protease,0,0,1,0,1,1
+venom serine protease bi-vsp-like,0,0,0,1,1,1

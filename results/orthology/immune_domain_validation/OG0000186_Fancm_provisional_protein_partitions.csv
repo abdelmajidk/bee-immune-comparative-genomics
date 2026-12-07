@@ -1,0 +1,6 @@
+split_after_aa,FANCM_like_length_aa,serpin_like_length_aa,left_terminal_15_aa,right_initial_15_aa,left_has_internal_stop,right_has_internal_stop
+1309,1309,825,IENLRKQIMEESLLL,ARSRDRSCCVAMLVA,False,False
+1316,1316,818,IMEESLLLARSRDRS,CCVAMLVACIITMFA,False,False
+1317,1317,817,MEESLLLARSRDRSC,CVAMLVACIITMFAI,False,False
+1330,1330,804,SCCVAMLVACIITMF,AIADANGNTTTDPMG,False,False
+1364,1364,770,DKDEDDFVPYQGERF,NVFDWNLFKTMSKKY,False,False

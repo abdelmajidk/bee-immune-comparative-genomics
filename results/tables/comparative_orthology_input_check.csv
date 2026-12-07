@@ -1,0 +1,5 @@
+species,file_exists,protein_sequences,file_size_mb,path
+Megachile_rotundata,True,10674,6.41,data/orthology/representative_proteomes/Megachile_rotundata.faa
+Apis_mellifera,True,9935,5.98,data/orthology/representative_proteomes/Apis_mellifera.faa
+Bombus_terrestris,True,10310,6.21,data/orthology/representative_proteomes/Bombus_terrestris.faa
+Bombus_impatiens,True,10632,6.16,data/orthology/representative_proteomes/Bombus_impatiens.faa

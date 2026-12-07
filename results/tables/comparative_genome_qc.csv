@@ -1,0 +1,2 @@
+species,assembly_sequences,assembly_Mb,NC_sequences,annotated_genes,protein_coding_genes,GFF_seqids,matching_seqids,GFF_seqids_missing_from_FASTA
+Megachile_rotundata,1818,613.362,16,12834,10674,1818,1818,0

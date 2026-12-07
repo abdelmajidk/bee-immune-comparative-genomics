@@ -1,0 +1,31 @@
+{
+  "command": [
+    "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastp",
+    "-query",
+    "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/reciprocal_blast/bee_forward_top3_unique_proteins.faa",
+    "-db",
+    "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/dmel_complete_reference/blast_database/Dmel_GCF_000001215.4_complete",
+    "-evalue",
+    "1e-3",
+    "-matrix",
+    "BLOSUM62",
+    "-seg",
+    "yes",
+    "-comp_based_stats",
+    "2",
+    "-max_target_seqs",
+    "30802",
+    "-num_threads",
+    "4",
+    "-outfmt",
+    "6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen",
+    "-out",
+    "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/reciprocal_blast/bee_top3_vs_complete_Dmel_blastp.tsv"
+  ],
+  "top_n_forward_candidates": 3,
+  "query_proteins": 131,
+  "query_fasta_sha256": "44b94e11b94fdffc335287576532654dccbddacdfcce83f958083a8bc9b4b6fc",
+  "raw_output_sha256": "a5fc98fe21270bc33d49882e4b733d263ca83e1d13cb4f5c3a60cb3367b3410f",
+  "elapsed_seconds": 24.03079245891422,
+  "completed_utc": "2026-12-01T19:26:10.006304+00:00"
+}

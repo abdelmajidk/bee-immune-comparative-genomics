@@ -1,0 +1,3 @@
+feature,inventories_tested,positive_effects,negative_effects,neutral_effects,minimum_cliffs_delta,maximum_cliffs_delta,minimum_p,maximum_p,nominally_significant_inventories,BH_within_inventory_significant,BH_within_feature_significant,BH_all_10_significant,consistent_effect_direction
+length_bp,5,5,0,0,0.06818644595630508,0.18804736709498604,0.0008982225645395499,0.34625933277781895,3,2,2,2,True
+gc_fraction,5,5,0,0,0.027140127922575807,0.08496919678963555,0.2627596460670786,0.7077510102228805,0,0,0,0,True

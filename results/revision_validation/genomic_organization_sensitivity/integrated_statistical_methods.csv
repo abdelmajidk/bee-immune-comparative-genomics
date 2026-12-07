@@ -1,0 +1,5 @@
+analysis,primary_method,primary_correction,secondary_correction,comparison
+Sequence enrichment,Two-sided Fisher exact test,BH across 16 molecules per inventory,BH across 80 inventory-molecule tests,Selected versus nonselected gene counts
+Spatial clustering and dispersion,Molecule-stratified permutation test,Plus-one empirical p-value,BH across five inventories per direction; pooled BH across ten directional tests,Observed consecutive candidate pairs versus randomized candidate subsets
+Annotated gene span,Two-sided Mann-Whitney U; Cliffs delta,Original unadjusted p-value,"BH within inventory, within feature, and across ten feature tests",Selected versus nonselected gene spans
+GC content,Two-sided Mann-Whitney U; Cliffs delta,Original unadjusted p-value,"BH within inventory, within feature, and across ten feature tests",Selected versus nonselected gene GC fractions

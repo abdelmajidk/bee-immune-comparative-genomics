@@ -1,0 +1,2 @@
+species,assembly_accession,protein_fasta_records,unique_fasta_protein_ids,protein_coding_genes,unique_annotation_protein_ids,matched_protein_ids,missing_protein_ids,protein_id_match_pct
+Megachile_rotundata,GCF_050947335.1,27830,27830,10674,27830,27830,0,100.0

@@ -1,0 +1,550 @@
+species,gene_id,category,pattern,annotation_field
+Megachile_rotundata,gene-LOC100884061,Other immune-related annotations,\bthioester-containing\b,description
+Megachile_rotundata,gene-LOC100884061,Other immune-related annotations,\bthioester-containing\b,mrna_products
+Megachile_rotundata,gene-LOC100884061,Other immune-related annotations,\bthioester-containing\b,cds_products
+Megachile_rotundata,gene-spz4,Toll signaling,\bspaetzle\b,description
+Megachile_rotundata,gene-spz4,Toll signaling,\bspaetzle\b,mrna_products
+Megachile_rotundata,gene-spz4,Toll signaling,\bspaetzle\b,cds_products
+Megachile_rotundata,gene-pll,Toll signaling,\bpelle\b,description
+Megachile_rotundata,gene-pll,Toll signaling,\bpelle\b,mrna_products
+Megachile_rotundata,gene-pll,Toll signaling,\bpelle\b,cds_products
+Megachile_rotundata,gene-Rel,Imd signaling,\brelish\b,description
+Megachile_rotundata,gene-Rel,Imd signaling,\brelish\b,mrna_products
+Megachile_rotundata,gene-Rel,Imd signaling,\brelish\b,cds_products
+Megachile_rotundata,gene-spz,Toll signaling,\bspaetzle\b,description
+Megachile_rotundata,gene-spz,Toll signaling,\bspaetzle\b,mrna_products
+Megachile_rotundata,gene-spz,Toll signaling,\bspaetzle\b,cds_products
+Megachile_rotundata,gene-Def2,Antimicrobial peptides,\bdefensin\b,description
+Megachile_rotundata,gene-Def2,Antimicrobial peptides,\bdefensin\b,mrna_products
+Megachile_rotundata,gene-Def2,Antimicrobial peptides,\bdefensin\b,cds_products
+Megachile_rotundata,gene-spz5,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-spz5,Toll signaling,\bspatzle\b,description
+Megachile_rotundata,gene-spz5,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-spz5,Toll signaling,\bspatzle\b,mrna_products
+Megachile_rotundata,gene-spz5,Toll signaling,\btoll(?:-like)?\b,cds_products
+Megachile_rotundata,gene-spz5,Toll signaling,\bspatzle\b,cds_products
+Megachile_rotundata,gene-Apid1,Antimicrobial peptides,\bapidaecin\b,description
+Megachile_rotundata,gene-Apid1,Antimicrobial peptides,\bapidaecin\b,mrna_products
+Megachile_rotundata,gene-Apid1,Antimicrobial peptides,\bapidaecin\b,cds_products
+Megachile_rotundata,gene-LOC100877888,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100877888,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100877888,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100874748,Antiviral and RNA interference,\bargonaute\b,description
+Megachile_rotundata,gene-LOC100874748,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Megachile_rotundata,gene-LOC100874748,Antiviral and RNA interference,\bargonaute\b,cds_products
+Megachile_rotundata,gene-LOC100879978,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100879978,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100879978,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-spz3,Toll signaling,\bspaetzle\b,description
+Megachile_rotundata,gene-spz3,Toll signaling,\bspaetzle\b,mrna_products
+Megachile_rotundata,gene-spz3,Toll signaling,\bspaetzle\b,cds_products
+Megachile_rotundata,gene-AGO1,Antiviral and RNA interference,\bargonaute\b,description
+Megachile_rotundata,gene-AGO1,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Megachile_rotundata,gene-AGO1,Antiviral and RNA interference,\bargonaute\b,cds_products
+Megachile_rotundata,gene-Fadd,Imd signaling,\bfadd\b,gene_symbol
+Megachile_rotundata,gene-LOC100880543,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-LOC100880543,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-LOC100880543,Toll signaling,\btoll(?:-like)?\b,cds_products
+Megachile_rotundata,gene-Toll-6,Toll signaling,\btoll(?:-like)?\b,gene_symbol
+Megachile_rotundata,gene-Toll-6,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-Toll-6,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-Toll-6,Toll signaling,\btoll(?:-like)?\b,cds_products
+Megachile_rotundata,gene-Tollo,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-Tollo,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-Tollo,Toll signaling,\btoll(?:-like)?\b,cds_products
+Megachile_rotundata,gene-AGO2,Antiviral and RNA interference,\bargonaute\b,description
+Megachile_rotundata,gene-AGO2,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Megachile_rotundata,gene-AGO2,Antiviral and RNA interference,\bargonaute\b,cds_products
+Megachile_rotundata,gene-LOC100880659,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100880659,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100880659,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-Toll-7,Toll signaling,\btoll(?:-like)?\b,gene_symbol
+Megachile_rotundata,gene-Toll-7,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-Toll-7,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-Toll-7,Toll signaling,\btoll(?:-like)?\b,cds_products
+Megachile_rotundata,gene-rho-6,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-rho-6,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-rho-6,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-Myd88,Toll signaling,\bmyd88\b,gene_symbol
+Megachile_rotundata,gene-Myd88,Toll signaling,\bmyd88\b,description
+Megachile_rotundata,gene-Myd88,Toll signaling,\bmyd88\b,mrna_products
+Megachile_rotundata,gene-Myd88,Toll signaling,\bmyd88\b,cds_products
+Megachile_rotundata,gene-LOC100881587,Other immune-related annotations,\blysozyme\b,description
+Megachile_rotundata,gene-LOC100881587,Other immune-related annotations,\blysozyme\b,mrna_products
+Megachile_rotundata,gene-LOC100881587,Other immune-related annotations,\blysozyme\b,cds_products
+Megachile_rotundata,gene-rho-7,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-rho-7,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-rho-7,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-scaf,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-scaf,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-scaf,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100884120,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100884120,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100884120,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100878443,Antimicrobial peptides,\bhymenoptaecin\b,description
+Megachile_rotundata,gene-LOC100878443,Antimicrobial peptides,\bhymenoptaecin\b,mrna_products
+Megachile_rotundata,gene-LOC100878443,Antimicrobial peptides,\bhymenoptaecin\b,cds_products
+Megachile_rotundata,gene-Dredd,Imd signaling,\bdredd\b,gene_symbol
+Megachile_rotundata,gene-Dredd,Imd signaling,\bdredd\b,description
+Megachile_rotundata,gene-Dredd,Imd signaling,\bdredd\b,mrna_products
+Megachile_rotundata,gene-Dredd,Imd signaling,\bdredd\b,cds_products
+Megachile_rotundata,gene-Def1,Antimicrobial peptides,\bdefensin\b,description
+Megachile_rotundata,gene-Def1,Antimicrobial peptides,\bdefensin\b,mrna_products
+Megachile_rotundata,gene-Def1,Antimicrobial peptides,\bdefensin\b,cds_products
+Megachile_rotundata,gene-LOC100880426,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100880426,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100880426,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100882333,Pattern recognition,\bpeptidoglycan recognition\b,description
+Megachile_rotundata,gene-LOC100882333,Pattern recognition,\bpeptidoglycan recognition\b,mrna_products
+Megachile_rotundata,gene-LOC100882333,Pattern recognition,\bpeptidoglycan recognition\b,cds_products
+Megachile_rotundata,gene-AGO3,Antiviral and RNA interference,\bargonaute\b,description
+Megachile_rotundata,gene-AGO3,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Megachile_rotundata,gene-AGO3,Antiviral and RNA interference,\bargonaute\b,cds_products
+Megachile_rotundata,gene-flz,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-flz,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-flz,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-Np,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-Np,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-Np,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100881681,Other immune-related annotations,\blysozyme\b,description
+Megachile_rotundata,gene-LOC100881681,Other immune-related annotations,\blysozyme\b,mrna_products
+Megachile_rotundata,gene-LOC100881681,Other immune-related annotations,\blysozyme\b,cds_products
+Megachile_rotundata,gene-Tl,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-Tl,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-Tl,Toll signaling,\btoll(?:-like)?\b,cds_products
+Megachile_rotundata,gene-LOC100881376,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100881376,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100881376,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100883130,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100883130,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100883130,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-cact,Toll signaling,\bcactus\b,description
+Megachile_rotundata,gene-cact,Toll signaling,\bcactus\b,mrna_products
+Megachile_rotundata,gene-cact,Toll signaling,\bcactus\b,cds_products
+Megachile_rotundata,gene-LOC100876526,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100876526,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100876526,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-PGRP-S3,Pattern recognition,\bPGRP\b,gene_symbol
+Megachile_rotundata,gene-PGRP-S3,Pattern recognition,\bpeptidoglycan recognition\b,description
+Megachile_rotundata,gene-PGRP-S3,Pattern recognition,\bpeptidoglycan recognition\b,mrna_products
+Megachile_rotundata,gene-PGRP-S3,Pattern recognition,\bpeptidoglycan recognition\b,cds_products
+Megachile_rotundata,gene-PPO,Melanization and proteolysis,\bphenoloxidase\b,description
+Megachile_rotundata,gene-PPO,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Megachile_rotundata,gene-PPO,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Megachile_rotundata,gene-dome,JAK-STAT signaling,\bdomeless\b,description
+Megachile_rotundata,gene-dome,JAK-STAT signaling,\bdomeless\b,mrna_products
+Megachile_rotundata,gene-dome,JAK-STAT signaling,\bdomeless\b,cds_products
+Megachile_rotundata,gene-imd,Imd signaling,\bimd\b,gene_symbol
+Megachile_rotundata,gene-imd,Imd signaling,\bimmune deficiency\b,description
+Megachile_rotundata,gene-imd,Other immune-related annotations,\bimmune\b,description
+Megachile_rotundata,gene-imd,Imd signaling,\bimmune deficiency\b,mrna_products
+Megachile_rotundata,gene-imd,Other immune-related annotations,\bimmune\b,mrna_products
+Megachile_rotundata,gene-imd,Imd signaling,\bimmune deficiency\b,cds_products
+Megachile_rotundata,gene-imd,Other immune-related annotations,\bimmune\b,cds_products
+Megachile_rotundata,gene-LOC105662232,Toll signaling,\bspaetzle\b,description
+Megachile_rotundata,gene-LOC105662232,Toll signaling,\bspaetzle\b,mrna_products
+Megachile_rotundata,gene-LOC105662232,Toll signaling,\bspaetzle\b,cds_products
+Megachile_rotundata,gene-LOC100874876,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100874876,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100874876,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-ECSIT,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-ECSIT,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-ECSIT,Toll signaling,\btoll(?:-like)?\b,cds_products
+Megachile_rotundata,gene-spz6,Toll signaling,\bspaetzle\b,description
+Megachile_rotundata,gene-spz6,Toll signaling,\bspaetzle\b,mrna_products
+Megachile_rotundata,gene-spz6,Toll signaling,\bspaetzle\b,cds_products
+Megachile_rotundata,gene-mas,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-mas,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-mas,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC143265670,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC143265670,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC143265670,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC105661942,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC105661942,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC105661942,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100881654,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100881654,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100881654,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-HtrA2,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-HtrA2,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-HtrA2,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100877777,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100877777,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100877777,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100876852,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100876852,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100876852,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-B-gluc1,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b",description
+Megachile_rotundata,gene-B-gluc1,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b",mrna_products
+Megachile_rotundata,gene-B-gluc1,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b",cds_products
+Megachile_rotundata,gene-LOC105663911,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-LOC105663911,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-LOC105663911,Toll signaling,\btoll(?:-like)?\b,cds_products
+Megachile_rotundata,gene-LOC100882076,Melanization and proteolysis,\bphenoloxidase\b,description
+Megachile_rotundata,gene-LOC100882076,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Megachile_rotundata,gene-LOC100882076,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Megachile_rotundata,gene-ndl,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-ndl,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-ndl,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-tub,Toll signaling,\btube\b,description
+Megachile_rotundata,gene-tub,Toll signaling,\btube\b,mrna_products
+Megachile_rotundata,gene-tub,Toll signaling,\btube\b,cds_products
+Megachile_rotundata,gene-LOC100874716,Melanization and proteolysis,\bserpin\b,description
+Megachile_rotundata,gene-LOC100874716,Melanization and proteolysis,\bserpin\b,mrna_products
+Megachile_rotundata,gene-LOC100874716,Melanization and proteolysis,\bserpin\b,cds_products
+Megachile_rotundata,gene-hop,JAK-STAT signaling,\bhopscotch\b,description
+Megachile_rotundata,gene-hop,JAK-STAT signaling,\bhopscotch\b,mrna_products
+Megachile_rotundata,gene-hop,JAK-STAT signaling,\bhopscotch\b,cds_products
+Megachile_rotundata,gene-LOC100880524,Melanization and proteolysis,\bserine protease\b,description
+Megachile_rotundata,gene-LOC100880524,Melanization and proteolysis,\bserine protease\b,mrna_products
+Megachile_rotundata,gene-LOC100880524,Melanization and proteolysis,\bserine protease\b,cds_products
+Megachile_rotundata,gene-LOC100876719,Toll signaling,\btoll(?:-like)?\b,description
+Megachile_rotundata,gene-LOC100876719,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Megachile_rotundata,gene-LOC100876719,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC725606,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC725606,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC410729,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC410729,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC100578966,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC100578966,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC726320,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC726320,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC726766,Antiviral and RNA interference,\bdicer\b,mrna_products
+Apis_mellifera,gene-LOC726766,Antiviral and RNA interference,\bdicer\b,cds_products
+Apis_mellifera,gene-LOC725154,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC725154,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC724187,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC724187,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC409663,Other immune-related annotations,\blysozyme\b,mrna_products
+Apis_mellifera,gene-LOC409663,Other immune-related annotations,\blysozyme\b,cds_products
+Apis_mellifera,gene-LOC413194,Toll signaling,\bmyd88\b,mrna_products
+Apis_mellifera,gene-LOC413194,Toll signaling,\bmyd88\b,cds_products
+Apis_mellifera,gene-LOC550671,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC550671,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC412703,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC412703,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC411012,Toll signaling,\bcactus\b,mrna_products
+Apis_mellifera,gene-LOC411012,Toll signaling,\bcactus\b,cds_products
+Apis_mellifera,gene-cact1,Toll signaling,\bcactus\b,description
+Apis_mellifera,gene-cact1,Toll signaling,\bcactus\b,mrna_products
+Apis_mellifera,gene-cact1,Toll signaling,\bcactus\b,cds_products
+Apis_mellifera,gene-LOC409143,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC409143,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-Dcr-1,Antiviral and RNA interference,\bdicer\b,description
+Apis_mellifera,gene-Dcr-1,Antiviral and RNA interference,\bdicer\b,mrna_products
+Apis_mellifera,gene-Dcr-1,Antiviral and RNA interference,\bdicer\b,cds_products
+Apis_mellifera,gene-LOC726002,JAK-STAT signaling,\bhopscotch\b,mrna_products
+Apis_mellifera,gene-LOC726002,JAK-STAT signaling,\bhopscotch\b,cds_products
+Apis_mellifera,gene-Imd,Imd signaling,\bimd\b,gene_symbol
+Apis_mellifera,gene-Imd,Imd signaling,\bimmune deficiency\b,description
+Apis_mellifera,gene-Imd,Other immune-related annotations,\bimmune\b,description
+Apis_mellifera,gene-Imd,Imd signaling,\bimmune deficiency\b,mrna_products
+Apis_mellifera,gene-Imd,Other immune-related annotations,\bimmune\b,mrna_products
+Apis_mellifera,gene-Imd,Imd signaling,\bimmune deficiency\b,cds_products
+Apis_mellifera,gene-Imd,Other immune-related annotations,\bimmune\b,cds_products
+Apis_mellifera,gene-LOC406142,Antimicrobial peptides,\bhymenoptaecin\b,description
+Apis_mellifera,gene-LOC406142,Antimicrobial peptides,\bhymenoptaecin\b,mrna_products
+Apis_mellifera,gene-LOC406142,Antimicrobial peptides,\bhymenoptaecin\b,cds_products
+Apis_mellifera,gene-LOC724308,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC724308,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC724703,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC724703,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-Def1,Antimicrobial peptides,\bdefensin\b,description
+Apis_mellifera,gene-Def1,Antimicrobial peptides,\bdefensin\b,mrna_products
+Apis_mellifera,gene-Def1,Antimicrobial peptides,\bdefensin\b,cds_products
+Apis_mellifera,gene-LOC100576326,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Apis_mellifera,gene-LOC100576326,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Apis_mellifera,gene-LOC107963995,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC107963995,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC552034,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC552034,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC551514,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC551514,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-PGRP-S3,Pattern recognition,\bPGRP\b,gene_symbol
+Apis_mellifera,gene-PGRP-S3,Pattern recognition,\bpeptidoglycan recognition\b,description
+Apis_mellifera,gene-PGRP-S3,Pattern recognition,\bpeptidoglycan recognition\b,mrna_products
+Apis_mellifera,gene-B-gluc1,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b",description
+Apis_mellifera,gene-B-gluc1,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b",mrna_products
+Apis_mellifera,gene-LOC725766,Toll signaling,\bcactus\b,mrna_products
+Apis_mellifera,gene-LOC725766,Toll signaling,\bcactus\b,cds_products
+Apis_mellifera,gene-LOC413749,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC413749,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC410235,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC410235,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC410229,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC410229,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC410231,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC410231,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC411577,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Apis_mellifera,gene-LOC411577,Antiviral and RNA interference,\bargonaute\b,cds_products
+Apis_mellifera,gene-LOC726201,Toll signaling,\bspaetzle\b,mrna_products
+Apis_mellifera,gene-LOC726201,Toll signaling,\bspaetzle\b,cds_products
+Apis_mellifera,gene-LOC100578719,Toll signaling,\bspaetzle\b,mrna_products
+Apis_mellifera,gene-LOC100578719,Toll signaling,\bspaetzle\b,cds_products
+Apis_mellifera,gene-LOC406144,Antimicrobial peptides,\babaecin\b,description
+Apis_mellifera,gene-LOC406144,Antimicrobial peptides,\babaecin\b,mrna_products
+Apis_mellifera,gene-LOC406144,Antimicrobial peptides,\babaecin\b,cds_products
+Apis_mellifera,gene-LOC411889,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC411889,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC726612,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC726612,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC725541,Toll signaling,\bspaetzle\b,mrna_products
+Apis_mellifera,gene-LOC725541,Toll signaling,\bspaetzle\b,cds_products
+Apis_mellifera,gene-LOC551608,Toll signaling,\bpelle\b,mrna_products
+Apis_mellifera,gene-LOC551608,Toll signaling,\bpelle\b,cds_products
+Apis_mellifera,gene-LOC107963967,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC107963967,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-SP34,Melanization and proteolysis,\bserine protease\b,description
+Apis_mellifera,gene-SP34,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-SP34,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC552062,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Apis_mellifera,gene-LOC552062,Antiviral and RNA interference,\bargonaute\b,cds_products
+Apis_mellifera,gene-LOC724899,Other immune-related annotations,\blysozyme\b,mrna_products
+Apis_mellifera,gene-LOC724899,Other immune-related annotations,\blysozyme\b,cds_products
+Apis_mellifera,gene-LOC113218576,Other immune-related annotations,\blysozyme\b,mrna_products
+Apis_mellifera,gene-LOC113218576,Other immune-related annotations,\blysozyme\b,cds_products
+Apis_mellifera,gene-Pgrp-s2,Pattern recognition,\bPGRP\b,gene_symbol
+Apis_mellifera,gene-Pgrp-s2,Pattern recognition,\bpeptidoglycan recognition\b,description
+Apis_mellifera,gene-Pgrp-s2,Pattern recognition,\bpeptidoglycan recognition\b,mrna_products
+Apis_mellifera,gene-PPO,Melanization and proteolysis,\bphenoloxidase\b,description
+Apis_mellifera,gene-PPO,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Apis_mellifera,gene-PPO,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Apis_mellifera,gene-LOC551378,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Apis_mellifera,gene-LOC551378,Toll signaling,\btoll(?:-like)?\b,cds_products
+Apis_mellifera,gene-LOC410526,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC410526,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC409204,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Apis_mellifera,gene-LOC409204,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Apis_mellifera,gene-LOC551969,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC551969,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC724208,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC724208,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC724250,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC724250,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC726698,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC726698,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-LOC724917,Melanization and proteolysis,\bserine protease\b,mrna_products
+Apis_mellifera,gene-LOC724917,Melanization and proteolysis,\bserine protease\b,cds_products
+Apis_mellifera,gene-Apid1,Antimicrobial peptides,\bapidaecin\b,description
+Apis_mellifera,gene-Apid1,Antimicrobial peptides,\bapidaecin\b,mrna_products
+Apis_mellifera,gene-Def2,Antimicrobial peptides,\bdefensin\b,description
+Apis_mellifera,gene-Def2,Antimicrobial peptides,\bdefensin\b,mrna_products
+Apis_mellifera,gene-Def2,Antimicrobial peptides,\bdefensin\b,cds_products
+Bombus_terrestris,gene-LOC100646730,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100646730,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100646856,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100646856,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC100647765,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100647765,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC100631094,Toll signaling,\bmyd88\b,cds_products
+Bombus_terrestris,gene-LOC100649284,Other immune-related annotations,\blysozyme\b,mrna_products
+Bombus_terrestris,gene-LOC100649284,Other immune-related annotations,\blysozyme\b,cds_products
+Bombus_terrestris,gene-LOC100651557,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_terrestris,gene-LOC100651557,Toll signaling,\bspaetzle\b,cds_products
+Bombus_terrestris,gene-LOC100631078,Antimicrobial peptides,\babaecin\b,mrna_products
+Bombus_terrestris,gene-LOC100631078,Antimicrobial peptides,\babaecin\b,cds_products
+Bombus_terrestris,gene-LOC100644867,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100644867,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100631059,Toll signaling,\bcactus\b,mrna_products
+Bombus_terrestris,gene-LOC100631059,Toll signaling,\bcactus\b,cds_products
+Bombus_terrestris,gene-LOC100651059,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-VSP,Melanization and proteolysis,\bserine protease\b,description
+Bombus_terrestris,gene-VSP,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-VSP,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100642484,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100651716,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100651716,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC100650316,Antiviral and RNA interference,\bdicer\b,mrna_products
+Bombus_terrestris,gene-LOC100650316,Antiviral and RNA interference,\bdicer\b,cds_products
+Bombus_terrestris,gene-LOC100648975,Imd signaling,\bimmune deficiency\b,mrna_products
+Bombus_terrestris,gene-LOC100648975,Other immune-related annotations,\bimmune\b,mrna_products
+Bombus_terrestris,gene-LOC100648975,Imd signaling,\bimmune deficiency\b,cds_products
+Bombus_terrestris,gene-LOC100648975,Other immune-related annotations,\bimmune\b,cds_products
+Bombus_terrestris,gene-Def,Antimicrobial peptides,\bdefensin\b,description
+Bombus_terrestris,gene-Def,Antimicrobial peptides,\bdefensin\b,mrna_products
+Bombus_terrestris,gene-Def,Antimicrobial peptides,\bdefensin\b,cds_products
+Bombus_terrestris,gene-LOC125385347,Antimicrobial peptides,\bhymenoptaecin\b,mrna_products
+Bombus_terrestris,gene-LOC125385347,Antimicrobial peptides,\bhymenoptaecin\b,cds_products
+Bombus_terrestris,gene-LOC100631061,Antimicrobial peptides,\bhymenoptaecin\b,mrna_products
+Bombus_terrestris,gene-LOC100631061,Antimicrobial peptides,\bhymenoptaecin\b,cds_products
+Bombus_terrestris,gene-LOC100652160,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100652160,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100646207,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100646207,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100646646,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100646646,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100645676,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100645676,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100644680,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100644680,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100648399,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100648399,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100648752,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Bombus_terrestris,gene-LOC100648752,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Bombus_terrestris,gene-LOC100642334,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100642334,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100645147,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_terrestris,gene-LOC100645147,Toll signaling,\bspaetzle\b,cds_products
+Bombus_terrestris,gene-LOC100650328,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Bombus_terrestris,gene-LOC100650328,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Bombus_terrestris,gene-LOC100647036,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Bombus_terrestris,gene-LOC100647036,Antiviral and RNA interference,\bargonaute\b,cds_products
+Bombus_terrestris,gene-LOC100644450,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100644450,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100643414,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_terrestris,gene-LOC100643414,Toll signaling,\bspaetzle\b,cds_products
+Bombus_terrestris,gene-LOC100631067,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100631067,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC100647698,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100647698,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC100644648,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100644648,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC100644301,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_terrestris,gene-LOC100644301,Toll signaling,\bspaetzle\b,cds_products
+Bombus_terrestris,gene-LOC100647935,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100647935,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC100647390,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_terrestris,gene-LOC100647390,Toll signaling,\bspaetzle\b,cds_products
+Bombus_terrestris,gene-LOC125385891,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC125385891,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC125385892,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100652301,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100652301,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100650697,Toll signaling,\bpelle\b,mrna_products
+Bombus_terrestris,gene-LOC100650697,Toll signaling,\bpelle\b,cds_products
+Bombus_terrestris,gene-LOC100631072,Imd signaling,\brelish\b,mrna_products
+Bombus_terrestris,gene-LOC100652321,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_terrestris,gene-LOC100652321,Toll signaling,\bspaetzle\b,cds_products
+Bombus_terrestris,gene-LOC100651697,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_terrestris,gene-LOC100651697,Toll signaling,\bspaetzle\b,cds_products
+Bombus_terrestris,gene-LOC100642297,Other immune-related annotations,\blysozyme\b,mrna_products
+Bombus_terrestris,gene-LOC100642297,Other immune-related annotations,\blysozyme\b,cds_products
+Bombus_terrestris,gene-LOC100645023,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100645023,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100650374,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Bombus_terrestris,gene-LOC100650374,Antiviral and RNA interference,\bargonaute\b,cds_products
+Bombus_terrestris,gene-LOC105666394,Pattern recognition,\bpeptidoglycan recognition\b,mrna_products
+Bombus_terrestris,gene-LOC105666394,Pattern recognition,\bpeptidoglycan recognition\b,cds_products
+Bombus_terrestris,gene-LOC100645774,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100645774,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC100648607,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Bombus_terrestris,gene-LOC100648607,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Bombus_terrestris,gene-LOC100645926,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100645926,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100642942,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Bombus_terrestris,gene-LOC100642942,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Bombus_terrestris,gene-LOC100645388,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100645388,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100651265,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC100651265,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100652100,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_terrestris,gene-LOC100652100,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_terrestris,gene-LOC105666934,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_terrestris,gene-LOC105666934,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_terrestris,gene-LOC100642307,JAK-STAT signaling,\bhopscotch\b,mrna_products
+Bombus_terrestris,gene-LOC100642307,JAK-STAT signaling,\bhopscotch\b,cds_products
+Bombus_impatiens,gene-LOC100742650,Toll signaling,\bpelle\b,mrna_products
+Bombus_impatiens,gene-LOC100742650,Toll signaling,\bpelle\b,cds_products
+Bombus_impatiens,gene-LOC100741649,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100741649,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100741285,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Bombus_impatiens,gene-LOC100741285,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Bombus_impatiens,gene-LOC100746083,Antiviral and RNA interference,\bdicer\b,mrna_products
+Bombus_impatiens,gene-LOC100746083,Antiviral and RNA interference,\bdicer\b,cds_products
+Bombus_impatiens,gene-LOC100744048,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100744048,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100741929,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_impatiens,gene-LOC100741929,Toll signaling,\bspaetzle\b,cds_products
+Bombus_impatiens,gene-LOC100744436,Antimicrobial peptides,\bdefensin\b,mrna_products
+Bombus_impatiens,gene-LOC100744436,Antimicrobial peptides,\bdefensin\b,cds_products
+Bombus_impatiens,gene-LOC105680242,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC105680242,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100741694,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100741694,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100740007,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100740007,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100743215,Toll signaling,\bcactus\b,mrna_products
+Bombus_impatiens,gene-LOC100743215,Toll signaling,\bcactus\b,cds_products
+Bombus_impatiens,gene-LOC100742292,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100747758,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Bombus_impatiens,gene-LOC100747758,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Bombus_impatiens,gene-LOC100747881,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_impatiens,gene-LOC100747881,Toll signaling,\bspaetzle\b,cds_products
+Bombus_impatiens,gene-LOC100748720,Other immune-related annotations,\blysozyme\b,mrna_products
+Bombus_impatiens,gene-LOC100748720,Other immune-related annotations,\blysozyme\b,cds_products
+Bombus_impatiens,gene-LOC100747760,Other immune-related annotations,\blysozyme\b,mrna_products
+Bombus_impatiens,gene-LOC100747760,Other immune-related annotations,\blysozyme\b,cds_products
+Bombus_impatiens,gene-LOC100742586,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100742586,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100744171,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100744171,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100744484,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100744484,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100749679,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100749679,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100740260,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100740260,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100740501,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100740501,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100747207,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100747207,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100748729,Toll signaling,\bmyd88\b,mrna_products
+Bombus_impatiens,gene-LOC100748729,Toll signaling,\bmyd88\b,cds_products
+Bombus_impatiens,gene-LOC105680783,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_impatiens,gene-LOC105680783,Toll signaling,\bspaetzle\b,cds_products
+Bombus_impatiens,gene-LOC100742389,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100742389,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100747685,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100747685,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100742868,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100742868,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100743348,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_impatiens,gene-LOC100743348,Toll signaling,\bspaetzle\b,cds_products
+Bombus_impatiens,gene-LOC100745743,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_impatiens,gene-LOC100745743,Toll signaling,\bspaetzle\b,cds_products
+Bombus_impatiens,gene-LOC100741860,Melanization and proteolysis,\bphenoloxidase\b,mrna_products
+Bombus_impatiens,gene-LOC100741860,Melanization and proteolysis,\bphenoloxidase\b,cds_products
+Bombus_impatiens,gene-LOC100747529,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100747529,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100740148,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100740148,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100742433,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_impatiens,gene-LOC100742433,Toll signaling,\bspaetzle\b,cds_products
+Bombus_impatiens,gene-LOC117151873,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC117151873,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100743472,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100743472,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100743633,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100743633,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100748734,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100748734,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100742312,Imd signaling,\bimmune deficiency\b,mrna_products
+Bombus_impatiens,gene-LOC100742312,Other immune-related annotations,\bimmune\b,mrna_products
+Bombus_impatiens,gene-LOC100742312,Imd signaling,\bimmune deficiency\b,cds_products
+Bombus_impatiens,gene-LOC100742312,Other immune-related annotations,\bimmune\b,cds_products
+Bombus_impatiens,gene-LOC100749486,Antimicrobial peptides,\babaecin\b,mrna_products
+Bombus_impatiens,gene-LOC100749486,Antimicrobial peptides,\babaecin\b,cds_products
+Bombus_impatiens,gene-LOC100747254,Toll signaling,\bspaetzle\b,mrna_products
+Bombus_impatiens,gene-LOC100747254,Toll signaling,\bspaetzle\b,cds_products
+Bombus_impatiens,gene-LOC100749847,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100749847,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100743318,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Bombus_impatiens,gene-LOC100743318,Antiviral and RNA interference,\bargonaute\b,cds_products
+Bombus_impatiens,gene-LOC100747500,Pattern recognition,\bpeptidoglycan recognition\b,mrna_products
+Bombus_impatiens,gene-LOC100747500,Pattern recognition,\bpeptidoglycan recognition\b,cds_products
+Bombus_impatiens,gene-LOC100744227,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100744227,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100745315,JAK-STAT signaling,\bhopscotch\b,mrna_products
+Bombus_impatiens,gene-LOC100745315,JAK-STAT signaling,\bhopscotch\b,cds_products
+Bombus_impatiens,gene-LOC100746039,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100746039,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100747622,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100747622,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100748831,Antiviral and RNA interference,\bargonaute\b,mrna_products
+Bombus_impatiens,gene-LOC100748831,Antiviral and RNA interference,\bargonaute\b,cds_products
+Bombus_impatiens,gene-LOC100743882,Melanization and proteolysis,\bserine protease\b,mrna_products
+Bombus_impatiens,gene-LOC100743882,Melanization and proteolysis,\bserine protease\b,cds_products
+Bombus_impatiens,gene-LOC100743605,Toll signaling,\btoll(?:-like)?\b,mrna_products
+Bombus_impatiens,gene-LOC100743605,Toll signaling,\btoll(?:-like)?\b,cds_products
+Bombus_impatiens,gene-LOC100740362,Antimicrobial peptides,\bhymenoptaecin\b,mrna_products
+Bombus_impatiens,gene-LOC100740362,Antimicrobial peptides,\bhymenoptaecin\b,cds_products

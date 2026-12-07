@@ -1,0 +1,21 @@
+software,manuscript_reported_version,current_observed_version,observation_scope
+Python,3.10.20,3.10.20,Current release preparation environment
+notebook,7.6.1,7.6.1,Current release preparation environment
+jupyterlab,4.6.2,4.6.2,Current release preparation environment
+numpy,1.26.4,1.26.4,Current release preparation environment
+pandas,2.3.3,2.3.3,Current release preparation environment
+biopython,1.87,1.87,Current release preparation environment
+scipy,1.15.2,1.15.2,Current release preparation environment
+statsmodels,0.14.6,0.14.6,Current release preparation environment
+matplotlib,3.10.9,3.10.9,Current release preparation environment
+seaborn,0.13.2,0.13.2,Current release preparation environment
+openpyxl,,3.1.5,Current release preparation environment
+nbformat,,5.10.4,Current release preparation environment
+Pillow,,12.3.0,Current release preparation environment
+ipykernel,,7.3.0,Current release preparation environment
+BLAST+,2.16.0+,NOT RECHECKED IN FINAL CELL,Historical study or acquisition record
+OrthoFinder,3.2,NOT RECHECKED IN FINAL CELL,Historical study or acquisition record
+NCBI Datasets,18.34.0,NOT RECHECKED IN FINAL CELL,Historical study or acquisition record
+DIAMOND,,NOT RECHECKED IN FINAL CELL,Historical study or acquisition record
+InterProScan,,NOT RECHECKED IN FINAL CELL,Historical study or acquisition record
+Pfam,,NOT RECHECKED IN FINAL CELL,Historical study or acquisition record

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: Please cite the archived dataset version used in your research.
+type: dataset
+title: Supporting Data and Computational Workflows for Comparative Genomics of Immune-Related
+  Genes in Four Bee Species
+authors:
+- family-names: Kassem
+  given-names: Moulay Abdelmajid
+  affiliation: Fayetteville State University
+version: 1.0.0
+repository-code: https://github.com/abdelmajidk/bee-immune-comparative-genomics
+keywords:
+- comparative genomics
+- insect immunity
+- Megachile rotundata
+- orthogroups
+- gene annotation
+- bioinformatics
+- genomic organization
+doi: 10.5281/zenodo.24540935
+license: CC-BY-4.0

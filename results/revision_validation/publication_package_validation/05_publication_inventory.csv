@@ -1,0 +1,12 @@
+publication_item,placement,description,available_formats,validation
+Figure_7,main_manuscript,Independent sequence-based benchmark,PDF; PNG,PASSED
+Figure_8,main_manuscript,Integrated genomic organization sensitivity,PDF; PNG,PASSED
+Figure_S7,supplementary,Species- and pathway-specific recovery,PDF; PNG,PASSED
+Figure_S8,supplementary,Classification of annotation-selection gaps,PDF; PNG,PASSED
+Figure_S9,supplementary,Benchmark evidence-threshold sensitivity,PDF; PNG,PASSED
+Figure_S10,supplementary,Alternative inventories and benchmark recovery,PDF; PNG,PASSED
+Figure_S11,supplementary,Relative candidate representation,PDF; PNG,PASSED
+genomic_C_spatial_sensitivity,repository_only,Spatial clustering sensitivity,PDF; PNG,PASSED
+genomic_D_feature_sensitivity,repository_only,Gene-span and GC sensitivity,PDF; PNG,PASSED
+Table S7,supplementary,Independent Sequence-Based Immune Gene Benchmark,XLSX,PASSED
+Table S8,supplementary,Genomic Organization Sensitivity Analyses,XLSX,PASSED

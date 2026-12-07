@@ -1,0 +1,5 @@
+species,assembly_sequences,assembly_Mb,N50_Mb,NC_sequences,NC_sequence_Mb,NC_sequence_fraction_pct,NC_genes,NC_protein_coding_genes,top_20_sequence_fraction_pct
+Megachile_rotundata,1818,613.362,5.961,16,302.996,49.4,12389,10500,53.0
+Apis_mellifera,177,225.251,13.619,17,220.791,98.02,12259,9883,98.48
+Bombus_terrestris,249,392.962,14.593,18,290.775,74.0,13024,10209,78.23
+Bombus_impatiens,5460,246.856,1.399,0,0.0,0.0,0,0,25.45

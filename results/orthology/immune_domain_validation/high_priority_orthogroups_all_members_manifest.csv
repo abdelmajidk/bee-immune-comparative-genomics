@@ -1,0 +1,14 @@
+sequence_id,orthogroup,species,gene_id,in_immune_inventory,representative_product,refined_family,protein_length_aa
+OG0000335|Apis_mellifera|gene-LOC552062,OG0000335,Apis_mellifera,gene-LOC552062,True,protein argonaute-2 isoform X1,Argonaute-2,928
+OG0000335|Bombus_impatiens|gene-LOC100748831,OG0000335,Bombus_impatiens,gene-LOC100748831,True,protein argonaute-2,Argonaute-2,928
+OG0000335|Bombus_terrestris|gene-LOC100650374,OG0000335,Bombus_terrestris,gene-LOC100650374,True,protein argonaute-2 isoform X1,Argonaute-2,928
+OG0000335|Megachile_rotundata|gene-AGO1,OG0000335,Megachile_rotundata,gene-AGO1,True,protein argonaute-1 isoform X1,Argonaute-1,946
+OG0000335|Megachile_rotundata|gene-LOC100874748,OG0000335,Megachile_rotundata,gene-LOC100874748,True,protein argonaute-2,Argonaute-2,1137
+OG0003403|Apis_mellifera|gene-LOC409204,OG0003403,Apis_mellifera,gene-LOC409204,True,phenoloxidase-activating factor 2 isoform X1,Phenoloxidase,339
+OG0003403|Bombus_impatiens|gene-LOC100747758,OG0003403,Bombus_impatiens,gene-LOC100747758,True,phenoloxidase-activating factor 2-like isoform X1,Phenoloxidase,389
+OG0003403|Bombus_terrestris|gene-LOC100642942,OG0003403,Bombus_terrestris,gene-LOC100642942,True,phenoloxidase-activating factor 2 isoform X1,Phenoloxidase,389
+OG0003403|Megachile_rotundata|gene-LOC100881654,OG0003403,Megachile_rotundata,gene-LOC100881654,True,inactive CLIP domain-containing serine protease A3,CLIP-domain serine protease,345
+OG0003853|Apis_mellifera|gene-LOC409949,OG0003853,Apis_mellifera,gene-LOC409949,False,,,497
+OG0003853|Bombus_impatiens|gene-LOC100742292,OG0003853,Bombus_impatiens,gene-LOC100742292,True,agrin isoform X1,Unresolved annotation,497
+OG0003853|Bombus_terrestris|gene-LOC100651059,OG0003853,Bombus_terrestris,gene-LOC100651059,True,agrin isoform X1,Unresolved annotation,497
+OG0003853|Megachile_rotundata|gene-LOC100876526,OG0003853,Megachile_rotundata,gene-LOC100876526,True,serine protease inhibitor dipetalogastin isoform X1,Serpin / protease inhibitor,509

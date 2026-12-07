@@ -1,0 +1,3 @@
+table,filename,analytical_worksheets,documentation_worksheets,total_worksheets,data_rows,size_bytes,sha256,validation
+Table S7,Table_S7_Independent_Immune_Gene_Benchmark.xlsx,14,2,16,265,127982,b38d893b4562ac941bb23ec7ff5662066ee821e60815aec6ccdb7be962be3b26,PASSED
+Table S8,Table_S8_Genomic_Organization_Sensitivity.xlsx,23,2,25,20758,1515091,c9f67beb0c1bc4dad4bcad018cc57919dffc835c7cf8b643667edb1d9ae50f9c,PASSED

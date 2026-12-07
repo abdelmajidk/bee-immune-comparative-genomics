@@ -1,0 +1,6 @@
+metric,count,denominator,percent
+Candidate OGs present in four species,32,83,38.55
+Full OGs present in four species,67,83,80.72
+OGs with candidate-selection gaps,41,83,49.4
+OGs with unequal candidate counts,58,83,69.88
+OGs with unequal full gene counts,28,83,33.73

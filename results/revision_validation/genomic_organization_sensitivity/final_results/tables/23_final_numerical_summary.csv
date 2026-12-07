@@ -1,0 +1,24 @@
+metric,value
+Common protein-coding background,10500.0
+Assembled molecules,16.0
+Candidate inventories,5.0
+Sequence enrichment tests,80.0
+Nominally significant sequence tests,11.0
+Within-inventory BH sequence tests,1.0
+Pooled BH significant sequence tests,0.0
+Molecules without candidates in all inventories,1.0
+Spatial permutation records,10000.0
+Unique observed close candidate pairs,9.0
+Close pairs retained in all inventories,2.0
+Inventories with observed pairs above null mean,5.0
+Nominally significant clustering inventories,1.0
+BH significant clustering inventories,0.0
+Genomic feature tests,10.0
+Inventories with higher median gene span,5.0
+Pooled BH significant gene span inventories,2.0
+Nominally significant GC inventories,0.0
+Minimum gene span Cliffs delta,0.06818644595630508
+Maximum gene span Cliffs delta,0.18804736709498604
+Minimum GC Cliffs delta,0.027140127922575807
+Maximum GC Cliffs delta,0.08496919678963555
+Original baseline validation discrepancies,0.0

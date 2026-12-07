@@ -1,0 +1,5 @@
+species,expected_records,passed_records,failed_records,collision_records
+Megachile_rotundata,10674,10674,0,0
+Apis_mellifera,9935,9935,0,2
+Bombus_terrestris,10310,10310,0,0
+Bombus_impatiens,10632,10632,0,0

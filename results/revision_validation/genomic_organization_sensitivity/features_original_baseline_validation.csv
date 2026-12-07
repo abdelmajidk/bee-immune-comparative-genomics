@@ -1,0 +1,15 @@
+feature,metric,archived_value,reproduced_value,absolute_difference,validation_passed
+gc_fraction,n_immune,105.0,105.0,0.0,True
+gc_fraction,n_background,10395.0,10395.0,0.0,True
+gc_fraction,immune_median,0.3419323436359211,0.3419323436359211,0.0,True
+gc_fraction,background_median,0.3365644576327068,0.3365644576327068,0.0,True
+gc_fraction,U,580348.5,580348.5,0.0,True
+gc_fraction,p,0.2627596460670786,0.2627596460670786,0.0,True
+gc_fraction,cliffs_delta,0.0634206005634576,0.06342060056345766,6.938893903907228e-17,True
+length_bp,n_immune,105.0,105.0,0.0,True
+length_bp,n_background,10395.0,10395.0,0.0,True
+length_bp,immune_median,6719.0,6719.0,0.0,True
+length_bp,background_median,4457.0,4457.0,0.0,True
+length_bp,U,648362.0,648362.0,0.0,True
+length_bp,p,0.0008982225645395,0.0008982225645395499,4.9981720151581754e-17,True
+length_bp,cliffs_delta,0.188047367094986,0.18804736709498604,2.7755575615628914e-17,True

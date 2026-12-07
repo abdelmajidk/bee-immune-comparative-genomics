@@ -1,0 +1,12 @@
+ATG_offset_in_upstream_window,nt_before_serpin_CDS14,frame_compatible,stop_in_first_120_aa
+78,522,True,True
+127,473,False,
+216,384,True,True
+386,214,False,
+401,199,False,
+404,196,False,
+438,162,True,True
+456,144,True,True
+500,100,False,
+555,45,True,True
+585,15,True,True

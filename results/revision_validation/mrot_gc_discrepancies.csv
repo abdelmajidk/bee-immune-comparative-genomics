@@ -1,0 +1,1 @@
+gene_id,seqid,start,end,length_bp,seq_length,immune,original_gc_fraction,A_count,T_count,G_count,C_count,ambiguous_count,recomputed_length_bp,recomputed_gc_fraction,gc_difference,absolute_gc_difference,gc_agreement

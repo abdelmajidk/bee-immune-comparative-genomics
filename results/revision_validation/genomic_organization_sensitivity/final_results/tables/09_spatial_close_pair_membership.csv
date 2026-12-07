@@ -1,0 +1,10 @@
+seqid,left_gene_id,right_gene_id,Original_105,Word_boundary_78,Comparative_64,Shared_51,Union_118,inventories_with_pair,present_in_all_five
+NC_134983.1,gene-LOC100879969,gene-spz,False,False,False,False,True,1,False
+NC_134983.1,gene-pll,gene-LOC100879666,False,False,False,False,True,1,False
+NC_134986.1,gene-mol,gene-Duox,True,True,False,False,True,3,False
+NC_134988.1,gene-LOC143264689,gene-LOC100882333,True,True,False,False,True,3,False
+NC_134988.1,gene-flz,gene-Np,True,True,True,True,True,5,True
+NC_134989.1,gene-LOC100881376,gene-LOC100883130,True,True,True,True,True,5,True
+NC_134992.1,gene-LOC100881577,gene-LOC100881792,True,False,False,False,True,2,False
+NC_134997.1,gene-LOC100882038,gene-LOC100882514,True,True,False,False,True,3,False
+NC_134998.1,gene-LOC100884122,gene-LOC100874716,True,False,False,False,True,2,False

@@ -1,0 +1,5 @@
+species,gene_id,protein_accession,sequence_md5,sequence_length,analysis,signature_accession,signature_description,start,end,score,status,date,interpro_accession,interpro_description,go_annotations,pathway_annotations,evalue
+Apis_mellifera,gene-LOC409204,Apis_mellifera_gene-LOC409204,10a713e15c9543ba089800d38a97841b,339,Pfam,PF00089,Trypsin,102,334,5.0E-45,T,05-11-2026,IPR001254,"Serine proteases, trypsin domain",-,-,5e-45
+Bombus_impatiens,gene-LOC100747758,Bombus_impatiens_gene-LOC100747758,dfe366e1542e6bbbfaeb583250db6683,389,Pfam,PF00089,Trypsin,149,381,3.0E-44,T,05-11-2026,IPR001254,"Serine proteases, trypsin domain",-,-,3e-44
+Bombus_terrestris,gene-LOC100642942,Bombus_terrestris_gene-LOC100642942,adc78fad81b39096f12e83ba234bd18d,389,Pfam,PF00089,Trypsin,149,381,3.3E-44,T,05-11-2026,IPR001254,"Serine proteases, trypsin domain",-,-,3.3e-44
+Megachile_rotundata,gene-LOC100881654,Megachile_rotundata_gene-LOC100881654,666225edf1fa5b24a30eafdfaa0efa35,345,Pfam,PF00089,Trypsin,105,337,2.7E-45,T,05-11-2026,IPR001254,"Serine proteases, trypsin domain",-,-,2.7000000000000002e-45

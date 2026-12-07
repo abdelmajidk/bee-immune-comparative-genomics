@@ -1,0 +1,5 @@
+species,gene_id,job_id,status
+Apis_mellifera,gene-LOC409204,iprscan5-R20261105-194743-0000-69007950-p1m,FINISHED
+Bombus_impatiens,gene-LOC100747758,iprscan5-R20261105-194746-0212-44928660-p1m,FINISHED
+Bombus_terrestris,gene-LOC100642942,iprscan5-R20261105-194749-0438-33118969-p1m,FINISHED
+Megachile_rotundata,gene-LOC100881654,iprscan5-R20261105-194752-0662-55679802-p1m,FINISHED

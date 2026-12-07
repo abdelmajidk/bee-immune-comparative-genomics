@@ -1,0 +1,14 @@
+species,gene_id,orthofinder_gene_id,orthogroup,assignment_status,gene_symbol,representative_product,refined_family,evidence_tier,in_immune_inventory
+Apis_mellifera,gene-LOC552062,gene-LOC552062,OG0000335,assigned,LOC552062,protein argonaute-2 isoform X1,Argonaute-2,Tier 2 - plausible immune-related annotation,True
+Bombus_impatiens,gene-LOC100748831,gene-LOC100748831,OG0000335,assigned,LOC100748831,protein argonaute-2,Argonaute-2,Tier 2 - plausible immune-related annotation,True
+Bombus_terrestris,gene-LOC100650374,gene-LOC100650374,OG0000335,assigned,LOC100650374,protein argonaute-2 isoform X1,Argonaute-2,Tier 2 - plausible immune-related annotation,True
+Megachile_rotundata,gene-AGO1,gene-AGO1,OG0000335,assigned,AGO1,protein argonaute-1 isoform X1,Argonaute-1,Tier 2 - plausible immune-related annotation,True
+Megachile_rotundata,gene-LOC100874748,gene-LOC100874748,OG0000335,assigned,LOC100874748,protein argonaute-2,Argonaute-2,Tier 2 - plausible immune-related annotation,True
+Apis_mellifera,gene-LOC409204,gene-LOC409204,OG0003403,assigned,LOC409204,phenoloxidase-activating factor 2 isoform X1,Phenoloxidase,Tier 1 - specific immune-associated annotation,True
+Bombus_impatiens,gene-LOC100747758,gene-LOC100747758,OG0003403,assigned,LOC100747758,phenoloxidase-activating factor 2-like isoform X1,Phenoloxidase,Tier 1 - specific immune-associated annotation,True
+Bombus_terrestris,gene-LOC100642942,gene-LOC100642942,OG0003403,assigned,LOC100642942,phenoloxidase-activating factor 2 isoform X1,Phenoloxidase,Tier 1 - specific immune-associated annotation,True
+Megachile_rotundata,gene-LOC100881654,gene-LOC100881654,OG0003403,assigned,LOC100881654,inactive CLIP domain-containing serine protease A3,CLIP-domain serine protease,Tier 2 - plausible immune-related annotation,True
+Apis_mellifera,gene-LOC409949,gene-LOC409949,OG0003853,assigned,,,,,False
+Bombus_impatiens,gene-LOC100742292,gene-LOC100742292,OG0003853,assigned,LOC100742292,agrin isoform X1,Unresolved annotation,Tier 3 - broad or unresolved annotation,True
+Bombus_terrestris,gene-LOC100651059,gene-LOC100651059,OG0003853,assigned,LOC100651059,agrin isoform X1,Unresolved annotation,Tier 3 - broad or unresolved annotation,True
+Megachile_rotundata,gene-LOC100876526,gene-LOC100876526,OG0003853,assigned,LOC100876526,serine protease inhibitor dipetalogastin isoform X1,Serpin / protease inhibitor,Tier 2 - plausible immune-related annotation,True

@@ -1,0 +1,12 @@
+Metric,Value
+Comparative candidates,64.0
+Genomic organization candidates,105.0
+Shared genes,51.0
+Comparative inventory only,13.0
+Genomic organization inventory only,54.0
+Combined unique genes,118.0
+Comparative candidates within genomic dataset,64.0
+Comparative candidates outside genomic dataset,0.0
+Percentage of comparative candidates shared,79.69
+Percentage of genomic candidates shared,48.57
+Jaccard similarity,0.4322

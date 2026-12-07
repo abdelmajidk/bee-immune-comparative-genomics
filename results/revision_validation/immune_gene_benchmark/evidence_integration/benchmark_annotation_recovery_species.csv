@@ -1,0 +1,5 @@
+species,reciprocal_supported_comparisons,original_inventory_recovered,consolidated_inventory_recovered,not_recovered_by_original_screen,original_recovery_pct,consolidated_recovery_pct
+Apis_mellifera,17,9,9,8,52.94117647058823,52.94117647058823
+Bombus_impatiens,17,8,8,9,47.05882352941177,47.05882352941177
+Bombus_terrestris,17,9,9,8,52.94117647058823,52.94117647058823
+Megachile_rotundata,16,11,11,5,68.75,68.75

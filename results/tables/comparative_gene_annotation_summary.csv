@@ -1,0 +1,5 @@
+species,protein_coding_genes,unique_gene_ids,duplicate_gene_ids,NC_genes,NT_genes,NW_genes,other_genes
+Megachile_rotundata,10674,10674,0,10500,0,174,0
+Apis_mellifera,9935,9935,0,9883,0,52,0
+Bombus_terrestris,10310,10310,0,10209,0,101,0
+Bombus_impatiens,10632,10632,0,0,10632,0,0

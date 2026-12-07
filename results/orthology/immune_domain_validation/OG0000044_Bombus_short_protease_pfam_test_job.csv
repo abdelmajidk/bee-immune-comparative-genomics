@@ -1,0 +1,2 @@
+orthogroup,species,gene_id,sequence_id,protein_length_aa,representative_product,service,application,job_id,submission_time_utc,submission_http_status
+OG0000044,Bombus_terrestris,gene-LOC100642484,OG0000044|Bombus_terrestris|gene-LOC100642484,298,venom protease isoform X1,EBI InterProScan 5,PfamA,iprscan5-R20261105-201238-0495-38901983-p1m,2026-11-05T20:12:40.551039+00:00,200

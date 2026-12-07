@@ -1,0 +1,19 @@
+pathway,reference_gene,ncbi_gene_id,linked_protein_ids,retrieved_proteins,valid_proteins,curated_NP_proteins,predicted_XP_proteins,status
+Toll,MyD88,35956,3,3,3,3,0,Valid reference available
+Toll,tube,40554,1,1,1,1,0,Valid reference available
+Toll,pelle,43283,2,2,2,2,0,Valid reference available
+Toll,cactus,34969,5,5,5,5,0,Valid reference available
+Toll,dorsal,35047,6,6,6,6,0,Valid reference available
+Imd,imd,44339,2,2,2,2,0,Valid reference available
+Imd,Fadd,42594,1,1,1,1,0,Valid reference available
+Imd,Dredd,31011,4,4,4,4,0,Valid reference available
+Imd,Relish,41087,4,4,4,4,0,Valid reference available
+Imd,Tak1,39659,2,2,2,2,0,Valid reference available
+JAK-STAT,domeless,32976,1,1,1,1,0,Valid reference available
+JAK-STAT,hopscotch,32080,1,1,1,1,0,Valid reference available
+JAK-STAT,Stat92E,42428,11,11,11,11,0,Valid reference available
+RNA interference,Dcr-1,42693,1,1,1,1,0,Valid reference available
+RNA interference,Dcr-2,36993,2,2,2,2,0,Valid reference available
+RNA interference,Ago1,36544,4,4,4,4,0,Valid reference available
+RNA interference,Ago2,39683,3,3,3,3,0,Valid reference available
+RNA interference,r2d2,34066,3,3,3,3,0,Valid reference available

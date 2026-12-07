@@ -1,0 +1,7 @@
+archive_path,uncompressed_bytes,compressed_bytes
+README.md,1593,764
+ncbi_dataset/data/assembly_data_report.jsonl,3507,1609
+ncbi_dataset/data/GCF_000001215.4/genomic.gff,164988613,8688208
+ncbi_dataset/data/GCF_000001215.4/protein.faa,22970738,9785225
+ncbi_dataset/data/dataset_catalog.json,522,256
+md5sum.txt,312,188

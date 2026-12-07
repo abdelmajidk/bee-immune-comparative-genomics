@@ -1,0 +1,21 @@
+change,status
+Redirect revised figure exports,APPLIED
+Redirect revised validation manifests,APPLIED
+Redirect revised caption,APPLIED
+Reduce oversized figure canvas,APPLIED
+Reduce left margin and widen heatmap,APPLIED
+Widen summary panel and preserve row alignment,APPLIED
+Wrap long family labels more efficiently,APPLIED
+Increase protein-family label font size,APPLIED
+Increase italic species-label font size,APPLIED
+Increase numerical labels in both panels,APPLIED
+Increase family-summary column-label font size,APPLIED
+Revise Panel A position and terminology,APPLIED
+Align Panel B heading with summary panel,APPLIED
+Reposition colorbar beneath heatmap,APPLIED
+Increase colorbar tick-label font size,APPLIED
+Revise colorbar terminology and font size,APPLIED
+Revise and center scientific interpretive note,APPLIED
+Export tightly cropped vector PDF,APPLIED
+Export tightly cropped 300-dpi PNG,APPLIED
+Update manuscript caption and Table S3 reference,APPLIED

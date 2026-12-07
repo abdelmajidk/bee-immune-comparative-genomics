@@ -1,0 +1,2 @@
+fasta_file,sha256,sequence_count,assembly_length_bp,assembly_N50_bp,assembly_L50
+data/genome/genome.fna,a57be2bf177215c8c6aab1256fa6704c41b9308afe4cd82f233dcef8767ebead,1818,613361532,5961314,17

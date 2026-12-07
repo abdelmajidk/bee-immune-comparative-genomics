@@ -1,0 +1,5 @@
+orthogroup,species,gene_id,sequence_id,protein_length_aa,service,application,job_id,submission_time_utc,submission_http_status,submission_status,error_message
+OG0000044,Apis_mellifera,gene-LOC550671,OG0000044|Apis_mellifera|gene-LOC550671,353,EBI InterProScan 5,PfamA,iprscan5-R20261105-201455-0945-55930282-p1m,2026-11-05T20:14:55.435340+00:00,200,SUBMITTED,
+OG0000044,Bombus_impatiens,gene-LOC100741694,OG0000044|Bombus_impatiens|gene-LOC100741694,366,EBI InterProScan 5,PfamA,iprscan5-R20261105-201458-0341-99282532-p1m,2026-11-05T20:14:58.177880+00:00,200,SUBMITTED,
+OG0000044,Bombus_impatiens,gene-LOC100743633,OG0000044|Bombus_impatiens|gene-LOC100743633,359,EBI InterProScan 5,PfamA,iprscan5-R20261105-201500-0658-49804291-p2m,2026-11-05T20:15:00.405939+00:00,200,SUBMITTED,
+OG0000044,Bombus_terrestris,gene-VSP,OG0000044|Bombus_terrestris|gene-VSP,358,EBI InterProScan 5,PfamA,iprscan5-R20261105-201502-0940-44024418-p2m,2026-11-05T20:15:02.713071+00:00,200,SUBMITTED,

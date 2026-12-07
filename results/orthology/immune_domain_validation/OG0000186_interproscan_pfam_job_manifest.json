@@ -1,0 +1,51 @@
+[
+  {
+    "orthogroup": "OG0000186",
+    "protein_id": "OG0000186|Apis_mellifera|gene-LOC409579",
+    "protein_length_aa": 1327,
+    "job_id": "iprscan5-R20261105-204526-0138-9522721-p1m",
+    "submission_time_utc": "2026-11-05T20:45:28.200676+00:00"
+  },
+  {
+    "orthogroup": "OG0000186",
+    "protein_id": "OG0000186|Apis_mellifera|gene-LOC726320",
+    "protein_length_aa": 442,
+    "job_id": "iprscan5-R20261105-204530-0371-82948424-p1m",
+    "submission_time_utc": "2026-11-05T20:45:32.433245+00:00"
+  },
+  {
+    "orthogroup": "OG0000186",
+    "protein_id": "OG0000186|Bombus_impatiens|gene-LOC100741510",
+    "protein_length_aa": 849,
+    "job_id": "iprscan5-R20261105-204534-0857-3724593-p1m",
+    "submission_time_utc": "2026-11-05T20:45:36.931573+00:00"
+  },
+  {
+    "orthogroup": "OG0000186",
+    "protein_id": "OG0000186|Bombus_impatiens|gene-LOC100743989",
+    "protein_length_aa": 1330,
+    "job_id": "iprscan5-R20261105-204539-0111-77206226-p1m",
+    "submission_time_utc": "2026-11-05T20:45:41.239495+00:00"
+  },
+  {
+    "orthogroup": "OG0000186",
+    "protein_id": "OG0000186|Bombus_terrestris|gene-LOC100643999",
+    "protein_length_aa": 1333,
+    "job_id": "iprscan5-R20261105-204543-0401-89069019-p1m",
+    "submission_time_utc": "2026-11-05T20:45:45.465189+00:00"
+  },
+  {
+    "orthogroup": "OG0000186",
+    "protein_id": "OG0000186|Bombus_terrestris|gene-LOC100644115",
+    "protein_length_aa": 848,
+    "job_id": "iprscan5-R20261105-204547-0620-26548892-p1m",
+    "submission_time_utc": "2026-11-05T20:45:49.681204+00:00"
+  },
+  {
+    "orthogroup": "OG0000186",
+    "protein_id": "OG0000186|Megachile_rotundata|gene-Fancm",
+    "protein_length_aa": 2134,
+    "job_id": "iprscan5-R20261105-204551-0847-45679005-p2m",
+    "submission_time_utc": "2026-11-05T20:45:53.905734+00:00"
+  }
+]

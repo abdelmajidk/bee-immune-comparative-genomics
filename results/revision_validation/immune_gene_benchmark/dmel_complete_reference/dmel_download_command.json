@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/datasets",
+    "download",
+    "genome",
+    "accession",
+    "GCF_000001215.4",
+    "--include",
+    "protein,gff3",
+    "--filename",
+    "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/dmel_complete_reference/GCF_000001215.4_protein_annotation.zip"
+  ],
+  "datasets_version": "datasets version: 18.34.0",
+  "returncode": 0,
+  "elapsed_seconds": 1.9227742090588436
+}

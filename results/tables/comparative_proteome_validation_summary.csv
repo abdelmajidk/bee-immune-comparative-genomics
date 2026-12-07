@@ -1,0 +1,5 @@
+species,protein_coding_genes,fasta_protein_ids,annotation_protein_ids,match_pct,missing_annotation_ids,extra_fasta_ids,duplicate_fasta_ids,protein_ids_shared_between_genes,genes_without_matching_proteins
+Megachile_rotundata,10674,27830,27830,100.0,0,0,0,0,0
+Apis_mellifera,9935,23471,23471,100.0,0,0,0,0,0
+Bombus_terrestris,10310,25755,25755,100.0,0,0,0,0,0
+Bombus_impatiens,10632,24471,24471,100.0,0,0,0,0,0

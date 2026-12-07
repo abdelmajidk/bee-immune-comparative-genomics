@@ -1,0 +1,2 @@
+gene_id,full_protein_length_aa,junction_after_cds_nt,junction_frame_remainder,nearest_complete_codon_boundary_aa,FANCM_reference_min_aa,FANCM_reference_max_aa,tandem_serpin_reference_min_aa,tandem_serpin_reference_max_aa,provisional_interpretation
+gene-Fancm,2134,3949,1,1316,1327,1333,848,849,Composite annotation candidate; independent coding models require additional start/stop or exon evidence

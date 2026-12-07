@@ -1,0 +1,77 @@
+species,gene_id,category,matched_patterns
+Megachile_rotundata,gene-LOC100884061,Other immune-related annotations,\bthioester-containing\b
+Megachile_rotundata,gene-pll,Toll signaling,\bpelle\b
+Megachile_rotundata,gene-Rel,Imd signaling,\brelish\b
+Megachile_rotundata,gene-Def2,Antimicrobial peptides,\bdefensin\b
+Megachile_rotundata,gene-spz5,Toll signaling,\btoll(?:-like)?\b
+Megachile_rotundata,gene-Apid1,Antimicrobial peptides,\bapidaecin\b
+Megachile_rotundata,gene-LOC100877888,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100874748,Antiviral and RNA interference,\bargonaute\b
+Megachile_rotundata,gene-LOC100879978,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-AGO1,Antiviral and RNA interference,\bargonaute\b
+Megachile_rotundata,gene-Fadd,Imd signaling,\bfadd\b
+Megachile_rotundata,gene-LOC100880543,Toll signaling,\btoll(?:-like)?\b
+Megachile_rotundata,gene-Toll-6,Toll signaling,\btoll(?:-like)?\b
+Megachile_rotundata,gene-Tollo,Toll signaling,\btoll(?:-like)?\b
+Megachile_rotundata,gene-AGO2,Antiviral and RNA interference,\bargonaute\b
+Megachile_rotundata,gene-LOC100880659,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-Toll-7,Toll signaling,\btoll(?:-like)?\b
+Megachile_rotundata,gene-rho-6,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-Myd88,Toll signaling,\bmyd88\b
+Megachile_rotundata,gene-LOC100881587,Other immune-related annotations,\blysozyme\b
+Megachile_rotundata,gene-rho-7,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-scaf,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100884120,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100878443,Antimicrobial peptides,\bhymenoptaecin\b
+Megachile_rotundata,gene-Dredd,Imd signaling,\bdredd\b
+Megachile_rotundata,gene-Def1,Antimicrobial peptides,\bdefensin\b
+Megachile_rotundata,gene-LOC100880426,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100882333,Pattern recognition,\bpeptidoglycan recognition\b
+Megachile_rotundata,gene-AGO3,Antiviral and RNA interference,\bargonaute\b
+Megachile_rotundata,gene-flz,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-Np,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100881681,Other immune-related annotations,\blysozyme\b
+Megachile_rotundata,gene-Tl,Toll signaling,\btoll(?:-like)?\b
+Megachile_rotundata,gene-LOC100881376,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100883130,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-cact,Toll signaling,\bcactus\b
+Megachile_rotundata,gene-LOC100876526,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-PGRP-S3,Pattern recognition,\bpeptidoglycan recognition\b; \bPGRP\b
+Megachile_rotundata,gene-PPO,Melanization and proteolysis,\bphenoloxidase\b
+Megachile_rotundata,gene-dome,JAK-STAT signaling,\bdomeless\b
+Megachile_rotundata,gene-imd,Imd signaling,\bimmune deficiency\b; \bimd\b
+Megachile_rotundata,gene-imd,Other immune-related annotations,\bimmune\b
+Megachile_rotundata,gene-LOC100874876,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-ECSIT,Toll signaling,\btoll(?:-like)?\b
+Megachile_rotundata,gene-mas,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC143265670,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC105661942,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100881654,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-HtrA2,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100877777,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100876852,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-B-gluc1,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b"
+Megachile_rotundata,gene-LOC105663911,Toll signaling,\btoll(?:-like)?\b
+Megachile_rotundata,gene-LOC100882076,Melanization and proteolysis,\bphenoloxidase\b
+Megachile_rotundata,gene-ndl,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-tub,Toll signaling,\btube\b
+Megachile_rotundata,gene-LOC100874716,Melanization and proteolysis,\bserpin\b
+Megachile_rotundata,gene-hop,JAK-STAT signaling,\bhopscotch\b
+Megachile_rotundata,gene-LOC100880524,Melanization and proteolysis,\bserine protease\b
+Megachile_rotundata,gene-LOC100876719,Toll signaling,\btoll(?:-like)?\b
+Apis_mellifera,gene-cact1,Toll signaling,\bcactus\b
+Apis_mellifera,gene-Dcr-1,Antiviral and RNA interference,\bdicer\b
+Apis_mellifera,gene-Imd,Imd signaling,\bimmune deficiency\b; \bimd\b
+Apis_mellifera,gene-Imd,Other immune-related annotations,\bimmune\b
+Apis_mellifera,gene-LOC406142,Antimicrobial peptides,\bhymenoptaecin\b
+Apis_mellifera,gene-Def1,Antimicrobial peptides,\bdefensin\b
+Apis_mellifera,gene-PGRP-S3,Pattern recognition,\bpeptidoglycan recognition\b; \bPGRP\b
+Apis_mellifera,gene-B-gluc1,Pattern recognition,"\bbeta[- ]1,3[- ]glucan recognition\b"
+Apis_mellifera,gene-LOC406144,Antimicrobial peptides,\babaecin\b
+Apis_mellifera,gene-SP34,Melanization and proteolysis,\bserine protease\b
+Apis_mellifera,gene-Pgrp-s2,Pattern recognition,\bpeptidoglycan recognition\b; \bPGRP\b
+Apis_mellifera,gene-PPO,Melanization and proteolysis,\bphenoloxidase\b
+Apis_mellifera,gene-Apid1,Antimicrobial peptides,\bapidaecin\b
+Apis_mellifera,gene-Def2,Antimicrobial peptides,\bdefensin\b
+Bombus_terrestris,gene-VSP,Melanization and proteolysis,\bserine protease\b
+Bombus_terrestris,gene-Def,Antimicrobial peptides,\bdefensin\b

@@ -1,0 +1,41 @@
+species,feature,seqid,ID,Parent,Name,product,description,protein_id
+Megachile_rotundata,mRNA,NC_134983.1,rna-XM_076538099.1,gene-Tsp,XM_076538099.1,"Thrombospondin, transcript variant X6",,
+Megachile_rotundata,mRNA,NC_134983.1,rna-XM_076538082.1,gene-Tsp,XM_076538082.1,"Thrombospondin, transcript variant X3",,
+Megachile_rotundata,mRNA,NC_134983.1,rna-XM_076538102.1,gene-Tsp,XM_076538102.1,"Thrombospondin, transcript variant X7",,
+Megachile_rotundata,mRNA,NC_134983.1,rna-XM_076538112.1,gene-Tsp,XM_076538112.1,"Thrombospondin, transcript variant X10",,
+Megachile_rotundata,mRNA,NC_134983.1,rna-XM_076538071.1,gene-Tsp,XM_076538071.1,"Thrombospondin, transcript variant X2",,
+Megachile_rotundata,CDS,NC_134983.1,cds-XP_076394214.1,rna-XM_076538099.1,XP_076394214.1,thrombospondin isoform X5,,XP_076394214.1
+Megachile_rotundata,CDS,NC_134983.1,cds-XP_076394214.1,rna-XM_076538099.1,XP_076394214.1,thrombospondin isoform X5,,XP_076394214.1
+Megachile_rotundata,CDS,NC_134983.1,cds-XP_076394214.1,rna-XM_076538099.1,XP_076394214.1,thrombospondin isoform X5,,XP_076394214.1
+Megachile_rotundata,CDS,NC_134983.1,cds-XP_076394214.1,rna-XM_076538099.1,XP_076394214.1,thrombospondin isoform X5,,XP_076394214.1
+Megachile_rotundata,CDS,NC_134983.1,cds-XP_076394214.1,rna-XM_076538099.1,XP_076394214.1,thrombospondin isoform X5,,XP_076394214.1
+Apis_mellifera,mRNA,NC_037638.1,rna-XM_623972.6,gene-LOC551580,XM_623972.6,"ubiquitin-related modifier 1, transcript variant X1",,
+Apis_mellifera,mRNA,NC_037638.1,rna-XM_006557405.3,gene-LOC551555,XM_006557405.3,"MATH and LRR domain-containing protein PFE0570w, transcript variant X3",,
+Apis_mellifera,mRNA,NC_037638.1,rna-XM_006557404.3,gene-LOC551555,XM_006557404.3,"MATH and LRR domain-containing protein PFE0570w, transcript variant X2",,
+Apis_mellifera,mRNA,NC_037638.1,rna-XM_623949.6,gene-LOC551555,XM_623949.6,"MATH and LRR domain-containing protein PFE0570w, transcript variant X1",,
+Apis_mellifera,mRNA,NC_037638.1,rna-XM_006557406.3,gene-LOC551555,XM_006557406.3,"MATH and LRR domain-containing protein PFE0570w, transcript variant X4",,
+Apis_mellifera,CDS,NC_037638.1,cds-XP_623975.1,rna-XM_623972.6,XP_623975.1,ubiquitin-related modifier 1,,XP_623975.1
+Apis_mellifera,CDS,NC_037638.1,cds-XP_623975.1,rna-XM_623972.6,XP_623975.1,ubiquitin-related modifier 1,,XP_623975.1
+Apis_mellifera,CDS,NC_037638.1,cds-XP_623975.1,rna-XM_623972.6,XP_623975.1,ubiquitin-related modifier 1,,XP_623975.1
+Apis_mellifera,CDS,NC_037638.1,cds-XP_623975.1,rna-XM_623972.6,XP_623975.1,ubiquitin-related modifier 1,,XP_623975.1
+Apis_mellifera,CDS,NC_037638.1,cds-XP_623975.1,rna-XM_623972.6,XP_623975.1,ubiquitin-related modifier 1,,XP_623975.1
+Bombus_terrestris,mRNA,NC_063269.1,rna-XM_048404212.1,gene-LOC100648268,XM_048404212.1,"uncharacterized LOC100648268, transcript variant X1",,
+Bombus_terrestris,mRNA,NC_063269.1,rna-XM_048404221.1,gene-LOC100648268,XM_048404221.1,"uncharacterized LOC100648268, transcript variant X2",,
+Bombus_terrestris,mRNA,NC_063269.1,rna-XM_048404167.1,gene-LOC100650023,XM_048404167.1,"uncharacterized LOC100650023, transcript variant X1",,
+Bombus_terrestris,mRNA,NC_063269.1,rna-XM_048404187.1,gene-LOC100650023,XM_048404187.1,"uncharacterized LOC100650023, transcript variant X5",,
+Bombus_terrestris,mRNA,NC_063269.1,rna-XM_048404177.1,gene-LOC100650023,XM_048404177.1,"uncharacterized LOC100650023, transcript variant X3",,
+Bombus_terrestris,CDS,NC_063269.1,cds-XP_048260169.1,rna-XM_048404212.1,XP_048260169.1,uncharacterized protein LOC100648268 isoform X1,,XP_048260169.1
+Bombus_terrestris,CDS,NC_063269.1,cds-XP_048260169.1,rna-XM_048404212.1,XP_048260169.1,uncharacterized protein LOC100648268 isoform X1,,XP_048260169.1
+Bombus_terrestris,CDS,NC_063269.1,cds-XP_048260169.1,rna-XM_048404212.1,XP_048260169.1,uncharacterized protein LOC100648268 isoform X1,,XP_048260169.1
+Bombus_terrestris,CDS,NC_063269.1,cds-XP_048260169.1,rna-XM_048404212.1,XP_048260169.1,uncharacterized protein LOC100648268 isoform X1,,XP_048260169.1
+Bombus_terrestris,CDS,NC_063269.1,cds-XP_048260169.1,rna-XM_048404212.1,XP_048260169.1,uncharacterized protein LOC100648268 isoform X1,,XP_048260169.1
+Bombus_impatiens,mRNA,NT_176423.1,rna-XM_003484341.4,gene-LOC100740276,XM_003484341.4,protein claret segregational,,
+Bombus_impatiens,mRNA,NT_176423.1,rna-XM_003484340.4,gene-LOC100740157,XM_003484340.4,PHD finger-like domain-containing protein 5A,,
+Bombus_impatiens,mRNA,NT_176427.1,rna-XM_012383175.3,gene-LOC100742884,XM_012383175.3,"PRKCA-binding protein, transcript variant X3",,
+Bombus_impatiens,mRNA,NT_176427.1,rna-XM_012383244.3,gene-LOC100742884,XM_012383244.3,"PRKCA-binding protein, transcript variant X4",,
+Bombus_impatiens,mRNA,NT_176427.1,rna-XM_003484362.4,gene-LOC100742884,XM_003484362.4,"PRKCA-binding protein, transcript variant X1",,
+Bombus_impatiens,CDS,NT_176423.1,cds-XP_003484389.1,rna-XM_003484341.4,XP_003484389.1,protein claret segregational,,XP_003484389.1
+Bombus_impatiens,CDS,NT_176423.1,cds-XP_003484389.1,rna-XM_003484341.4,XP_003484389.1,protein claret segregational,,XP_003484389.1
+Bombus_impatiens,CDS,NT_176423.1,cds-XP_003484389.1,rna-XM_003484341.4,XP_003484389.1,protein claret segregational,,XP_003484389.1
+Bombus_impatiens,CDS,NT_176423.1,cds-XP_003484388.1,rna-XM_003484340.4,XP_003484388.1,PHD finger-like domain-containing protein 5A,,XP_003484388.1
+Bombus_impatiens,CDS,NT_176423.1,cds-XP_003484388.1,rna-XM_003484340.4,XP_003484388.1,PHD finger-like domain-containing protein 5A,,XP_003484388.1

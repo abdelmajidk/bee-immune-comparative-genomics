@@ -1,0 +1,61 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+tmp/
+temp/
+cache/
+
+# Large downloaded reference resources
+reference_genomes/
+reference_proteomes/
+downloads/
+raw_downloads/
+
+# Compressed genome and alignment files
+*.fna.gz
+*.faa.gz
+*.fastq.gz
+*.fq.gz
+*.bam
+*.cram
+
+# Local analysis outputs not intended for release
+scratch/
+work/

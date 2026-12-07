@@ -1,0 +1,13 @@
+source_relative_path,validation_type,validation,details
+results/revision_validation/immune_gene_benchmark/dmel_complete_reference/GCF_000001215.4_protein_annotation.zip,HISTORICAL_SHA256,PASSED,Historical size and SHA-256 match.
+results/revision_validation/immune_gene_benchmark/dmel_complete_reference/protein.faa,HISTORICAL_SHA256,PASSED,Historical size and SHA-256 match.
+results/revision_validation/immune_gene_benchmark/dmel_complete_reference/genomic.gff,HISTORICAL_SHA256,PASSED,Historical size and SHA-256 match.
+results/revision_validation/immune_gene_benchmark/dmel_complete_reference/assembly_data_report.jsonl,HISTORICAL_SHA256,PASSED,Historical size and SHA-256 match.
+results/revision_validation/immune_gene_benchmark/reference_proteins/Dmel_18_immune_reference_proteins.faa,HISTORICAL_SHA256,PASSED,Historical size and SHA-256 match.
+results/revision_validation/immune_gene_benchmark/reference_proteins/Dmel_56_immune_reference_isoforms.faa,HISTORICAL_SHA256,PASSED,Historical size and SHA-256 match.
+data/genome/genome.fna,HISTORICAL_SHA256,PASSED,Historical genome FASTA SHA-256 matches.
+results/revision_validation/immune_gene_benchmark/reference_proteins/Dmel_56_immune_reference_isoforms.faa,INDIVIDUAL_COMBINED_ISOFORM_EQUIVALENCE,PASSED,56 records; 41581 residues; identical sequence multisets; identical identifier-sequence pairs=False
+results/revision_validation/immune_gene_benchmark/blast_safe_proteomes/Megachile_rotundata_blast_safe.faa,REPRESENTATIVE_BLAST_SAFE_EQUIVALENCE,PASSED,10674 records; identical amino acid sequences and order; identifier mapping not independently validated.
+results/revision_validation/immune_gene_benchmark/blast_safe_proteomes/Apis_mellifera_blast_safe.faa,REPRESENTATIVE_BLAST_SAFE_EQUIVALENCE,PASSED,9935 records; identical amino acid sequences and order; identifier mapping not independently validated.
+results/revision_validation/immune_gene_benchmark/blast_safe_proteomes/Bombus_terrestris_blast_safe.faa,REPRESENTATIVE_BLAST_SAFE_EQUIVALENCE,PASSED,10310 records; identical amino acid sequences and order; identifier mapping not independently validated.
+results/revision_validation/immune_gene_benchmark/blast_safe_proteomes/Bombus_impatiens_blast_safe.faa,REPRESENTATIVE_BLAST_SAFE_EQUIVALENCE,PASSED,10632 records; identical amino acid sequences and order; identifier mapping not independently validated.

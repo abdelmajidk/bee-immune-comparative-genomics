@@ -1,0 +1,4 @@
+reference_sequence,apis_length_aa,reference_length_aa,identity_percent_aligned,apis_coverage_percent,reference_coverage_percent
+OG0003853|Bombus_impatiens|gene-LOC100742292,497,497,96.98,100.0,100.0
+OG0003853|Bombus_terrestris|gene-LOC100651059,497,497,97.18,100.0,100.0
+OG0003853|Megachile_rotundata|gene-LOC100876526,497,509,94.57,100.0,97.64

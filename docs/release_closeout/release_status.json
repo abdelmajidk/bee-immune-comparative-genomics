@@ -1,0 +1,20 @@
+{
+  "release_version": "1.1.0",
+  "prepared_utc": "2026-12-07T17:48:39.781602+00:00",
+  "release_status": "STREAMLINED_PUBLIC_RELEASE_CANDIDATE",
+  "original_staging_files": 861,
+  "original_archive_sha256": "08ccde604e9048cbf2a38e418e79c5888f27877373ca913f3d4dc05d61f3dca5",
+  "historical_bee_mappings_validated": 41551,
+  "historical_reference_isoforms_validated": 56,
+  "principal_blast_input_fastas": 5,
+  "principal_blast_input_protein_records": 72353,
+  "bee_acquisition_metadata_recovered": false,
+  "independent_workflow_execution_tested": false,
+  "blast_database_regeneration_tested": false,
+  "redistribution_rights_confirmed": false,
+  "github_updated": false,
+  "zenodo_published": false,
+  "new_version_doi": null,
+  "standalone_external_sequence_files_included": false,
+  "excluded_source_files": 42
+}

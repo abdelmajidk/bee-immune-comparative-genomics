@@ -1,0 +1,6 @@
+inventory,inventory_size,benchmark_recovered,eligible_supported_comparisons,recovery_pct
+Comparative 64,64,11,16,68.75
+Genomic 105,105,7,16,43.75
+Shared 51,51,5,16,31.25
+Union 118,118,13,16,81.25
+Word-boundary 78,78,6,16,37.5

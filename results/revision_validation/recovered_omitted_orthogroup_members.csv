@@ -1,0 +1,18 @@
+species,gene_id,orthofinder_gene_id,orthogroup,assignment_status,selected_candidate,_merge,gene_symbol,description,mrna_products,cds_products
+Megachile_rotundata,gene-LOC100878117,gene-LOC100878117,OG0000037,assigned,False,left_only,LOC100878117,uncharacterized LOC100878117,,
+Megachile_rotundata,gene-LOC100879391,gene-LOC100879391,OG0000037,assigned,False,left_only,LOC100879391,uncharacterized LOC100879391,,
+Megachile_rotundata,gene-LOC105663407,gene-LOC105663407,OG0000037,assigned,False,left_only,LOC105663407,uncharacterized LOC105663407,,
+Megachile_rotundata,gene-LOC105663427,gene-LOC105663427,OG0000037,assigned,False,left_only,LOC105663427,uncharacterized LOC105663427,,
+Megachile_rotundata,gene-LOC105663894,gene-LOC105663894,OG0000037,assigned,False,left_only,LOC105663894,uncharacterized LOC105663894,,
+Megachile_rotundata,gene-LOC105663905,gene-LOC105663905,OG0000037,assigned,False,left_only,LOC105663905,uncharacterized LOC105663905,,
+Megachile_rotundata,gene-LOC105664089,gene-LOC105664089,OG0000037,assigned,False,left_only,LOC105664089,uncharacterized LOC105664089,,
+Megachile_rotundata,gene-LOC143263919,gene-LOC143263919,OG0000037,assigned,False,left_only,LOC143263919,uncharacterized LOC143263919,,
+Megachile_rotundata,gene-LOC143263941,gene-LOC143263941,OG0000037,assigned,False,left_only,LOC143263941,uncharacterized LOC143263941,,
+Megachile_rotundata,gene-LOC143265849,gene-LOC143265849,OG0000037,assigned,False,left_only,LOC143265849,uncharacterized LOC143265849,,
+Megachile_rotundata,gene-LOC143265902,gene-LOC143265902,OG0000037,assigned,False,left_only,LOC143265902,uncharacterized LOC143265902,,
+Megachile_rotundata,gene-LOC143265917,gene-LOC143265917,OG0000037,assigned,False,left_only,LOC143265917,uncharacterized LOC143265917,,
+Megachile_rotundata,gene-LOC143265922,gene-LOC143265922,OG0000037,assigned,False,left_only,LOC143265922,uncharacterized LOC143265922,,
+Megachile_rotundata,gene-LOC100878994,gene-LOC100878994,OG0000100,assigned,False,left_only,LOC100878994,trypsin-7,trypsin-7,trypsin-7
+Megachile_rotundata,gene-LOC100882209,gene-LOC100882209,OG0000100,assigned,False,left_only,LOC100882209,transmembrane protease serine 9,transmembrane protease serine 9,transmembrane protease serine 9
+Megachile_rotundata,gene-LOC105662120,gene-LOC105662120,OG0000100,assigned,False,left_only,LOC105662120,chymotrypsin-like protease CTRL-1,"chymotrypsin-like protease CTRL-1, transcript variant X1 | chymotrypsin-like protease CTRL-1, transcript variant X2 | chymotrypsin-like protease CTRL-1, transcript variant X3",chymotrypsin-like protease CTRL-1 isoform X1 | chymotrypsin-like protease CTRL-1 isoform X2
+Megachile_rotundata,gene-LOC143266584,gene-LOC143266584,OG0000100,assigned,False,left_only,LOC143266584,chymotrypsin-like protease CTRL-1,"chymotrypsin-like protease CTRL-1, transcript variant X1 | chymotrypsin-like protease CTRL-1, transcript variant X2 | chymotrypsin-like protease CTRL-1, transcript variant X3",chymotrypsin-like protease CTRL-1 isoform X1 | chymotrypsin-like protease CTRL-1 isoform X2

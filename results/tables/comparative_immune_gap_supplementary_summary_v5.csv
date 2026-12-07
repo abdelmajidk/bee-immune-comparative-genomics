@@ -1,0 +1,6 @@
+species,gap_combinations,underlying_genes,percent_of_all_gap_combinations,percent_of_all_gap_genes
+Apis_mellifera,22,23,24.18,22.12
+Bombus_impatiens,29,34,31.87,32.69
+Bombus_terrestris,24,26,26.37,25.0
+Megachile_rotundata,16,21,17.58,20.19
+TOTAL,91,104,100.0,100.0

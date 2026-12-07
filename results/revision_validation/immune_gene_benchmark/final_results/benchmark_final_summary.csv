@@ -1,0 +1,31 @@
+metric,value
+Reference genes,18.0
+Reference protein records,56.0
+Bee species,4.0
+Primary gene-species comparisons,72.0
+Unique species-gene identities,72.0
+Reciprocal best-hit comparisons,67.0
+Reciprocal best-hit percentage,93.05555555555556
+Unresolved reciprocal comparisons,5.0
+Original inventory recovery,37.0
+Original inventory recovery percentage,55.223880597014926
+Consolidated inventory recovery,37.0
+Sequence-supported selection gaps,30.0
+Selection gap percentage,44.776119402985074
+Gaps with unmatched annotation text,25.0
+Gaps without nonplaceholder text,5.0
+Consistent cross-species orthogroups,18.0
+Benchmark orthogroup assignments,72.0
+Isoform-species comparisons,224.0
+Isoform comparisons with hits,220.0
+Changed top candidates,0.0
+Reproduced primary assignments,72.0
+Genes evaluated in screen reproduction,41551.0
+Screen reproduction discrepancies,0.0
+Confidence sensitivity scenarios,20.0
+RBH comparisons flagged for caution,35.0
+Minimum sensitivity recovery percentage,53.125
+Maximum sensitivity recovery percentage,63.265306122448976
+Most restrictive scenario retained,26.0
+Most restrictive scenario recovered,14.0
+Most restrictive scenario selection gaps,12.0

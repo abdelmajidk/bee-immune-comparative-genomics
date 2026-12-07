@@ -1,0 +1,5 @@
+orthogroup,species,gene_id,sequence_id,protein_length_aa,representative_product,service,application,job_id,submission_time_utc,submission_http_status,submission_status,error_message
+OG0007875,Apis_mellifera,gene-LOC725606,OG0007875|Apis_mellifera|gene-LOC725606,459,serine protease gd,EBI InterProScan 5,PfamA,iprscan5-R20261105-201925-0441-87969314-p1m,2026-11-05T20:19:24.885612+00:00,200,SUBMITTED,
+OG0007875,Bombus_impatiens,gene-LOC100746039,OG0007875|Bombus_impatiens|gene-LOC100746039,474,serine protease gd isoform X1,EBI InterProScan 5,PfamA,iprscan5-R20261105-201927-0772-649169-p1m,2026-11-05T20:19:27.598532+00:00,200,SUBMITTED,
+OG0007875,Bombus_terrestris,gene-LOC100646207,OG0007875|Bombus_terrestris|gene-LOC100646207,474,proclotting enzyme isoform X1,EBI InterProScan 5,PfamA,iprscan5-R20261105-201930-0004-74938974-p1m,2026-11-05T20:19:29.842117+00:00,200,SUBMITTED,
+OG0007875,Megachile_rotundata,gene-LOC100877888,OG0007875|Megachile_rotundata|gene-LOC100877888,516,serine protease gd isoform X1,EBI InterProScan 5,PfamA,iprscan5-R20261105-201932-0286-27682973-p1m,2026-11-05T20:19:32.119106+00:00,200,SUBMITTED,

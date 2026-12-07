@@ -1,0 +1,5 @@
+file,sequence_count,unique_sequence_ids,duplicate_ids,empty_sequences,internal_stop_sequences,total_amino_acids,minimum_length_aa,maximum_length_aa,mean_length_aa
+data/orthology/representative_proteomes/Apis_mellifera.faa,9935,9935,0,0,0,6027913,25,25204,606.7350780070458
+data/orthology/representative_proteomes/Bombus_impatiens.faa,10632,10632,0,0,0,6177147,34,18053,580.9957674943566
+data/orthology/representative_proteomes/Bombus_terrestris.faa,10310,10310,0,0,0,6231150,34,19985,604.3792434529583
+data/orthology/representative_proteomes/Megachile_rotundata.faa,10674,10674,0,0,0,6465924,34,19767,605.7639123102866

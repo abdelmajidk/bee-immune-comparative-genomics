@@ -1,0 +1,5 @@
+orthogroup,species,gene_id,protein_length_aa,representative_product,total_pfam_matches,PF00089_detected,best_PF00089_evalue,PF00089_start,PF00089_end,PF00089_protein_coverage_percent,domain_architecture
+OG0007875,Apis_mellifera,gene-LOC725606,459,serine protease gd,2,True,1.9e-33,209,453,53.37690631808279,PF16030:25-130 | PF00089:209-453
+OG0007875,Bombus_impatiens,gene-LOC100746039,474,serine protease gd isoform X1,2,True,6.300000000000001e-32,222,466,51.687763713080166,PF16030:29-136 | PF00089:222-466
+OG0007875,Bombus_terrestris,gene-LOC100646207,474,proclotting enzyme isoform X1,2,True,3.9e-32,222,466,51.687763713080166,PF16030:29-136 | PF00089:222-466
+OG0007875,Megachile_rotundata,gene-LOC100877888,516,serine protease gd isoform X1,2,True,9.800000000000001e-34,267,510,47.286821705426355,PF16030:57-165 | PF00089:267-510

@@ -1,0 +1,21 @@
+{
+  "release_version": "v1.1.0",
+  "workflow_cell": "42B.4F",
+  "created_utc": "2026-12-07T17:09:49.049739+00:00",
+  "original_archive_sha256": "08ccde604e9048cbf2a38e418e79c5888f27877373ca913f3d4dc05d61f3dca5",
+  "existing_files_preserved": 368,
+  "priority_files_restored": 7,
+  "original_paths_restored": 59,
+  "total_files_restored": 66,
+  "additional_payload_bytes": 17004172,
+  "integrated_payload_files": 434,
+  "restoration_reports": 3,
+  "expected_total_release_files": 437,
+  "payload_integrity": "PASSED",
+  "existing_file_preservation": "PASSED",
+  "independent_workflow_execution": "NOT_TESTED",
+  "additional_evidence_review": "PENDING",
+  "notebook_content_conflict": "PENDING_REVIEW",
+  "external_input_resolution": "PENDING",
+  "final_release_validation": "PENDING"
+}

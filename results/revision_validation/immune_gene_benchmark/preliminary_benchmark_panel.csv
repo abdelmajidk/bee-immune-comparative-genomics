@@ -1,0 +1,19 @@
+pathway,reference_gene,reference_species,reference_accession,reference_status
+Toll,MyD88,Drosophila melanogaster,,Pending independent sequence verification
+Toll,tube,Drosophila melanogaster,,Pending independent sequence verification
+Toll,pelle,Drosophila melanogaster,,Pending independent sequence verification
+Toll,cactus,Drosophila melanogaster,,Pending independent sequence verification
+Toll,dorsal,Drosophila melanogaster,,Pending independent sequence verification
+Imd,imd,Drosophila melanogaster,,Pending independent sequence verification
+Imd,Fadd,Drosophila melanogaster,,Pending independent sequence verification
+Imd,Dredd,Drosophila melanogaster,,Pending independent sequence verification
+Imd,Relish,Drosophila melanogaster,,Pending independent sequence verification
+Imd,Tak1,Drosophila melanogaster,,Pending independent sequence verification
+JAK-STAT,domeless,Drosophila melanogaster,,Pending independent sequence verification
+JAK-STAT,hopscotch,Drosophila melanogaster,,Pending independent sequence verification
+JAK-STAT,Stat92E,Drosophila melanogaster,,Pending independent sequence verification
+RNA interference,Dcr-1,Drosophila melanogaster,,Pending independent sequence verification
+RNA interference,Dcr-2,Drosophila melanogaster,,Pending independent sequence verification
+RNA interference,Ago1,Drosophila melanogaster,,Pending independent sequence verification
+RNA interference,Ago2,Drosophila melanogaster,,Pending independent sequence verification
+RNA interference,r2d2,Drosophila melanogaster,,Pending independent sequence verification

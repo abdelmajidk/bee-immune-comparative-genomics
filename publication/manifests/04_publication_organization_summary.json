@@ -1,0 +1,42 @@
+{
+    "release_version": "v1.1.0",
+    "main_figures": 8,
+    "main_tables": 5,
+    "supplementary_figures": 11,
+    "supplementary_tables": 8,
+    "repository_only_figures": 2,
+    "publication_items": 34,
+    "publication_asset_files": 50,
+    "publication_asset_size_bytes": 5113597,
+    "publication_reports": 4,
+    "supplementary_workbooks_readable": 8,
+    "preexisting_release_files": 303,
+    "expected_final_release_files": 357,
+    "revised_main_figures": [
+        3,
+        6
+    ],
+    "new_main_figures": [
+        7,
+        8
+    ],
+    "new_supplementary_figures": [
+        7,
+        8,
+        9,
+        10,
+        11
+    ],
+    "new_supplementary_tables": [
+        7,
+        8
+    ],
+    "asset_checksum_validation": "PASSED",
+    "workbook_structure_validation": "PASSED",
+    "workbook_semantic_validation": "NOT_PERFORMED_IN_THIS_CELL",
+    "visual_review": "NOT_PERFORMED_IN_THIS_CELL",
+    "workflow_portability": "PENDING",
+    "figure_6_reproducibility": "PENDING",
+    "github_publication": "NOT_PERFORMED",
+    "zenodo_publication": "NOT_PERFORMED"
+}

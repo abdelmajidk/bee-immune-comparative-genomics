@@ -1,0 +1,22 @@
+{
+    "original_release": "v1.0.0",
+    "target_release": "v1.1.0",
+    "original_archive_filename": "Bee_Immune_Genomics_Zenodo_v1.0.0.zip",
+    "original_archive_sha256": "08ccde604e9048cbf2a38e418e79c5888f27877373ca913f3d4dc05d61f3dca5",
+    "original_archive_files": 176,
+    "original_checksums_verified": 175,
+    "preexisting_staged_files": 123,
+    "original_files_copied": 174,
+    "identical_files_reused": 2,
+    "historical_files_preserved": 7,
+    "integrated_payload_files": 297,
+    "integrated_payload_size_bytes": 26815134,
+    "existing_staged_files_modified": 0,
+    "integration_validation": "PASSED",
+    "publication_asset_organization": "PENDING",
+    "repository_documentation": "PENDING",
+    "workflow_portability": "PENDING",
+    "final_release_validation": "PENDING",
+    "github_publication": "NOT_PERFORMED",
+    "zenodo_publication": "NOT_PERFORMED"
+}

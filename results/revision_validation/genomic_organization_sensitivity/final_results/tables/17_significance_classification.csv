@@ -1,0 +1,26 @@
+inventory,analysis,significance_level,significance_class
+Original_105,Sequence_enrichment,1,Nominal significance only
+Original_105,Spatial_clustering,0,No nominal significance
+Original_105,Spatial_dispersion,0,No nominal significance
+Original_105,Gene_span,3,Pooled BH significance
+Original_105,GC_content,0,No nominal significance
+Word_boundary_78,Sequence_enrichment,1,Nominal significance only
+Word_boundary_78,Spatial_clustering,0,No nominal significance
+Word_boundary_78,Spatial_dispersion,0,No nominal significance
+Word_boundary_78,Gene_span,1,Nominal significance only
+Word_boundary_78,GC_content,0,No nominal significance
+Comparative_64,Sequence_enrichment,1,Nominal significance only
+Comparative_64,Spatial_clustering,0,No nominal significance
+Comparative_64,Spatial_dispersion,0,No nominal significance
+Comparative_64,Gene_span,0,No nominal significance
+Comparative_64,GC_content,0,No nominal significance
+Shared_51,Sequence_enrichment,1,Nominal significance only
+Shared_51,Spatial_clustering,0,No nominal significance
+Shared_51,Spatial_dispersion,0,No nominal significance
+Shared_51,Gene_span,0,No nominal significance
+Shared_51,GC_content,0,No nominal significance
+Union_118,Sequence_enrichment,2,Intermediate BH significance only
+Union_118,Spatial_clustering,1,Nominal significance only
+Union_118,Spatial_dispersion,0,No nominal significance
+Union_118,Gene_span,3,Pooled BH significance
+Union_118,GC_content,0,No nominal significance

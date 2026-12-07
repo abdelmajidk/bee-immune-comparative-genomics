@@ -1,0 +1,6 @@
+species,gene_id,result_available,domain_matches
+Apis_mellifera,gene-LOC552062,True,6
+Bombus_impatiens,gene-LOC100748831,True,6
+Bombus_terrestris,gene-LOC100650374,True,6
+Megachile_rotundata,gene-AGO1,True,6
+Megachile_rotundata,gene-LOC100874748,True,5

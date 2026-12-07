@@ -1,0 +1,19 @@
+pathway,reference_gene,exact_gene_matches,status
+Toll,MyD88,1,Unique exact match
+Toll,tube,0,Unresolved
+Toll,pelle,0,Unresolved
+Toll,cactus,0,Unresolved
+Toll,dorsal,0,Unresolved
+Imd,imd,1,Unique exact match
+Imd,Fadd,1,Unique exact match
+Imd,Dredd,1,Unique exact match
+Imd,Relish,0,Unresolved
+Imd,Tak1,1,Unique exact match
+JAK-STAT,domeless,0,Unresolved
+JAK-STAT,hopscotch,0,Unresolved
+JAK-STAT,Stat92E,1,Unique exact match
+RNA interference,Dcr-1,1,Unique exact match
+RNA interference,Dcr-2,1,Unique exact match
+RNA interference,Ago1,1,Unique exact match
+RNA interference,Ago2,1,Unique exact match
+RNA interference,r2d2,1,Unique exact match

@@ -1,0 +1,5 @@
+species,total_genes,genes_with_description,informative_descriptions,LOC_symbols,named_gene_symbols,uncharacterized_descriptions,informative_description_pct,named_gene_symbol_pct
+Megachile_rotundata,10674,10674,7663,6505,4169,3011,71.79,39.06
+Apis_mellifera,9935,500,476,9537,398,24,4.79,4.01
+Bombus_terrestris,10310,25,25,10301,9,0,0.24,0.09
+Bombus_impatiens,10632,4,4,10630,2,0,0.04,0.02

@@ -1,0 +1,84 @@
+orthogroup,orthogroup_copies_Megachile_rotundata,orthogroup_copies_Apis_mellifera,orthogroup_copies_Bombus_terrestris,orthogroup_copies_Bombus_impatiens,orthogroup_total_genes,species_present,single_copy_all_species,has_multiple_copies,conservation_class,immune_candidate_count,candidate_species_count,refined_family_count,refined_families,evidence_tiers,multiple_annotated_families
+OG0000100,6,2,1,1,10,4,False,True,Present in all four; copy-number variation,6,4,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0000263,2,2,1,1,6,4,False,True,Present in all four; copy-number variation,6,4,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0000267,1,3,1,1,6,4,False,True,Present in all four; copy-number variation,6,4,1,Cactus,Tier 1 - specific immune-associated annotation,False
+OG0000037,15,1,1,1,18,4,False,True,Present in all four; copy-number variation,5,4,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0000044,3,1,6,6,16,4,False,True,Present in all four; copy-number variation,5,3,2,Other protease - unspecified; Serine protease - unspecified,Tier 3 - broad or unresolved annotation,True
+OG0000335,2,1,1,1,5,4,False,True,Present in all four; copy-number variation,5,4,2,Argonaute-1; Argonaute-2,Tier 2 - plausible immune-related annotation,True
+OG0000390,1,2,1,1,5,4,False,True,Present in all four; copy-number variation,5,4,1,Lysozyme,Tier 2 - plausible immune-related annotation,False
+OG0000398,1,1,2,1,5,4,False,True,Present in all four; copy-number variation,5,4,1,Hymenoptaecin,Tier 1 - specific immune-associated annotation,False
+OG0000055,4,1,5,4,14,4,False,True,Present in all four; copy-number variation,4,2,2,Other protease inhibitor; Serpin / protease inhibitor,Tier 2 - plausible immune-related annotation; Tier 3 - broad or unresolved annotation,True
+OG0000672,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0000677,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0000678,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0000680,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0000869,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Argonaute-2,Tier 2 - plausible immune-related annotation,False
+OG0001256,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Defensin,Tier 1 - specific immune-associated annotation,False
+OG0001294,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Imd,Tier 1 - specific immune-associated annotation,False
+OG0001392,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Phenoloxidase,Tier 1 - specific immune-associated annotation,False
+OG0002124,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Spaetzle family,Tier 2 - plausible immune-related annotation,False
+OG0003403,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,2,CLIP-domain serine protease; Phenoloxidase,Tier 1 - specific immune-associated annotation; Tier 2 - plausible immune-related annotation,True
+OG0003683,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Lysozyme,Tier 2 - plausible immune-related annotation,False
+OG0004243,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0004769,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0005380,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,MyD88,Tier 1 - specific immune-associated annotation,False
+OG0006150,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0006213,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Pelle,Tier 1 - specific immune-associated annotation,False
+OG0006465,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0006511,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Toll-interacting protein,Tier 2 - plausible immune-related annotation,False
+OG0007832,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Spaetzle family,Tier 2 - plausible immune-related annotation,False
+OG0007875,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,2,Other protease - unspecified; Serine protease - unspecified,Tier 3 - broad or unresolved annotation,True
+OG0008096,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Hopscotch,Tier 2 - plausible immune-related annotation,False
+OG0008202,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Spaetzle family,Tier 2 - plausible immune-related annotation,False
+OG0008419,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,ECSIT,Tier 2 - plausible immune-related annotation,False
+OG0008830,1,1,1,1,4,4,True,False,Single-copy in all four species,4,4,1,Phenoloxidase,Tier 1 - specific immune-associated annotation,False
+OG0000329,2,1,1,1,5,4,False,True,Present in all four; copy-number variation,3,3,1,Spaetzle family,Tier 2 - plausible immune-related annotation,False
+OG0000673,1,1,1,1,4,4,True,False,Single-copy in all four species,3,3,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0000679,1,1,1,1,4,4,True,False,Single-copy in all four species,3,3,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0000863,1,1,1,1,4,4,True,False,Single-copy in all four species,3,3,1,Spaetzle family,Tier 2 - plausible immune-related annotation,False
+OG0000884,1,1,1,1,4,4,True,False,Single-copy in all four species,3,3,1,Dicer - unspecified,Tier 2 - plausible immune-related annotation,False
+OG0003780,1,1,1,1,4,4,True,False,Single-copy in all four species,3,3,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0003853,1,1,1,1,4,4,True,False,Single-copy in all four species,3,3,2,Serpin / protease inhibitor; Unresolved annotation,Tier 2 - plausible immune-related annotation; Tier 3 - broad or unresolved annotation,True
+OG0008978,1,0,1,1,3,3,False,False,Present in 3 of four species,3,3,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0009215,0,1,1,1,3,3,False,False,Present in 3 of four species,3,3,1,Abaecin,Tier 1 - specific immune-associated annotation,False
+OG0009254,1,1,1,0,3,3,False,False,Present in 3 of four species,3,3,1,Serpin / protease inhibitor,Tier 2 - plausible immune-related annotation,False
+OG0009487,1,0,1,1,3,3,False,False,Present in 3 of four species,3,3,1,Serpin / protease inhibitor,Tier 2 - plausible immune-related annotation,False
+OG0000223,4,0,1,1,6,3,False,True,Present in 3 of four species,2,2,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0001219,1,1,1,1,4,4,True,False,Single-copy in all four species,2,2,2,Beta-glucan recognition; GNBP,Tier 1 - specific immune-associated annotation,True
+OG0001938,1,1,1,1,4,4,True,False,Single-copy in all four species,2,2,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0002607,1,1,1,1,4,4,True,False,Single-copy in all four species,2,2,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0006656,1,1,1,1,4,4,True,False,Single-copy in all four species,2,2,2,NF-kappa-B family; Relish,Tier 1 - specific immune-associated annotation; Tier 2 - plausible immune-related annotation,True
+OG0007508,1,1,1,1,4,4,True,False,Single-copy in all four species,2,2,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0008827,1,1,1,1,4,4,True,False,Single-copy in all four species,2,2,1,PGRP,Tier 1 - specific immune-associated annotation,False
+OG0009033,1,1,0,1,3,3,False,False,Present in 3 of four species,2,2,1,Apidaecin,Tier 1 - specific immune-associated annotation,False
+OG0009616,1,1,0,0,2,2,False,False,Present in 2 of four species,2,2,1,PGRP,Tier 1 - specific immune-associated annotation,False
+OG0009618,0,0,1,1,2,2,False,False,Present in 2 of four species,2,2,1,PGRP,Tier 1 - specific immune-associated annotation,False
+OG0009623,1,1,0,0,2,2,False,False,Present in 2 of four species,2,2,1,Defensin,Tier 1 - specific immune-associated annotation,False
+OG0009671,0,1,0,1,2,2,False,False,Present in 2 of four species,2,2,1,Serpin / protease inhibitor,Tier 2 - plausible immune-related annotation,False
+OG0009749,0,0,1,1,2,2,False,False,Present in 2 of four species,2,2,1,Spaetzle family,Tier 2 - plausible immune-related annotation,False
+OG0009773,0,0,1,1,2,2,False,False,Present in 2 of four species,2,2,1,Spaetzle family,Tier 2 - plausible immune-related annotation,False
+OG0000156,1,2,2,2,7,4,False,True,Present in all four; copy-number variation,1,1,1,Serpin / protease inhibitor,Tier 2 - plausible immune-related annotation,False
+OG0000186,1,2,2,2,7,4,False,True,Present in all four; copy-number variation,1,1,1,Serpin / protease inhibitor,Tier 2 - plausible immune-related annotation,False
+OG0000885,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Dicer-1,Tier 2 - plausible immune-related annotation,False
+OG0001157,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Argonaute-3,Tier 2 - plausible immune-related annotation,False
+OG0001342,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Domeless,Tier 2 - plausible immune-related annotation,False
+OG0001816,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,FADD,Tier 1 - specific immune-associated annotation,False
+OG0002196,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0002873,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Spaetzle family,Tier 2 - plausible immune-related annotation,False
+OG0003781,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0004157,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0004172,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0004919,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0005798,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0006048,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0007120,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Unresolved annotation,Tier 3 - broad or unresolved annotation,False
+OG0007184,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0007520,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Dredd,Tier 1 - specific immune-associated annotation,False
+OG0007749,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Tube,Tier 1 - specific immune-associated annotation,False
+OG0008035,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0008313,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Serine protease - unspecified,Tier 3 - broad or unresolved annotation,False
+OG0008557,1,1,1,1,4,4,True,False,Single-copy in all four species,1,1,1,Thioester-containing protein,Tier 1 - specific immune-associated annotation,False
+OG0009147,0,1,1,1,3,3,False,False,Present in 3 of four species,1,1,1,Phenoloxidase,Tier 1 - specific immune-associated annotation,False
+OG0009592,1,0,0,1,2,2,False,False,Present in 2 of four species,1,1,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False
+OG0009757,1,0,0,1,2,2,False,False,Present in 2 of four species,1,1,1,Serpin / protease inhibitor,Tier 2 - plausible immune-related annotation,False
+OG0009828,0,0,1,1,2,2,False,False,Present in 2 of four species,1,1,1,Toll receptor family,Tier 2 - plausible immune-related annotation,False

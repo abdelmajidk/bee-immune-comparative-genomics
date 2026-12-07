@@ -1,0 +1,19 @@
+{
+  "release_version": "v1.1.0",
+  "target_notebook": "portable_workflows/02_Revision_Validation_and_Benchmark.ipynb",
+  "original_notebook_sha256": "810412803001ffb474aeb591f26b2fd8f2ce24f079a684826c3853887f767229",
+  "normalized_notebook_sha256": "30821fd69947cd3bb049ca23b1177dde865699af6d1af20a30421cc80ad51a4b",
+  "total_path_replacements": 25,
+  "distinct_outputs_modified": 10,
+  "remaining_detected_machine_paths": 0,
+  "total_cells": 104,
+  "source_code_preservation": "PASSED",
+  "primary_portable_source_equivalence": "PASSED",
+  "embedded_binary_image_preservation": "PASSED",
+  "protected_notebook_content": "PASSED",
+  "original_archive_preservation": "PASSED",
+  "analytical_workflow_execution": "NOT_TESTED",
+  "normalization_scope": "Portable revision notebook saved textual outputs",
+  "historical_notebooks": "Retained unchanged",
+  "limitations": "Textual path normalization does not establish independent workflow portability or computational reproducibility."
+}

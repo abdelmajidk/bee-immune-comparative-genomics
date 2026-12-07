@@ -1,0 +1,13 @@
+species,feature,total_features,Name_count,Name_pct,description_count,description_pct,product_count,product_pct,Dbxref_count,Dbxref_pct,Parent_count,Parent_pct,protein_id_count,protein_id_pct
+Megachile_rotundata,gene,12834,12834,100.0,12834,100.0,0,0.0,12834,100.0,0,0.0,0,0.0
+Megachile_rotundata,mRNA,27830,27830,100.0,0,0.0,27830,100.0,27830,100.0,27830,100.0,0,0.0
+Megachile_rotundata,CDS,245416,245416,100.0,0,0.0,245416,100.0,245416,100.0,245416,100.0,245416,100.0
+Apis_mellifera,gene,12356,12356,100.0,741,6.0,0,0.0,12356,100.0,0,0.0,0,0.0
+Apis_mellifera,mRNA,23471,23458,99.94,0,0.0,23458,99.94,23471,100.0,23471,100.0,0,0.0
+Apis_mellifera,CDS,226465,226465,100.0,0,0.0,226465,100.0,226465,100.0,226465,100.0,226465,100.0
+Bombus_terrestris,gene,13250,13250,100.0,25,0.19,0,0.0,13250,100.0,0,0.0,0,0.0
+Bombus_terrestris,mRNA,25755,25755,100.0,0,0.0,25755,100.0,25755,100.0,25755,100.0,0,0.0
+Bombus_terrestris,CDS,232800,232800,100.0,0,0.0,232800,100.0,232800,100.0,232800,100.0,232800,100.0
+Bombus_impatiens,gene,12925,12925,100.0,4,0.03,0,0.0,12925,100.0,0,0.0,0,0.0
+Bombus_impatiens,mRNA,24471,24471,100.0,0,0.0,24471,100.0,24471,100.0,24471,100.0,0,0.0
+Bombus_impatiens,CDS,216805,216805,100.0,0,0.0,216805,100.0,216805,100.0,216805,100.0,216805,100.0

@@ -1,0 +1,5 @@
+species,reference_genes,genes_with_hits,recovered_subject_pairs,total_hsps,genes_without_hits
+Apis_mellifera,18,18,454,644,0
+Bombus_impatiens,18,18,450,631,0
+Bombus_terrestris,18,18,456,638,0
+Megachile_rotundata,18,18,457,687,0

@@ -1,0 +1,8 @@
+software,executable,path,status
+OrthoFinder,orthofinder,,Not found
+DIAMOND,diamond,/Users/abdelmajidkassem/anaconda3/envs/research_projects/bin/diamond,Available
+BLASTP,blastp,/Users/abdelmajidkassem/anaconda3/envs/research_projects/bin/blastp,Available
+MAFFT,mafft,/Users/abdelmajidkassem/anaconda3/envs/research_projects/bin/mafft,Available
+FastTree,FastTree,/Users/abdelmajidkassem/anaconda3/envs/research_projects/bin/FastTree,Available
+IQ-TREE,iqtree2,,Not found
+MCL,mcl,,Not found

@@ -1,0 +1,5 @@
+species,gene_id,reference_accession,alignment_score,catalytic_H_reference_position,catalytic_H_bee_residue,catalytic_H_bee_domain_position,catalytic_H_bee_protein_position,catalytic_H_bee_context,catalytic_D_reference_position,catalytic_D_bee_residue,catalytic_D_bee_domain_position,catalytic_D_bee_protein_position,catalytic_D_bee_context,catalytic_S_reference_position,catalytic_S_bee_residue,catalytic_S_bee_domain_position,catalytic_S_bee_protein_position,catalytic_S_bee_context
+Apis_mellifera,gene-LOC409204,P00760,335.5,63,H,36,137,NHVLTVAHKVTSYIN,107,D,86,187,NSLNLQNDVAVITLN,200,G,189,290,KDACTGDGGSPLVCQ
+Bombus_impatiens,gene-LOC100747758,P00760,324.0,63,H,36,184,NHVLTVAHKVASYTN,107,D,86,234,NSANLQNDVAVITLN,200,G,189,337,KDACTGDGGSPLVCQ
+Bombus_terrestris,gene-LOC100642942,P00760,321.5,63,H,36,184,NHVLTVAHKVASYTN,107,D,86,234,NSANLQNDVAVITLN,200,G,189,337,KDACTGDGGSPLVCQ
+Megachile_rotundata,gene-LOC100881654,P00760,349.0,63,H,36,140,NHVLTVAHKVASYVN,107,D,86,190,DSVNLRNDVAIITLS,200,G,189,293,KDACTGDGGSPLVCK

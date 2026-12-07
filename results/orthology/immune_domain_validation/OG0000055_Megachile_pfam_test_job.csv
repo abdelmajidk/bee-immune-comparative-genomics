@@ -1,0 +1,2 @@
+orthogroup,species,gene_id,sequence_id,protein_length_aa,service,application,job_id,submission_time_utc,submission_http_status
+OG0000055,Megachile_rotundata,gene-LOC100874716,OG0000055|Megachile_rotundata|gene-LOC100874716,401,EBI InterProScan 5,PfamA,iprscan5-R20261105-200612-0746-76279094-p1m,2026-11-05T20:06:14.798563+00:00,200

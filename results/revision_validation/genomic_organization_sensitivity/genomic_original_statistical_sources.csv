@@ -1,0 +1,92 @@
+cell_position,execution_count,analysis,source_lines,source_sha256,source
+5,1,Imports and analysis configuration,19,0fac851741740adad5e90420ea421958793aa34fe432e811016048e04a601c24,"from pathlib import Path
+import re, gzip, urllib.parse
+import numpy as np, pandas as pd, matplotlib.pyplot as plt
+from Bio import SeqIO
+from scipy.stats import mannwhitneyu, fisher_exact, pearsonr
+from statsmodels.stats.multitest import multipletests
+ROOT=Path.cwd()
+FASTA=ROOT/'data/genome/genome.fna'; GFF=ROOT/'data/genome/annotation.gff'
+OUT=ROOT/'results'; FIG=OUT/'figures'; TAB=OUT/'tables'
+for p in [FIG,TAB]:p.mkdir(parents=True,exist_ok=True)
+for p in [FASTA,GFF]:
+    if not p.exists(): raise FileNotFoundError(f'Missing {p}; run from project root')
+RNG=np.random.default_rng(20261104)
+N_PERM=2000
+def savefig(name):
+    plt.tight_layout()
+    plt.savefig(FIG/(name+'.png'),dpi=250,bbox_inches='tight')
+    plt.savefig(FIG/(name+'.pdf'),bbox_inches='tight')
+    plt.show()
+"
+11,4,Gene span and GC content,22,2ec09ef1bb9bbc385bee3e221a84422e7c0a37aaac07785296d7fb253d48ca49,"def gene_gc(row):
+    s=str(seqs[row.seqid].seq[row.start-1:row.end]).upper()
+    atgc=sum(s.count(x) for x in 'ATGC')
+    return (s.count('G')+s.count('C'))/atgc if atgc else np.nan
+genes['gc_fraction']=[gene_gc(r) for r in genes.itertuples()]
+genes.to_csv(TAB/'gene_features.csv',index=False)
+summary=[]
+for feature in ['length_bp','gc_fraction']:
+    a=genes.loc[genes.immune,feature].dropna().to_numpy()
+    b=genes.loc[~genes.immune,feature].dropna().to_numpy()
+    if len(a)==0 or len(b)==0:continue
+    u,p=mannwhitneyu(a,b,alternative='two-sided')
+    delta=2*u/(len(a)*len(b))-1
+    summary.append(dict(feature=feature,n_immune=len(a),n_background=len(b),
+        immune_median=np.median(a),background_median=np.median(b),U=u,p=p,cliffs_delta=delta))
+    fig,ax=plt.subplots(figsize=(7,4))
+    ax.boxplot([b,a],tick_labels=['Background','Immune'],showfliers=False)
+    if feature=='length_bp':ax.set_yscale('log')
+    ax.set_ylabel(feature);ax.set_title(f'{feature}: p={p:.3g}, Cliff delta={delta:.3f}')
+    savefig('comparison_'+feature)
+pd.DataFrame(summary).to_csv(TAB/'gene_feature_tests.csv',index=False)
+display(pd.DataFrame(summary))
+"
+13,5,Sequence-level enrichment,20,f3d240a3c379887bb6bbefae0864c0e3ad3548873c67183d7eb3dd85d2ecf04f,"chrom=genes.groupby('seqid').agg(n_genes=('gene_id','size'),n_immune=('immune','sum')).reset_index()
+chrom['length_bp']=chrom.seqid.map(lengths)
+chrom['immune_fraction']=chrom.n_immune/chrom.n_genes
+chrom['genes_per_Mb']=chrom.n_genes/(chrom.length_bp/1e6)
+chrom['immune_per_Mb']=chrom.n_immune/(chrom.length_bp/1e6)
+nI=int(genes.immune.sum());nB=len(genes)-nI
+ps=[]; odds=[]
+for r in chrom.itertuples():
+    a=int(r.n_immune);b=int(r.n_genes-a)
+    o,p=fisher_exact([[a,b],[nI-a,nB-b]],alternative='two-sided')
+    odds.append(o);ps.append(p)
+chrom['odds_ratio']=odds;chrom['p']=ps
+chrom['q_BH']=multipletests(ps,method='fdr_bh')[1]
+chrom.to_csv(TAB/'chromosome_enrichment.csv',index=False)
+display(chrom)
+fig,ax=plt.subplots(figsize=(9,5))
+ax.bar(chrom.seqid,chrom.immune_fraction)
+ax.axhline(nI/len(genes),color='firebrick',ls='--',label='Genome-wide')
+ax.tick_params(axis='x',rotation=90);ax.set_ylabel('Immune / protein-coding genes')
+ax.legend();savefig('chromosome_immune_fraction')
+"
+15,6,Spatial permutation analysis,26,1d1fcd892975761c87abf56d5f2e69e2221da1fb0192d52a50932927a18f706e,"MAX_GAP=20000
+by_chr={c:d.sort_values('start').reset_index(drop=True) for c,d in genes.groupby('seqid')}
+def close_pairs(d,mask):
+    x=d.loc[mask,['start','end']].sort_values('start')
+    if len(x)<2:return 0
+    return int(np.sum(x.start.to_numpy()[1:]-x.end.to_numpy()[:-1]-1<=MAX_GAP))
+observed=sum(close_pairs(d,d.immune.to_numpy()) for d in by_chr.values())
+null=np.zeros(N_PERM,dtype=int)
+for i in range(N_PERM):
+    total=0
+    for d in by_chr.values():
+        k=int(d.immune.sum())
+        idx=RNG.choice(len(d),size=k,replace=False)
+        mask=np.zeros(len(d),dtype=bool);mask[idx]=True
+        total+=close_pairs(d,mask)
+    null[i]=total
+p_enrich=(1+np.sum(null>=observed))/(N_PERM+1)
+p_deplete=(1+np.sum(null<=observed))/(N_PERM+1)
+cluster_result=pd.DataFrame([dict(observed_pairs=observed,null_mean=null.mean(),
+    null_ci_low=np.quantile(null,.025),null_ci_high=np.quantile(null,.975),
+    p_clustering=p_enrich,p_dispersion=p_deplete,permutations=N_PERM,gap_bp=MAX_GAP)])
+cluster_result.to_csv(TAB/'spatial_permutation_test.csv',index=False)
+pd.DataFrame({'permutation_close_pairs':null}).to_csv(TAB/'spatial_null_distribution.csv',index=False)
+display(cluster_result)
+plt.figure(figsize=(7,4));plt.hist(null,bins=25);plt.axvline(observed,color='firebrick',lw=2,label='Observed')
+plt.xlabel('Close immune pairs');plt.ylabel('Permutations');plt.legend();savefig('clustering_null')
+"

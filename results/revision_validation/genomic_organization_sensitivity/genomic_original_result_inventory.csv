@@ -1,0 +1,4 @@
+file,rows,columns,column_names,sha256
+chromosome_enrichment.csv,16,10,seqid | n_genes | n_immune | length_bp | immune_fraction | genes_per_Mb | immune_per_Mb | odds_ratio | p | q_BH,69013a80d25d3e92184115e543aeb0258b1c17630125e4b72ef994c23a862d91
+spatial_null_distribution.csv,2000,1,permutation_close_pairs,ab2e5506e67c03a130c5994a9af6660c55037b1df61061420bbc8956bf36ff6e
+spatial_permutation_test.csv,1,8,observed_pairs | null_mean | null_ci_low | null_ci_high | p_clustering | p_dispersion | permutations | gap_bp,cc7762ee46e8d17204a8512723acd6c91b95bc479e063ee2c8137f68b70311f6

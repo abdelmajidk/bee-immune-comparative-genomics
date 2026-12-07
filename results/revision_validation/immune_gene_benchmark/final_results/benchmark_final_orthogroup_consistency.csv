@@ -1,0 +1,19 @@
+reference_gene,pathway,species_compared,species_with_orthogroup,distinct_orthogroups,orthogroups,all_four_same_orthogroup,reciprocal_best_hits,reciprocal_hits_with_orthogroup,distinct_supported_orthogroups,supported_orthogroups
+MyD88,Toll,4,4,1,OG0005380,True,4,4,1,OG0005380
+tube,Toll,4,4,1,OG0007749,True,4,4,1,OG0007749
+pelle,Toll,4,4,1,OG0006213,True,4,4,1,OG0006213
+cactus,Toll,4,4,1,OG0000267,True,4,4,1,OG0000267
+dorsal,Toll,4,4,1,OG0000348,True,4,4,1,OG0000348
+imd,Imd,4,4,1,OG0001294,True,4,4,1,OG0001294
+Fadd,Imd,4,4,1,OG0001816,True,4,4,1,OG0001816
+Dredd,Imd,4,4,1,OG0007520,True,4,4,1,OG0007520
+Relish,Imd,4,4,1,OG0006656,True,4,4,1,OG0006656
+Tak1,Imd,4,4,1,OG0005661,True,4,4,1,OG0005661
+domeless,JAK-STAT,4,4,1,OG0001342,True,4,4,1,OG0001342
+hopscotch,JAK-STAT,4,4,1,OG0008096,True,4,4,1,OG0008096
+Stat92E,JAK-STAT,4,4,1,OG0005637,True,4,4,1,OG0005637
+Dcr-1,RNA interference,4,4,1,OG0000885,True,4,4,1,OG0000885
+Dcr-2,RNA interference,4,4,1,OG0000884,True,4,4,1,OG0000884
+Ago1,RNA interference,4,4,1,OG0000335,True,4,4,1,OG0000335
+Ago2,RNA interference,4,4,1,OG0000869,True,3,3,1,OG0000869
+r2d2,RNA interference,4,4,1,OG0000489,True,0,0,0,

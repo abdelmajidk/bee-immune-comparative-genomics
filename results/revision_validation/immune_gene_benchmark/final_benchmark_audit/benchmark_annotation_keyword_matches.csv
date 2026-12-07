@@ -1,0 +1,193 @@
+species,reference_gene,gene_id,field,category,pattern,matched_text
+Apis_mellifera,MyD88,gene-LOC413194,mrna_products,Toll signaling,\bmyd88\b,MyD88
+Apis_mellifera,MyD88,gene-LOC413194,mrna_products,Toll signaling,\bmyd88\b,MyD88
+Apis_mellifera,MyD88,gene-LOC413194,cds_products,Toll signaling,\bmyd88\b,MyD88
+Apis_mellifera,MyD88,gene-LOC413194,cds_products,Toll signaling,\bmyd88\b,MyD88
+Apis_mellifera,pelle,gene-LOC551608,mrna_products,Toll signaling,\bpelle\b,pelle
+Apis_mellifera,pelle,gene-LOC551608,mrna_products,Toll signaling,\bpelle\b,pelle
+Apis_mellifera,pelle,gene-LOC551608,cds_products,Toll signaling,\bpelle\b,pelle
+Apis_mellifera,pelle,gene-LOC551608,cds_products,Toll signaling,\bpelle\b,pelle
+Apis_mellifera,cactus,gene-cact1,description,Toll signaling,\bcactus\b,cactus
+Apis_mellifera,cactus,gene-cact1,mrna_products,Toll signaling,\bcactus\b,cactus
+Apis_mellifera,cactus,gene-cact1,mrna_products,Toll signaling,\bcactus\b,cactus
+Apis_mellifera,cactus,gene-cact1,mrna_products,Toll signaling,\bcactus\b,cactus
+Apis_mellifera,cactus,gene-cact1,mrna_products,Toll signaling,\bcactus\b,cactus
+Apis_mellifera,cactus,gene-cact1,cds_products,Toll signaling,\bcactus\b,cactus
+Apis_mellifera,cactus,gene-cact1,cds_products,Toll signaling,\bcactus\b,cactus
+Apis_mellifera,cactus,gene-cact1,cds_products,Toll signaling,\bcactus\b,cactus
+Apis_mellifera,imd,gene-Imd,gene_symbol,Imd signaling,\bimd\b,Imd
+Apis_mellifera,imd,gene-Imd,description,Imd signaling,\bimmune deficiency\b,immune deficiency
+Apis_mellifera,imd,gene-Imd,description,Other immune-related annotations,\bimmune\b,immune
+Apis_mellifera,imd,gene-Imd,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Apis_mellifera,imd,gene-Imd,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Apis_mellifera,imd,gene-Imd,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Apis_mellifera,imd,gene-Imd,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Apis_mellifera,imd,gene-Imd,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Apis_mellifera,imd,gene-Imd,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Apis_mellifera,imd,gene-Imd,cds_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Apis_mellifera,imd,gene-Imd,cds_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Apis_mellifera,imd,gene-Imd,cds_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Apis_mellifera,imd,gene-Imd,cds_products,Other immune-related annotations,\bimmune\b,immune
+Apis_mellifera,imd,gene-Imd,cds_products,Other immune-related annotations,\bimmune\b,immune
+Apis_mellifera,imd,gene-Imd,cds_products,Other immune-related annotations,\bimmune\b,immune
+Apis_mellifera,hopscotch,gene-LOC726002,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Apis_mellifera,hopscotch,gene-LOC726002,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Apis_mellifera,hopscotch,gene-LOC726002,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Apis_mellifera,hopscotch,gene-LOC726002,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Apis_mellifera,hopscotch,gene-LOC726002,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Apis_mellifera,hopscotch,gene-LOC726002,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Apis_mellifera,hopscotch,gene-LOC726002,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Apis_mellifera,hopscotch,gene-LOC726002,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Apis_mellifera,Dcr-1,gene-Dcr-1,description,Antiviral and RNA interference,\bdicer\b,Dicer
+Apis_mellifera,Dcr-1,gene-Dcr-1,mrna_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Apis_mellifera,Dcr-1,gene-Dcr-1,mrna_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Apis_mellifera,Dcr-1,gene-Dcr-1,cds_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Apis_mellifera,Dcr-1,gene-Dcr-1,cds_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Apis_mellifera,Dcr-2,gene-LOC726766,mrna_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Apis_mellifera,Dcr-2,gene-LOC726766,mrna_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Apis_mellifera,Dcr-2,gene-LOC726766,cds_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Apis_mellifera,Ago1,gene-LOC552062,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Apis_mellifera,Ago1,gene-LOC552062,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Apis_mellifera,Ago1,gene-LOC552062,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Apis_mellifera,Ago1,gene-LOC552062,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Apis_mellifera,Ago1,gene-LOC552062,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Apis_mellifera,Ago1,gene-LOC552062,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Apis_mellifera,Ago2,gene-LOC411577,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Apis_mellifera,Ago2,gene-LOC411577,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_impatiens,MyD88,gene-LOC100748729,mrna_products,Toll signaling,\bmyd88\b,MyD88
+Bombus_impatiens,MyD88,gene-LOC100748729,cds_products,Toll signaling,\bmyd88\b,MyD88
+Bombus_impatiens,pelle,gene-LOC100742650,mrna_products,Toll signaling,\bpelle\b,pelle
+Bombus_impatiens,pelle,gene-LOC100742650,cds_products,Toll signaling,\bpelle\b,pelle
+Bombus_impatiens,cactus,gene-LOC100743215,mrna_products,Toll signaling,\bcactus\b,cactus
+Bombus_impatiens,cactus,gene-LOC100743215,cds_products,Toll signaling,\bcactus\b,cactus
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,imd,gene-LOC100742312,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,imd,gene-LOC100742312,cds_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_impatiens,imd,gene-LOC100742312,cds_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_impatiens,hopscotch,gene-LOC100745315,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Bombus_impatiens,hopscotch,gene-LOC100745315,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Bombus_impatiens,hopscotch,gene-LOC100745315,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Bombus_impatiens,hopscotch,gene-LOC100745315,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Bombus_impatiens,Dcr-2,gene-LOC100746083,mrna_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Bombus_impatiens,Dcr-2,gene-LOC100746083,mrna_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Bombus_impatiens,Dcr-2,gene-LOC100746083,cds_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Bombus_impatiens,Dcr-2,gene-LOC100746083,cds_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Bombus_impatiens,Ago1,gene-LOC100748831,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_impatiens,Ago1,gene-LOC100748831,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_impatiens,Ago2,gene-LOC100743318,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_impatiens,Ago2,gene-LOC100743318,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_terrestris,MyD88,gene-LOC100631094,cds_products,Toll signaling,\bmyd88\b,MyD88
+Bombus_terrestris,pelle,gene-LOC100650697,mrna_products,Toll signaling,\bpelle\b,pelle
+Bombus_terrestris,pelle,gene-LOC100650697,mrna_products,Toll signaling,\bpelle\b,pelle
+Bombus_terrestris,pelle,gene-LOC100650697,cds_products,Toll signaling,\bpelle\b,pelle
+Bombus_terrestris,cactus,gene-LOC100631059,mrna_products,Toll signaling,\bcactus\b,cactus
+Bombus_terrestris,cactus,gene-LOC100631059,cds_products,Toll signaling,\bcactus\b,cactus
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,imd,gene-LOC100648975,cds_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Bombus_terrestris,imd,gene-LOC100648975,cds_products,Other immune-related annotations,\bimmune\b,immune
+Bombus_terrestris,Relish,gene-LOC100631072,mrna_products,Imd signaling,\brelish\b,relish
+Bombus_terrestris,Relish,gene-LOC100631072,mrna_products,Imd signaling,\brelish\b,relish
+Bombus_terrestris,hopscotch,gene-LOC100642307,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Bombus_terrestris,hopscotch,gene-LOC100642307,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Bombus_terrestris,Dcr-2,gene-LOC100650316,mrna_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Bombus_terrestris,Dcr-2,gene-LOC100650316,mrna_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Bombus_terrestris,Dcr-2,gene-LOC100650316,cds_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Bombus_terrestris,Dcr-2,gene-LOC100650316,cds_products,Antiviral and RNA interference,\bdicer\b,Dicer
+Bombus_terrestris,Ago1,gene-LOC100650374,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_terrestris,Ago1,gene-LOC100650374,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_terrestris,Ago1,gene-LOC100650374,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_terrestris,Ago1,gene-LOC100650374,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_terrestris,Ago2,gene-LOC100647036,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_terrestris,Ago2,gene-LOC100647036,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_terrestris,Ago2,gene-LOC100647036,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Bombus_terrestris,Ago2,gene-LOC100647036,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Megachile_rotundata,MyD88,gene-Myd88,gene_symbol,Toll signaling,\bmyd88\b,Myd88
+Megachile_rotundata,MyD88,gene-Myd88,description,Toll signaling,\bmyd88\b,MyD88
+Megachile_rotundata,MyD88,gene-Myd88,mrna_products,Toll signaling,\bmyd88\b,MyD88
+Megachile_rotundata,MyD88,gene-Myd88,mrna_products,Toll signaling,\bmyd88\b,MyD88
+Megachile_rotundata,MyD88,gene-Myd88,cds_products,Toll signaling,\bmyd88\b,MyD88
+Megachile_rotundata,MyD88,gene-Myd88,cds_products,Toll signaling,\bmyd88\b,MyD88
+Megachile_rotundata,tube,gene-tub,description,Toll signaling,\btube\b,tube
+Megachile_rotundata,tube,gene-tub,mrna_products,Toll signaling,\btube\b,tube
+Megachile_rotundata,tube,gene-tub,cds_products,Toll signaling,\btube\b,tube
+Megachile_rotundata,pelle,gene-pll,description,Toll signaling,\bpelle\b,pelle
+Megachile_rotundata,pelle,gene-pll,mrna_products,Toll signaling,\bpelle\b,pelle
+Megachile_rotundata,pelle,gene-pll,cds_products,Toll signaling,\bpelle\b,pelle
+Megachile_rotundata,cactus,gene-cact,description,Toll signaling,\bcactus\b,cactus
+Megachile_rotundata,cactus,gene-cact,mrna_products,Toll signaling,\bcactus\b,cactus
+Megachile_rotundata,cactus,gene-cact,mrna_products,Toll signaling,\bcactus\b,cactus
+Megachile_rotundata,cactus,gene-cact,cds_products,Toll signaling,\bcactus\b,cactus
+Megachile_rotundata,cactus,gene-cact,cds_products,Toll signaling,\bcactus\b,cactus
+Megachile_rotundata,imd,gene-imd,gene_symbol,Imd signaling,\bimd\b,imd
+Megachile_rotundata,imd,gene-imd,description,Imd signaling,\bimmune deficiency\b,immune deficiency
+Megachile_rotundata,imd,gene-imd,description,Other immune-related annotations,\bimmune\b,immune
+Megachile_rotundata,imd,gene-imd,mrna_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Megachile_rotundata,imd,gene-imd,mrna_products,Other immune-related annotations,\bimmune\b,immune
+Megachile_rotundata,imd,gene-imd,cds_products,Imd signaling,\bimmune deficiency\b,immune deficiency
+Megachile_rotundata,imd,gene-imd,cds_products,Other immune-related annotations,\bimmune\b,immune
+Megachile_rotundata,Fadd,gene-Fadd,gene_symbol,Imd signaling,\bfadd\b,Fadd
+Megachile_rotundata,Dredd,gene-Dredd,gene_symbol,Imd signaling,\bdredd\b,Dredd
+Megachile_rotundata,Dredd,gene-Dredd,description,Imd signaling,\bdredd\b,Dredd
+Megachile_rotundata,Dredd,gene-Dredd,mrna_products,Imd signaling,\bdredd\b,Dredd
+Megachile_rotundata,Dredd,gene-Dredd,mrna_products,Imd signaling,\bdredd\b,Dredd
+Megachile_rotundata,Dredd,gene-Dredd,cds_products,Imd signaling,\bdredd\b,Dredd
+Megachile_rotundata,Dredd,gene-Dredd,cds_products,Imd signaling,\bdredd\b,Dredd
+Megachile_rotundata,Relish,gene-Rel,description,Imd signaling,\brelish\b,relish
+Megachile_rotundata,Relish,gene-Rel,mrna_products,Imd signaling,\brelish\b,relish
+Megachile_rotundata,Relish,gene-Rel,mrna_products,Imd signaling,\brelish\b,relish
+Megachile_rotundata,Relish,gene-Rel,mrna_products,Imd signaling,\brelish\b,relish
+Megachile_rotundata,Relish,gene-Rel,cds_products,Imd signaling,\brelish\b,relish
+Megachile_rotundata,Relish,gene-Rel,cds_products,Imd signaling,\brelish\b,relish
+Megachile_rotundata,Relish,gene-Rel,cds_products,Imd signaling,\brelish\b,relish
+Megachile_rotundata,domeless,gene-dome,description,JAK-STAT signaling,\bdomeless\b,domeless
+Megachile_rotundata,domeless,gene-dome,mrna_products,JAK-STAT signaling,\bdomeless\b,domeless
+Megachile_rotundata,domeless,gene-dome,mrna_products,JAK-STAT signaling,\bdomeless\b,domeless
+Megachile_rotundata,domeless,gene-dome,cds_products,JAK-STAT signaling,\bdomeless\b,domeless
+Megachile_rotundata,hopscotch,gene-hop,description,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Megachile_rotundata,hopscotch,gene-hop,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Megachile_rotundata,hopscotch,gene-hop,mrna_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Megachile_rotundata,hopscotch,gene-hop,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Megachile_rotundata,hopscotch,gene-hop,cds_products,JAK-STAT signaling,\bhopscotch\b,hopscotch
+Megachile_rotundata,Ago1,gene-AGO1,description,Antiviral and RNA interference,\bargonaute\b,argonaute
+Megachile_rotundata,Ago1,gene-AGO1,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Megachile_rotundata,Ago1,gene-AGO1,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Megachile_rotundata,Ago1,gene-AGO1,mrna_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Megachile_rotundata,Ago1,gene-AGO1,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Megachile_rotundata,Ago1,gene-AGO1,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Megachile_rotundata,Ago1,gene-AGO1,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute
+Megachile_rotundata,Ago2,gene-AGO2,description,Antiviral and RNA interference,\bargonaute\b,Argonaute
+Megachile_rotundata,Ago2,gene-AGO2,mrna_products,Antiviral and RNA interference,\bargonaute\b,Argonaute
+Megachile_rotundata,Ago2,gene-AGO2,cds_products,Antiviral and RNA interference,\bargonaute\b,argonaute

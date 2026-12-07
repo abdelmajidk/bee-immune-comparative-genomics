@@ -1,0 +1,48 @@
+[
+  {
+    "operation": "makeblastdb",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/makeblastdb",
+      "-in",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/dmel_complete_reference/protein.faa",
+      "-dbtype",
+      "prot",
+      "-parse_seqids",
+      "-blastdb_version",
+      "5",
+      "-title",
+      "Dmel_FlyBase_Release_6.54_complete",
+      "-out",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/dmel_complete_reference/blast_database/Dmel_GCF_000001215.4_complete"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 0.5507494170451537
+  },
+  {
+    "operation": "blastdbcmd_info",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/dmel_complete_reference/blast_database/Dmel_GCF_000001215.4_complete",
+      "-dbtype",
+      "prot",
+      "-info"
+    ],
+    "returncode": 0
+  },
+  {
+    "operation": "blastdbcmd_extract",
+    "command": [
+      "/Users/abdelmajidkassem/anaconda3/envs/argan_pangenome/bin/blastdbcmd",
+      "-db",
+      "/Users/abdelmajidkassem/02_FSU_Research_Projects/03_BDSRG_Kassem_Projects/11-Leafcutter-Bee/results/revision_validation/immune_gene_benchmark/dmel_complete_reference/blast_database/Dmel_GCF_000001215.4_complete",
+      "-dbtype",
+      "prot",
+      "-entry",
+      "all",
+      "-outfmt",
+      "%f"
+    ],
+    "returncode": 0
+  }
+]

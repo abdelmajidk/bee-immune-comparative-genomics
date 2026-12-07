@@ -1,0 +1,1 @@
+species,pathway,reference_gene,query_id,panel_order,recovered_subjects,total_hsps,top_bitscore_tied_subjects,has_blast_hit,target_limit_reached,original_gene_id,blast_id,best_hsp_evalue,best_hsp_bitscore,best_hsp_identity_pct,query_coverage_pct,subject_coverage_pct,subject_length_aa

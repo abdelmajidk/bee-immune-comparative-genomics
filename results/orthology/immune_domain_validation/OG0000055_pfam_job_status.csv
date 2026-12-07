@@ -1,0 +1,4 @@
+orthogroup,species,gene_id,job_id,job_status,tsv_downloaded,pfam_matches
+OG0000055,Bombus_terrestris,gene-LOC100652301,iprscan5-R20261105-200927-0864-53446807-p1m,FINISHED,True,1
+OG0000055,Bombus_terrestris,gene-LOC125385891,iprscan5-R20261105-200930-0140-47423638-p1m,FINISHED,True,1
+OG0000055,Bombus_terrestris,gene-LOC125385892,iprscan5-R20261105-200932-0362-70730303-p1m,FINISHED,True,1

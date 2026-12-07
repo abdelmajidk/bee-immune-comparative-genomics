@@ -1,0 +1,5 @@
+orthogroup,reference_species,reference_gene_id,reference_length_aa,short_gene_id,short_length_aa,aligned_residue_pairs,identical_residue_pairs,aligned_identity_percent,reference_first_aligned_position,reference_last_aligned_position,short_first_aligned_position,short_last_aligned_position,reference_unaligned_N_terminal_aa,short_unaligned_N_terminal_aa,alignment_score
+OG0000044,Apis_mellifera,gene-LOC550671,353,gene-LOC100642484,298,286,163,56.99300699300699,1,353,9,296,0,8,822.0
+OG0000044,Bombus_impatiens,gene-LOC100741694,366,gene-LOC100642484,298,296,189,63.851351351351354,2,366,1,296,1,0,950.5
+OG0000044,Bombus_impatiens,gene-LOC100743633,359,gene-LOC100642484,298,292,185,63.35616438356164,1,359,4,296,0,3,937.0
+OG0000044,Bombus_terrestris,gene-VSP,358,gene-LOC100642484,298,293,192,65.52901023890784,1,358,4,296,0,3,987.0

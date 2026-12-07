@@ -1,0 +1,22 @@
+{
+    "release_version": "1.1.0",
+    "staging_timestamp_utc": "2026-12-07T16:17:14.147470+00:00",
+    "release_status": "INITIAL_REVISION_STAGING_COMPLETE",
+    "selected_revision_components": 7,
+    "computational_notebooks": 3,
+    "staged_payload_files": 118,
+    "excluded_files": 11,
+    "staged_payload_size_bytes": 19435109,
+    "staged_payload_size_MB": 18.5348,
+    "source_files_verified": 118,
+    "source_files_modified": 0,
+    "copied_file_integrity": "PASSED",
+    "original_source_integrity": "PASSED",
+    "original_v1_0_0_release_integration": "PENDING",
+    "workflow_dependency_review": "PENDING",
+    "repository_documentation": "PENDING",
+    "notebook_public_release_review": "PENDING",
+    "final_release_validation": "PENDING",
+    "github_update": "NOT_PERFORMED",
+    "zenodo_publication": "NOT_PERFORMED"
+}

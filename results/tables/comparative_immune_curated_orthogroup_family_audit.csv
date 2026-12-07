@@ -1,0 +1,84 @@
+orthogroup,inventory_records,species_represented,distinct_family_labels,family_labels,curated_records
+OG0000037,5,4,1,Toll receptor family,0
+OG0000044,5,3,2,Other protease - unspecified | Serine protease - unspecified,0
+OG0000055,4,2,2,Other protease inhibitor | Serpin / protease inhibitor,0
+OG0000100,6,4,1,Serine protease - unspecified,0
+OG0000156,1,1,1,Serpin / protease inhibitor,0
+OG0000186,1,1,1,Serpin / protease inhibitor,0
+OG0000223,2,2,1,Serine protease - unspecified,0
+OG0000263,6,4,1,Serine protease - unspecified,0
+OG0000267,6,4,1,Cactus,0
+OG0000329,3,3,1,Spaetzle family,0
+OG0000335,5,4,1,Argonaute-family protein,5
+OG0000390,5,4,1,Lysozyme,0
+OG0000398,5,4,1,Hymenoptaecin,0
+OG0000672,4,4,1,Serine protease - unspecified,0
+OG0000673,3,3,1,Serine protease - unspecified,0
+OG0000677,4,4,1,Toll receptor family,0
+OG0000678,4,4,1,Toll receptor family,0
+OG0000679,3,3,1,Toll receptor family,0
+OG0000680,4,4,1,Toll receptor family,0
+OG0000863,3,3,1,Spaetzle family,0
+OG0000869,4,4,1,Argonaute-2,0
+OG0000884,3,3,1,Dicer - unspecified,0
+OG0000885,1,1,1,Dicer-1,0
+OG0001157,1,1,1,Argonaute-3,0
+OG0001219,2,2,2,Beta-glucan recognition | GNBP,0
+OG0001256,4,4,1,Defensin,0
+OG0001294,4,4,1,Imd,0
+OG0001342,1,1,1,Domeless,0
+OG0001392,4,4,1,Phenoloxidase,0
+OG0001816,1,1,1,FADD,0
+OG0001938,2,2,1,Toll receptor family,0
+OG0002124,4,4,1,Spaetzle family,0
+OG0002196,1,1,1,Toll receptor family,0
+OG0002607,2,2,1,Serine protease - unspecified,0
+OG0002873,1,1,1,Spaetzle family,0
+OG0003403,4,4,1,Trypsin-like serine protease homolog (catalytic Ser-to-Gly substitution),4
+OG0003683,4,4,1,Lysozyme,0
+OG0003780,3,3,1,Serine protease - unspecified,0
+OG0003781,1,1,1,Serine protease - unspecified,0
+OG0003853,4,4,1,Kazal-domain-containing protein (putative protease inhibitor),4
+OG0004157,1,1,1,Serine protease - unspecified,0
+OG0004172,1,1,1,Toll receptor family,0
+OG0004243,4,4,1,Serine protease - unspecified,0
+OG0004769,4,4,1,Serine protease - unspecified,0
+OG0004919,1,1,1,Serine protease - unspecified,0
+OG0005380,4,4,1,MyD88,0
+OG0005798,1,1,1,Serine protease - unspecified,0
+OG0006048,1,1,1,Toll receptor family,0
+OG0006150,4,4,1,Serine protease - unspecified,0
+OG0006213,4,4,1,Pelle,0
+OG0006465,4,4,1,Serine protease - unspecified,0
+OG0006511,4,4,1,Toll-interacting protein,0
+OG0006656,2,2,2,NF-kappa-B family | Relish,0
+OG0007120,1,1,1,Unresolved annotation,0
+OG0007184,1,1,1,Serine protease - unspecified,0
+OG0007508,2,2,1,Serine protease - unspecified,0
+OG0007520,1,1,1,Dredd,0
+OG0007749,1,1,1,Tube,0
+OG0007832,4,4,1,Spaetzle family,0
+OG0007875,4,4,2,Other protease - unspecified | Serine protease - unspecified,0
+OG0008035,1,1,1,Serine protease - unspecified,0
+OG0008096,4,4,1,Hopscotch,0
+OG0008202,4,4,1,Spaetzle family,0
+OG0008313,1,1,1,Serine protease - unspecified,0
+OG0008419,4,4,1,ECSIT,0
+OG0008557,1,1,1,Thioester-containing protein,0
+OG0008827,2,2,1,PGRP,0
+OG0008830,4,4,1,Phenoloxidase,0
+OG0008978,3,3,1,Serine protease - unspecified,0
+OG0009033,2,2,1,Apidaecin,0
+OG0009147,1,1,1,Phenoloxidase,0
+OG0009215,3,3,1,Abaecin,0
+OG0009254,3,3,1,Serpin / protease inhibitor,0
+OG0009487,3,3,1,Serpin / protease inhibitor,0
+OG0009592,1,1,1,Toll receptor family,0
+OG0009616,2,2,1,PGRP,0
+OG0009618,2,2,1,PGRP,0
+OG0009623,2,2,1,Defensin,0
+OG0009671,2,2,1,Serpin / protease inhibitor,0
+OG0009749,2,2,1,Spaetzle family,0
+OG0009757,1,1,1,Serpin / protease inhibitor,0
+OG0009773,2,2,1,Spaetzle family,0
+OG0009828,1,1,1,Toll receptor family,0

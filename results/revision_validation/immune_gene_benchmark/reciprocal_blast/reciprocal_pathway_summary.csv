@@ -1,0 +1,5 @@
+pathway,comparisons,expected_gene_recovered,expected_gene_unique_top,gene_level_reciprocal_best_hits
+Toll,20,20,20,20
+Imd,20,20,20,20
+JAK-STAT,12,12,12,12
+RNA interference,20,18,15,15

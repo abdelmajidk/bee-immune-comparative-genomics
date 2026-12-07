@@ -1,0 +1,3 @@
+orthogroup,species,gene_id,sequence_id,protein_length_aa,representative_product,original_analysis_family,service,application,job_id,submission_time_utc,submission_http_status,submission_status,error_message
+OG0006656,Bombus_terrestris,gene-LOC100631072,OG0006656|Bombus_terrestris|gene-LOC100631072,888,nuclear factor NF-kappa-B p100 subunit isoform X1,NF-kappa-B family,EBI InterProScan 5,PfamA,iprscan5-R20261105-203207-0425-90927374-p2m,2026-11-05T20:32:06.749378+00:00,200,SUBMITTED,
+OG0006656,Megachile_rotundata,gene-Rel,OG0006656|Megachile_rotundata|gene-Rel,875,nuclear factor NF-kappa-B family member relish isoform X1,Relish,EBI InterProScan 5,PfamA,iprscan5-R20261105-203209-0684-29606366-p1m,2026-11-05T20:32:09.496455+00:00,200,SUBMITTED,

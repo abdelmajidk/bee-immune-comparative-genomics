@@ -1,0 +1,18 @@
+sequence_id,orthogroup,species,gene_id,protein_length_aa,representative_product,analysis_family,review_category
+OG0000044|Apis_mellifera|gene-LOC550671,OG0000044,Apis_mellifera,gene-LOC550671,353,venom serine protease Bi-VSP,Serine protease - unspecified,Protease class requires domain validation
+OG0000044|Bombus_impatiens|gene-LOC100741694,OG0000044,Bombus_impatiens,gene-LOC100741694,366,venom serine protease Bi-VSP-like,Serine protease - unspecified,Protease class requires domain validation
+OG0000044|Bombus_impatiens|gene-LOC100743633,OG0000044,Bombus_impatiens,gene-LOC100743633,359,venom serine protease Bi-VSP isoform X1,Serine protease - unspecified,Protease class requires domain validation
+OG0000044|Bombus_terrestris|gene-LOC100642484,OG0000044,Bombus_terrestris,gene-LOC100642484,298,venom protease isoform X1,Other protease - unspecified,Protease class requires domain validation
+OG0000044|Bombus_terrestris|gene-VSP,OG0000044,Bombus_terrestris,gene-VSP,358,venom serine protease isoform X1,Serine protease - unspecified,Protease class requires domain validation
+OG0000055|Bombus_terrestris|gene-LOC100652301,OG0000055,Bombus_terrestris,gene-LOC100652301,407,antichymotrypsin-2 isoform X1,Other protease inhibitor,Protease inhibitor family requires domain validation
+OG0000055|Bombus_terrestris|gene-LOC125385891,OG0000055,Bombus_terrestris,gene-LOC125385891,405,serine protease inhibitor 3/4-like,Serpin / protease inhibitor,Protease inhibitor family requires domain validation
+OG0000055|Bombus_terrestris|gene-LOC125385892,OG0000055,Bombus_terrestris,gene-LOC125385892,405,antichymotrypsin-2-like isoform X1,Other protease inhibitor,Protease inhibitor family requires domain validation
+OG0000055|Megachile_rotundata|gene-LOC100874716,OG0000055,Megachile_rotundata,gene-LOC100874716,401,serpin B6-like isoform X1,Serpin / protease inhibitor,Protease inhibitor family requires domain validation
+OG0001219|Apis_mellifera|gene-B-gluc1,OG0001219,Apis_mellifera,gene-B-gluc1,478,gram-negative bacteria-binding protein 1-2 isoform X1,GNBP,Review GNBP / beta-glucan recognition terminology
+OG0001219|Megachile_rotundata|gene-B-gluc1,OG0001219,Megachile_rotundata,gene-B-gluc1,500,"beta-1,3-glucan recognition protein 1",Beta-glucan recognition,Review GNBP / beta-glucan recognition terminology
+OG0006656|Bombus_terrestris|gene-LOC100631072,OG0006656,Bombus_terrestris,gene-LOC100631072,888,nuclear factor NF-kappa-B p100 subunit isoform X1,NF-kappa-B family,Review NF-kappa-B / Relish terminology
+OG0006656|Megachile_rotundata|gene-Rel,OG0006656,Megachile_rotundata,gene-Rel,875,nuclear factor NF-kappa-B family member relish isoform X1,Relish,Review NF-kappa-B / Relish terminology
+OG0007875|Apis_mellifera|gene-LOC725606,OG0007875,Apis_mellifera,gene-LOC725606,459,serine protease gd,Serine protease - unspecified,Protease class requires domain validation
+OG0007875|Bombus_impatiens|gene-LOC100746039,OG0007875,Bombus_impatiens,gene-LOC100746039,474,serine protease gd isoform X1,Serine protease - unspecified,Protease class requires domain validation
+OG0007875|Bombus_terrestris|gene-LOC100646207,OG0007875,Bombus_terrestris,gene-LOC100646207,474,proclotting enzyme isoform X1,Other protease - unspecified,Protease class requires domain validation
+OG0007875|Megachile_rotundata|gene-LOC100877888,OG0007875,Megachile_rotundata,gene-LOC100877888,516,serine protease gd isoform X1,Serine protease - unspecified,Protease class requires domain validation

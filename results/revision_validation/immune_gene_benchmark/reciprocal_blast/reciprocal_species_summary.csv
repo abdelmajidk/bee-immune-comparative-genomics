@@ -1,0 +1,5 @@
+species,comparisons,expected_gene_recovered,expected_gene_unique_top,expected_gene_tied_top,gene_level_reciprocal_best_hits,reciprocal_best_hit_pct
+Apis_mellifera,18,18,17,0,17,94.44444444444444
+Bombus_impatiens,18,17,17,0,17,94.44444444444444
+Bombus_terrestris,18,17,17,0,17,94.44444444444444
+Megachile_rotundata,18,18,16,0,16,88.88888888888889

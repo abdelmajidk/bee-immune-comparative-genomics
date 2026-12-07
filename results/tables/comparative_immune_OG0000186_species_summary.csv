@@ -1,0 +1,5 @@
+species,full_orthogroup_genes,selected_immune_candidates,flagged_gene_models
+Apis_mellifera,2,1,0
+Bombus_impatiens,2,0,0
+Bombus_terrestris,2,0,0
+Megachile_rotundata,1,0,1

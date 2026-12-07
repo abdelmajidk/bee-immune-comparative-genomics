@@ -1,0 +1,2 @@
+intron_offset_0based,ATG_genomic_start,ATG_genomic_end,upstream_nt_before_CDS14,candidate_protein_length_aa,stop_count,first_stop_aa,terminal_stop_only,first_30_aa,difference_from_848aa
+1896,16467092,16467094,100,851,1,852,True,MNSKKVQTSTRVKRNKAADDQFTKYLCTYV,3

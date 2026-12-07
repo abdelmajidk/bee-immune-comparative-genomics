@@ -1,0 +1,2 @@
+inventory,seqid,n_genes,n_immune,length_bp,immune_fraction,genes_per_Mb,immune_per_Mb,odds_ratio,p,q_BH,total_candidate_genes,total_noncandidate_genes,expected_candidate_count,observed_expected_ratio,nominally_significant,BH_significant,effect_direction,q_BH_all_80,BH_all_80_significant
+Union_118,NC_134994.1,554,0,16523343,0.0,33.5283241411862,0.0,0.0,0.002934671549306515,0.04695474478890424,118,10382,6.225904761904762,0.0,True,True,Depletion,0.19016895553842683,False
